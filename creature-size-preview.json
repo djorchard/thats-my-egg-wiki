@@ -1,0 +1,3608 @@
+{
+  "schemaVersion": 1,
+  "specimen": {
+    "quality": "Superior",
+    "roll": 1.75,
+    "baseTierChance": 0.02
+  },
+  "player": {
+    "src": "assets/size-review/player.webp",
+    "widthPx": 297,
+    "heightPx": 360,
+    "aspect": 0.825,
+    "sha256": "68d7123584b3cffc6a326660850da1de71605baa8c214dc4197734179bf19a14",
+    "heightStuds": 5,
+    "version": "classic-r6-block-v1",
+    "source": "Classic Roblox block avatar reference, standing upright."
+  },
+  "rows": [
+    {
+      "id": "grim-creeper",
+      "name": "Grim Creeper",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 7.875,
+      "lengthStuds": 7.875,
+      "weightKg": 26.796875,
+      "parents": [],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "e26e19d647d6e986972398c8d8e70a38ce2eca5d2786fa3971f585d0c4a6e1af"
+    },
+    {
+      "id": "labraduck",
+      "name": "Labraduck",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 6.80877493464,
+      "lengthStuds": 5.70628123362,
+      "weightKg": 216.580385082,
+      "parents": [
+        "Labrador",
+        "Duck"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "c24285b09eb4aa46af771d47142d8dbec908e5b3ba549e51c8d533975ecd4448"
+    },
+    {
+      "id": "bunblebee",
+      "name": "Bunblebee",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 6.20529977298,
+      "lengthStuds": 5.46235649078,
+      "weightKg": 123.149984211,
+      "parents": [
+        "Bumblebee",
+        "Rabbit"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/bunblebee-side.webp",
+        "widthPx": 310,
+        "heightPx": 360,
+        "aspect": 0.8611111111111112,
+        "sha256": "7e07f0ea043c1e273115fa5caecc61b271e9933ded0394eb54dd798b088cdb3d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/bunblebee-side.webp",
+            "widthPx": 310,
+            "heightPx": 360,
+            "aspect": 0.8611111111111112,
+            "sha256": "7e07f0ea043c1e273115fa5caecc61b271e9933ded0394eb54dd798b088cdb3d"
+          },
+          "front": {
+            "src": "assets/size-review/bunblebee-front.webp",
+            "widthPx": 316,
+            "heightPx": 360,
+            "aspect": 0.8777777777777778,
+            "sha256": "1227dd0faf2de7e95fd742e95e6a05ee6dd2b6dddc2aa831ecfbd0965c12113e"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "c7f741cceada1047bda6edc5a98fb1f560de3caf01a53b38337a61d1a51b73dc"
+    },
+    {
+      "id": "hamsturtle",
+      "name": "Hamsturtle",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 4.1988775067,
+      "lengthStuds": 6.20744339608,
+      "weightKg": 534.550210793,
+      "parents": [
+        "Hamster",
+        "Turtle"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/hamsturtle-side.webp",
+        "widthPx": 480,
+        "heightPx": 325,
+        "aspect": 1.476923076923077,
+        "sha256": "a64baa588f94c2822eabf22d997e349051d0abe774c16a003793d29b4296838f",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/hamsturtle-side.webp",
+            "widthPx": 480,
+            "heightPx": 325,
+            "aspect": 1.476923076923077,
+            "sha256": "a64baa588f94c2822eabf22d997e349051d0abe774c16a003793d29b4296838f"
+          },
+          "front": {
+            "src": "assets/size-review/hamsturtle-front.webp",
+            "widthPx": 397,
+            "heightPx": 360,
+            "aspect": 1.1027777777777779,
+            "sha256": "4ecf58a8427bd7d4dce5a5d471b11c4650d31c5f9f43477ddb4d8e90c2d5cc2d"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "097a3b977beb27e221ee2187b1b213edef39cb3fa34a249aaee571158317599d"
+    },
+    {
+      "id": "wriggsalotl",
+      "name": "Wriggsalotl",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 2.96185061481,
+      "lengthStuds": 6.02780490404,
+      "weightKg": 33.5882265779,
+      "parents": [
+        "Worm",
+        "Axolotl"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/wriggsalotl-side.webp",
+        "widthPx": 480,
+        "heightPx": 236,
+        "aspect": 2.0338983050847457,
+        "sha256": "9829331747592ff5344a98b1d1cab838bdab19f631ea26d8ce78b566f6ba40da",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/wriggsalotl-side.webp",
+            "widthPx": 480,
+            "heightPx": 236,
+            "aspect": 2.0338983050847457,
+            "sha256": "9829331747592ff5344a98b1d1cab838bdab19f631ea26d8ce78b566f6ba40da"
+          },
+          "front": {
+            "src": "assets/size-review/wriggsalotl-front.webp",
+            "widthPx": 408,
+            "heightPx": 360,
+            "aspect": 1.1333333333333333,
+            "sha256": "f102d78de00ff2b08470b47d5f04c0e2c4c3cf8ed652c54d38deff583668f5f6"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "32efe05e4a6390467884d56b5fb38baf05a556730008586ced6ff607d98375e4"
+    },
+    {
+      "id": "cockapoodle",
+      "name": "Cockapoodle",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 6.82113240411,
+      "lengthStuds": 5.92322751017,
+      "weightKg": 155.860366759,
+      "parents": [
+        "Cockatoo",
+        "Poodle"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/cockapoodle-side.webp",
+        "widthPx": 313,
+        "heightPx": 360,
+        "aspect": 0.8694444444444445,
+        "sha256": "770d8a5a8ebc476baa6002dbb715c7905d0988d0b18bef6be601e835bdc79326",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/cockapoodle-side.webp",
+            "widthPx": 313,
+            "heightPx": 360,
+            "aspect": 0.8694444444444445,
+            "sha256": "770d8a5a8ebc476baa6002dbb715c7905d0988d0b18bef6be601e835bdc79326"
+          },
+          "front": {
+            "src": "assets/size-review/cockapoodle-front.webp",
+            "widthPx": 372,
+            "heightPx": 360,
+            "aspect": 1.0333333333333334,
+            "sha256": "423577cd29c8acde43e5778e1802d8976baa07edeccbc6814b3a14c317e894cb"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "7d110810a226baa73071ff2f05e96ad5543a8f1108a668984450a0a91d2a338d"
+    },
+    {
+      "id": "cluckitty",
+      "name": "Cluckitty",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 6.74922679776,
+      "lengthStuds": 5.9351021353,
+      "weightKg": 131.778233551,
+      "parents": [
+        "Chicken",
+        "Kitten"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "ee086efb14d42e8828ebab33baf4a7abee108763ab1758780d1a4dfe55bcdbee"
+    },
+    {
+      "id": "puglet",
+      "name": "Puglet",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 6.80256779086,
+      "lengthStuds": 8.37338178454,
+      "weightKg": 1084.78328052,
+      "parents": [
+        "Pig",
+        "Pug"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/puglet-side.webp",
+        "widthPx": 409,
+        "heightPx": 360,
+        "aspect": 1.136111111111111,
+        "sha256": "3802ffef0da36bbad37ff450fd5c538552a9d246f19f8d8bb55e9a4dcb702910",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/puglet-side.webp",
+            "widthPx": 409,
+            "heightPx": 360,
+            "aspect": 1.136111111111111,
+            "sha256": "3802ffef0da36bbad37ff450fd5c538552a9d246f19f8d8bb55e9a4dcb702910"
+          },
+          "front": {
+            "src": "assets/size-review/puglet-front.webp",
+            "widthPx": 320,
+            "heightPx": 360,
+            "aspect": 0.8888888888888888,
+            "sha256": "022f1a3e30a381fd0c64aa09cc85e605645b1a09c674c7ba37d929ed6981fe4c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "d13bed82824fb498f5f76fef70ecbae7ae20ff22212374d14290a097c7c16273"
+    },
+    {
+      "id": "alpanda",
+      "name": "Alpanda",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 10.8404605263,
+      "lengthStuds": 9.56855910958,
+      "weightKg": 619.128506219,
+      "parents": [
+        "Alpaca",
+        "Panda"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/alpanda-side.webp",
+        "widthPx": 318,
+        "heightPx": 360,
+        "aspect": 0.8833333333333333,
+        "sha256": "c2be16fd984f516dc7e7256c655a52db703c30516ed45f1910ddd320364edb79",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/alpanda-side.webp",
+            "widthPx": 318,
+            "heightPx": 360,
+            "aspect": 0.8833333333333333,
+            "sha256": "c2be16fd984f516dc7e7256c655a52db703c30516ed45f1910ddd320364edb79"
+          },
+          "front": {
+            "src": "assets/size-review/alpanda-front.webp",
+            "widthPx": 151,
+            "heightPx": 360,
+            "aspect": 0.41944444444444445,
+            "sha256": "22678d94088902da7b3ba7bb9e14267d9e1245f4c9de8b92797f3c3a5f08c0da"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "16da748a90c81661889caceedc62c1f568dfde18b7f4169b9d36340afc131f40"
+    },
+    {
+      "id": "woolrus",
+      "name": "Woolrus",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 14.0715844783,
+      "lengthStuds": 16.395054375,
+      "weightKg": 4010.72765193,
+      "parents": [
+        "Sheep",
+        "Walrus"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/woolrus-side.webp",
+        "widthPx": 419,
+        "heightPx": 360,
+        "aspect": 1.163888888888889,
+        "sha256": "6428d01baf597230654cc9267ccbb60c4881d0c9f5bd3851113e92a2ae8045eb",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/woolrus-side.webp",
+            "widthPx": 419,
+            "heightPx": 360,
+            "aspect": 1.163888888888889,
+            "sha256": "6428d01baf597230654cc9267ccbb60c4881d0c9f5bd3851113e92a2ae8045eb"
+          },
+          "front": {
+            "src": "assets/size-review/woolrus-front.webp",
+            "widthPx": 276,
+            "heightPx": 360,
+            "aspect": 0.7666666666666667,
+            "sha256": "30bd3dc3f91080c3ba1575babbb2ee7da7287b83086e63d7f8ea7768db1222f9"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "5af3764d194c7db660130d47071529c862f8e2ff68651a5338c3935cfba92d1c"
+    },
+    {
+      "id": "mooroo",
+      "name": "Kangamoo",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 16.6389766749,
+      "lengthStuds": 15.5785683744,
+      "weightKg": 2309.541928,
+      "parents": [
+        "Cow",
+        "Kangaroo"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/mooroo-side.webp",
+        "widthPx": 337,
+        "heightPx": 360,
+        "aspect": 0.9361111111111111,
+        "sha256": "5c98090af1cff27258b4c628e12f1f909cdb79e59d34bf74b3b1812474c4d070",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/mooroo-side.webp",
+            "widthPx": 337,
+            "heightPx": 360,
+            "aspect": 0.9361111111111111,
+            "sha256": "5c98090af1cff27258b4c628e12f1f909cdb79e59d34bf74b3b1812474c4d070"
+          },
+          "front": {
+            "src": "assets/size-review/mooroo-front.webp",
+            "widthPx": 182,
+            "heightPx": 360,
+            "aspect": 0.5055555555555555,
+            "sha256": "ab35aa3ca01ffaf335736ca55a68a55891c6426495a1c60177d21bf1f534a2d0"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "58c333bf0c606901e49997005a67236c173f753ba3e3d18b8fcb1cedd79884e5"
+    },
+    {
+      "id": "hootopotamus",
+      "name": "Hootopotamus",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 16.8131574339,
+      "lengthStuds": 19.0507072612,
+      "weightKg": 7007.9985561,
+      "parents": [
+        "Owl",
+        "Hippopotamus"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/hootopotamus-side.webp",
+        "widthPx": 408,
+        "heightPx": 360,
+        "aspect": 1.1333333333333333,
+        "sha256": "ae6c010c444c2527aac98acdb6f9e5c5c094112c0fb05148f58039fac7e3aa7d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/hootopotamus-side.webp",
+            "widthPx": 408,
+            "heightPx": 360,
+            "aspect": 1.1333333333333333,
+            "sha256": "ae6c010c444c2527aac98acdb6f9e5c5c094112c0fb05148f58039fac7e3aa7d"
+          },
+          "front": {
+            "src": "assets/size-review/hootopotamus-front.webp",
+            "widthPx": 274,
+            "heightPx": 360,
+            "aspect": 0.7611111111111111,
+            "sha256": "7847d2bd13cd19ba43a8ea3f579fcb79e6a63ae434c1658e03a194be9ea8d30a"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "34c5719a71f58d250b22fbac48fdb7f5840f78435502ade926494fed7a3e3142"
+    },
+    {
+      "id": "froggle",
+      "name": "Froggle",
+      "biome": "Cloudstone Caverns",
+      "biomeId": "sky_foothills",
+      "rank": 8,
+      "heightStuds": 7.24750704639,
+      "lengthStuds": 7.83069395502,
+      "weightKg": 70.03175015,
+      "parents": [
+        "Frog",
+        "Eagle"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/froggle-side.webp",
+        "widthPx": 388,
+        "heightPx": 360,
+        "aspect": 1.0777777777777777,
+        "sha256": "23b581589fd21a3906cfd63dfbb5bd25f6a6e519808251433164dafd2b3b2fe5",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/froggle-side.webp",
+            "widthPx": 388,
+            "heightPx": 360,
+            "aspect": 1.0777777777777777,
+            "sha256": "23b581589fd21a3906cfd63dfbb5bd25f6a6e519808251433164dafd2b3b2fe5"
+          },
+          "front": {
+            "src": "assets/size-review/froggle-front.webp",
+            "widthPx": 434,
+            "heightPx": 360,
+            "aspect": 1.2055555555555555,
+            "sha256": "f6f3ab6c7adfeefa8a9d6229bd0436ccd09baacffc1b4018e14678516021a874"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "183c3350f4b1b77d6fc86fb2894aaa615a7d0a6528e6b3f8fe3fd4be60bdc760"
+    },
+    {
+      "id": "puffalo",
+      "name": "Puffalo",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 11.8295183755,
+      "lengthStuds": 15.8745197368,
+      "weightKg": 1558.44401863,
+      "parents": [
+        "Pufferfish",
+        "Buffalo"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/puffalo-side.webp",
+        "widthPx": 480,
+        "heightPx": 358,
+        "aspect": 1.3407821229050279,
+        "sha256": "9e28d49def75fc66c6ccf1101980456334969591d2f4b2eedbe400ca093353b5",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/puffalo-side.webp",
+            "widthPx": 480,
+            "heightPx": 358,
+            "aspect": 1.3407821229050279,
+            "sha256": "9e28d49def75fc66c6ccf1101980456334969591d2f4b2eedbe400ca093353b5"
+          },
+          "front": {
+            "src": "assets/size-review/puffalo-front.webp",
+            "widthPx": 335,
+            "heightPx": 360,
+            "aspect": 0.9305555555555556,
+            "sha256": "33bda18c08767552d3f875c11a34ed94107d18eca1fac96eb9c0bb09261d86de"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "54d6a23b6a0ddb73102958b66bdad500260b00cd75f5fd9d9de320c1470e16a8"
+    },
+    {
+      "id": "koalameleon",
+      "name": "Koalameleon",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 6.01447683279,
+      "lengthStuds": 7.12014893575,
+      "weightKg": 146.974463762,
+      "parents": [
+        "Koala",
+        "Chameleon"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/koalameleon-side.webp",
+        "widthPx": 426,
+        "heightPx": 360,
+        "aspect": 1.1833333333333333,
+        "sha256": "5ec2679f1f483caf1131fb8d85ae01e001067f49486ca8a5d76e1156f7f0d145",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/koalameleon-side.webp",
+            "widthPx": 426,
+            "heightPx": 360,
+            "aspect": 1.1833333333333333,
+            "sha256": "5ec2679f1f483caf1131fb8d85ae01e001067f49486ca8a5d76e1156f7f0d145"
+          },
+          "front": {
+            "src": "assets/size-review/koalameleon-front.webp",
+            "widthPx": 344,
+            "heightPx": 360,
+            "aspect": 0.9555555555555556,
+            "sha256": "f458778eec4b0c1ab293254ae3639f998d64841da4de211b30fdc7bc5501f612"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "4b3c7745789fca10a3221712de0eaff55e217f640b1c310b454734341ab3618a"
+    },
+    {
+      "id": "botterfly",
+      "name": "Botterfly",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 6.54516256266,
+      "lengthStuds": 6.96411392888,
+      "weightKg": 151.907794239,
+      "parents": [
+        "Butterfly",
+        "Otter"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/botterfly-side.webp",
+        "widthPx": 383,
+        "heightPx": 360,
+        "aspect": 1.0638888888888889,
+        "sha256": "23a41db51acbdde316fa7e84e201eee1c2685f2422999072a2adad8cb906e54a",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/botterfly-side.webp",
+            "widthPx": 383,
+            "heightPx": 360,
+            "aspect": 1.0638888888888889,
+            "sha256": "23a41db51acbdde316fa7e84e201eee1c2685f2422999072a2adad8cb906e54a"
+          },
+          "front": {
+            "src": "assets/size-review/botterfly-front.webp",
+            "widthPx": 381,
+            "heightPx": 360,
+            "aspect": 1.0583333333333333,
+            "sha256": "403a58711eb8f781b35b106e8706d68bb20e4b53d34a6244178cfdcc34315f53"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "97cfafe1abf04d29306190a3003960e63eee9f6ceb900399026d0ba1a79038f8"
+    },
+    {
+      "id": "crocodoodle-doo",
+      "name": "Crocodoodle Doo",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 15.2689813344,
+      "lengthStuds": 21.7355210628,
+      "weightKg": 405.748354227,
+      "parents": [
+        "Crocodile",
+        "Rooster"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/crocodoodle-doo-side.webp",
+        "widthPx": 480,
+        "heightPx": 337,
+        "aspect": 1.42433234421365,
+        "sha256": "4d0f08d5b82c2757429ec48c1d992d21d2f2a23ebdbcd18572f68ffb2b69db7b",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/crocodoodle-doo-side.webp",
+            "widthPx": 480,
+            "heightPx": 337,
+            "aspect": 1.42433234421365,
+            "sha256": "4d0f08d5b82c2757429ec48c1d992d21d2f2a23ebdbcd18572f68ffb2b69db7b"
+          },
+          "front": {
+            "src": "assets/size-review/crocodoodle-doo-front.webp",
+            "widthPx": 221,
+            "heightPx": 360,
+            "aspect": 0.6138888888888889,
+            "sha256": "0cc1c0670c92b3616a3140108ee41e871a5e139528a0c24474a75b02aaf54231"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "3ec1d3c46eb08a15a8793c60d05f92fd4cee156bf4755390506f6913bb58d23f"
+    },
+    {
+      "id": "slothtopus",
+      "name": "Slothtopus",
+      "biome": "Deepwater Abyss",
+      "biomeId": "deep_ocean",
+      "rank": 9,
+      "heightStuds": 7.13697226774,
+      "lengthStuds": 7.90578860274,
+      "weightKg": 217.944374854,
+      "parents": [
+        "Sloth",
+        "Octopus"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/slothtopus-side.webp",
+        "widthPx": 399,
+        "heightPx": 360,
+        "aspect": 1.1083333333333334,
+        "sha256": "1c6dea90054a7589645aa769b411dd9782ddd9f9189379ba31bed80196c9c2f0",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/slothtopus-side.webp",
+            "widthPx": 399,
+            "heightPx": 360,
+            "aspect": 1.1083333333333334,
+            "sha256": "1c6dea90054a7589645aa769b411dd9782ddd9f9189379ba31bed80196c9c2f0"
+          },
+          "front": {
+            "src": "assets/size-review/slothtopus-front.webp",
+            "widthPx": 422,
+            "heightPx": 360,
+            "aspect": 1.1722222222222223,
+            "sha256": "0ef8d8cc21a9385a8ae1f10126540493728b645f492aea8026ae519a54b17466"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "62d527df1ec5efe19a642531bcd2d797c7b7e4ef791ebf34ecb03f412f97e320"
+    },
+    {
+      "id": "flamingoat",
+      "name": "Flamingoat",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 8.77981085526,
+      "lengthStuds": 8.65364872382,
+      "weightKg": 231.045489499,
+      "parents": [
+        "Flamingo",
+        "Goat"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/flamingoat-side.webp",
+        "widthPx": 355,
+        "heightPx": 360,
+        "aspect": 0.9861111111111112,
+        "sha256": "e6df44aa506dbe345d1e5784708921ecaa9abae06f4af3b10ab31800daf4cb84",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/flamingoat-side.webp",
+            "widthPx": 355,
+            "heightPx": 360,
+            "aspect": 0.9861111111111112,
+            "sha256": "e6df44aa506dbe345d1e5784708921ecaa9abae06f4af3b10ab31800daf4cb84"
+          },
+          "front": {
+            "src": "assets/size-review/flamingoat-front.webp",
+            "widthPx": 182,
+            "heightPx": 360,
+            "aspect": 0.5055555555555555,
+            "sha256": "82f2582d8d88b6bf8df4e5c33a6dd07f7a22c4977c550f3398ac0e209571a935"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "0256ad52d72273f41f55b5b57ae23f608c1d07717673774fa085e9caee470d48"
+    },
+    {
+      "id": "giraffish",
+      "name": "Giraffish",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 23.895781531,
+      "lengthStuds": 23.3160590507,
+      "weightKg": 2130.2362966,
+      "parents": [
+        "Giraffe",
+        "Fish"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/giraffish-side.webp",
+        "widthPx": 351,
+        "heightPx": 360,
+        "aspect": 0.975,
+        "sha256": "1f1a377969f007dd50d83ef437a47f7a926cc6f9e6070814b20d1b1217e61360",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/giraffish-side.webp",
+            "widthPx": 351,
+            "heightPx": 360,
+            "aspect": 0.975,
+            "sha256": "1f1a377969f007dd50d83ef437a47f7a926cc6f9e6070814b20d1b1217e61360"
+          },
+          "front": {
+            "src": "assets/size-review/giraffish-front.webp",
+            "widthPx": 248,
+            "heightPx": 360,
+            "aspect": 0.6888888888888889,
+            "sha256": "4b4fb2ea393ce01f80d300452419473f1cba09aa432b8a9d39404857314013c1"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "843775d8f6fc3e2fd9bb727ad78541dcec766a9c1e7a3a5fbcef21144ec485b9"
+    },
+    {
+      "id": "purranha",
+      "name": "Purranha",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 4.53113197745,
+      "lengthStuds": 6.6374569575,
+      "weightKg": 313.255973964,
+      "parents": [
+        "Cat",
+        "Piranha"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "b7160eeb4c16890b112e86fbdce31d17b526a356baf6f9144b084f77604615d6"
+    },
+    {
+      "id": "squirreel",
+      "name": "Squirreel",
+      "biome": "Unassigned",
+      "biomeId": null,
+      "rank": null,
+      "heightStuds": 1.32398406839,
+      "lengthStuds": 6.2265312495,
+      "weightKg": 153.862955129,
+      "parents": [
+        "Squirrel",
+        "Eel"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "unassigned",
+      "revision": "65f8447bf527738927b1a4d4ca521fcddd2a5a2f848551e8d9d8041cc457df28"
+    },
+    {
+      "id": "dandylion",
+      "name": "Dandylion",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 9.38005954813,
+      "lengthStuds": 11.0958059211,
+      "weightKg": 548.238618436,
+      "parents": [
+        "Lion",
+        "Dandelion"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/dandylion-side.webp",
+        "widthPx": 426,
+        "heightPx": 360,
+        "aspect": 1.1833333333333333,
+        "sha256": "54119f8e9ed4a586196f46a9a1c447197ca96a3b91658d106bec790205794640",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/dandylion-side.webp",
+            "widthPx": 426,
+            "heightPx": 360,
+            "aspect": 1.1833333333333333,
+            "sha256": "54119f8e9ed4a586196f46a9a1c447197ca96a3b91658d106bec790205794640"
+          },
+          "front": {
+            "src": "assets/size-review/dandylion-front.webp",
+            "widthPx": 257,
+            "heightPx": 360,
+            "aspect": 0.7138888888888889,
+            "sha256": "f1d65b02c37b94e8005a2cbc8f6bbef637edbf0cda979aa844e2507be3aa245f"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "5370ec661ee0a9045572ad862f8c3ec54f829cbb9b9fad40c79c665e6419c319"
+    },
+    {
+      "id": "pelicanary",
+      "name": "Pelicanary",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 7.91420396292,
+      "lengthStuds": 7.22893320912,
+      "weightKg": 22.8880505069,
+      "parents": [
+        "Pelican",
+        "Canary"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/pelicanary-side.webp",
+        "widthPx": 329,
+        "heightPx": 360,
+        "aspect": 0.9138888888888889,
+        "sha256": "86ad1a989ab3c960bcee2d43c33ac562da72c3d22d13c858d4ed7997dac38ddb",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/pelicanary-side.webp",
+            "widthPx": 329,
+            "heightPx": 360,
+            "aspect": 0.9138888888888889,
+            "sha256": "86ad1a989ab3c960bcee2d43c33ac562da72c3d22d13c858d4ed7997dac38ddb"
+          },
+          "front": {
+            "src": "assets/size-review/pelicanary-front.webp",
+            "widthPx": 360,
+            "heightPx": 360,
+            "aspect": 1.0,
+            "sha256": "8b8bf3ae5256e138f9f9dca15a74746e7fd0711605c606e9700f5820ee0a267d"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "9e53e0093f452cf8575f80861dd40d0678d4b85caed5bd23ec090e72baa790a4"
+    },
+    {
+      "id": "tarantulama",
+      "name": "Tarantulama",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 8.03059787825,
+      "lengthStuds": 9.16185444079,
+      "weightKg": 442.85694662,
+      "parents": [
+        "Tarantula",
+        "Llama"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/tarantulama-side.webp",
+        "widthPx": 411,
+        "heightPx": 360,
+        "aspect": 1.1416666666666666,
+        "sha256": "85de8a76e3dd2f0395831477074eb4aa91284f7d2770c95404a6fe4378b7c773",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/tarantulama-side.webp",
+            "widthPx": 411,
+            "heightPx": 360,
+            "aspect": 1.1416666666666666,
+            "sha256": "85de8a76e3dd2f0395831477074eb4aa91284f7d2770c95404a6fe4378b7c773"
+          },
+          "front": {
+            "src": "assets/size-review/tarantulama-front.webp",
+            "widthPx": 382,
+            "heightPx": 360,
+            "aspect": 1.0611111111111111,
+            "sha256": "0d748f884f730212e6e57501089c301c4f45a9e4d0e1348826c975c0d19ded51"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "c9d002e2a47b64e3b5ed7dc460072799527187510abc048f91fab33196eb3222"
+    },
+    {
+      "id": "scorpicorn",
+      "name": "Scorpicorn",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 15.1059199244,
+      "lengthStuds": 17.2265625,
+      "weightKg": 2318.79103721,
+      "parents": [
+        "Scorpion",
+        "Unicorn"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/scorpicorn-side.webp",
+        "widthPx": 410,
+        "heightPx": 360,
+        "aspect": 1.1388888888888888,
+        "sha256": "0b1e534c5c5b2fd26cf3675208a5da5007fa9098077916a7a11ccfeabaa56d95",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/scorpicorn-side.webp",
+            "widthPx": 410,
+            "heightPx": 360,
+            "aspect": 1.1388888888888888,
+            "sha256": "0b1e534c5c5b2fd26cf3675208a5da5007fa9098077916a7a11ccfeabaa56d95"
+          },
+          "front": {
+            "src": "assets/size-review/scorpicorn-front.webp",
+            "widthPx": 385,
+            "heightPx": 360,
+            "aspect": 1.0694444444444444,
+            "sha256": "8b8ddc2e6ec12adaf77980d48104d9072364b536c635e2fde99c0a238e91760d"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "864fcbd4cbbe1b5c99865363b6e8a09f7b1dc3ba6a3940df4600d4cd60671aa1"
+    },
+    {
+      "id": "batacuda",
+      "name": "Batacuda",
+      "biome": "Deepwater Abyss",
+      "biomeId": "deep_ocean",
+      "rank": 9,
+      "heightStuds": 8.10060896421,
+      "lengthStuds": 7.40379471603,
+      "weightKg": 116.688242498,
+      "parents": [
+        "Bat",
+        "Barracuda"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/batacuda-side.webp",
+        "widthPx": 329,
+        "heightPx": 360,
+        "aspect": 0.9138888888888889,
+        "sha256": "3e15c0950b71e228a2e504df2858d58d8d75e4b3f97258580d1728c87f0947e7",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/batacuda-side.webp",
+            "widthPx": 329,
+            "heightPx": 360,
+            "aspect": 0.9138888888888889,
+            "sha256": "3e15c0950b71e228a2e504df2858d58d8d75e4b3f97258580d1728c87f0947e7"
+          },
+          "front": {
+            "src": "assets/size-review/batacuda-front.webp",
+            "widthPx": 423,
+            "heightPx": 360,
+            "aspect": 1.175,
+            "sha256": "901e297179507aba4b26abd6e6514087fdc5cbedae821d5ca9a128d0624a9c73"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "171b02fddcf7d2af1b15ecfc36ed98cba65f0e461b059a6c6dbdc0104b4d1509"
+    },
+    {
+      "id": "dragorilla",
+      "name": "Dragorilla",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 23.9091128244,
+      "lengthStuds": 29.8603718484,
+      "weightKg": 1168.93328348,
+      "parents": [
+        "Dragon",
+        "Gorilla"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/dragorilla-side.webp",
+        "widthPx": 449,
+        "heightPx": 360,
+        "aspect": 1.2472222222222222,
+        "sha256": "daec3546153f854597e4da8efdc1a64bbb63811313f5d4189064d7e699e7bb8d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/dragorilla-side.webp",
+            "widthPx": 449,
+            "heightPx": 360,
+            "aspect": 1.2472222222222222,
+            "sha256": "daec3546153f854597e4da8efdc1a64bbb63811313f5d4189064d7e699e7bb8d"
+          },
+          "front": {
+            "src": "assets/size-review/dragorilla-front.webp",
+            "widthPx": 362,
+            "heightPx": 360,
+            "aspect": 1.0055555555555555,
+            "sha256": "e1a5f5bebbfabf4836d0ce39512375964cc532a37f68c141424a6f10c45f90c6"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "6f2d420eb3f5f242518a1cef7b788d546a209ed224b108395fcd82cdda0020dd"
+    },
+    {
+      "id": "jellyphant",
+      "name": "Jellyphant",
+      "biome": "Deepwater Abyss",
+      "biomeId": "deep_ocean",
+      "rank": 9,
+      "heightStuds": 27.7036802459,
+      "lengthStuds": 28.0189257154,
+      "weightKg": 4606.91954686,
+      "parents": [
+        "Jellyfish",
+        "Elephant"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/jellyphant-side.webp",
+        "widthPx": 364,
+        "heightPx": 360,
+        "aspect": 1.011111111111111,
+        "sha256": "d59184303eb0f17adde4da0a86bb4f75459d20e3a1e26483be1be97f91e7de4c",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/jellyphant-side.webp",
+            "widthPx": 364,
+            "heightPx": 360,
+            "aspect": 1.011111111111111,
+            "sha256": "d59184303eb0f17adde4da0a86bb4f75459d20e3a1e26483be1be97f91e7de4c"
+          },
+          "front": {
+            "src": "assets/size-review/jellyphant-front.webp",
+            "widthPx": 334,
+            "heightPx": 360,
+            "aspect": 0.9277777777777778,
+            "sha256": "e86d049e26757b0d5619f9e32c1434870fb9987152c0e341e989c658459d8ac8"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "41bfd15ebdc285d356a6669b52076835c0f781d155de714832cc9be9233e87e7"
+    },
+    {
+      "id": "armadillope",
+      "name": "Armadillope",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 7.87534329195,
+      "lengthStuds": 8.64950657895,
+      "weightKg": 202.694564436,
+      "parents": [
+        "Armadillo",
+        "Antelope"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/armadillope-side.webp",
+        "widthPx": 395,
+        "heightPx": 360,
+        "aspect": 1.0972222222222223,
+        "sha256": "74a728a0e2f5e13861209b53072aba7eb54b0b3926b83de76c34391524756337",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/armadillope-side.webp",
+            "widthPx": 395,
+            "heightPx": 360,
+            "aspect": 1.0972222222222223,
+            "sha256": "74a728a0e2f5e13861209b53072aba7eb54b0b3926b83de76c34391524756337"
+          },
+          "front": {
+            "src": "assets/size-review/armadillope-front.webp",
+            "widthPx": 183,
+            "heightPx": 360,
+            "aspect": 0.5083333333333333,
+            "sha256": "12f9ddf68fc9e4b20405f8b8fc0164523d1460887841779a27269a3c478be0c3"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "7ddaba25546734d765e299be10c9dfdad9456e37f1054887959f0f0698613377"
+    },
+    {
+      "id": "porcupython",
+      "name": "Porcupython",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 2.59163204016,
+      "lengthStuds": 7.39196127222,
+      "weightKg": 199.660869351,
+      "parents": [
+        "Porcupine",
+        "Python"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/porcupython-side.webp",
+        "widthPx": 480,
+        "heightPx": 168,
+        "aspect": 2.857142857142857,
+        "sha256": "3244ba7f790a5237897feeecd348c18c2c1b2f6c9d01258cc3cb8edca44b999d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/porcupython-side.webp",
+            "widthPx": 480,
+            "heightPx": 168,
+            "aspect": 2.857142857142857,
+            "sha256": "3244ba7f790a5237897feeecd348c18c2c1b2f6c9d01258cc3cb8edca44b999d"
+          },
+          "front": {
+            "src": "assets/size-review/porcupython-front.webp",
+            "widthPx": 376,
+            "heightPx": 360,
+            "aspect": 1.0444444444444445,
+            "sha256": "2c0ddcb4d4bb4d49fe28087022d0a002bdd18b4b55687e86d43a494c4cf27793"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "7b3ab4f940fad248b791c2865fb166e4f4c66e53169f19267825176b49452301"
+    },
+    {
+      "id": "meerkabou",
+      "name": "Meerkabou",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 12.206952097,
+      "lengthStuds": 7.27908295597,
+      "weightKg": 687.885588733,
+      "parents": [
+        "Meerkat",
+        "Caribou"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/meerkabou-side.webp",
+        "widthPx": 215,
+        "heightPx": 360,
+        "aspect": 0.5972222222222222,
+        "sha256": "1825ba29b164128e940846c2cf3f6fc1b3de3feb7db0fb2af4cdad261869bc03",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/meerkabou-side.webp",
+            "widthPx": 215,
+            "heightPx": 360,
+            "aspect": 0.5972222222222222,
+            "sha256": "1825ba29b164128e940846c2cf3f6fc1b3de3feb7db0fb2af4cdad261869bc03"
+          },
+          "front": {
+            "src": "assets/size-review/meerkabou-front.webp",
+            "widthPx": 205,
+            "heightPx": 360,
+            "aspect": 0.5694444444444444,
+            "sha256": "e97a7af6a35261da4a3a161edf305063e35c1193645196b679dde2d788d81b00"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "900b60778feaa331e3a6cfec24d2ea2fd2501673d986c5e92ae05ddaf0a45c8a"
+    },
+    {
+      "id": "banaconda",
+      "name": "Bananaconda",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 3.68704883796,
+      "lengthStuds": 21.338198492,
+      "weightKg": 93.6202499172,
+      "parents": [
+        "Banana",
+        "Anaconda"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/banaconda-side.webp",
+        "widthPx": 480,
+        "heightPx": 83,
+        "aspect": 5.783132530120482,
+        "sha256": "f005c0ae89ff0714b42dd590eae229a757b4b93564a50c667bb9d06b9ea02e3a",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/banaconda-side.webp",
+            "widthPx": 480,
+            "heightPx": 83,
+            "aspect": 5.783132530120482,
+            "sha256": "f005c0ae89ff0714b42dd590eae229a757b4b93564a50c667bb9d06b9ea02e3a"
+          },
+          "front": {
+            "src": "assets/size-review/banaconda-front.webp",
+            "widthPx": 325,
+            "heightPx": 360,
+            "aspect": 0.9027777777777778,
+            "sha256": "d7d9277c4e0f69e5e30b2033b4e131154f7757535fee9175c8e9c8d5c14bd895"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "3a5fbd34c9e55be86c1dbe6548d90f2451f701d9f2513b2c818f72763de49d24"
+    },
+    {
+      "id": "peacobara",
+      "name": "Peacockybara",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 9.43807715682,
+      "lengthStuds": 9.84375,
+      "weightKg": 611.932416916,
+      "parents": [
+        "Peacock",
+        "Capybara"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/peacobara-side.webp",
+        "widthPx": 376,
+        "heightPx": 360,
+        "aspect": 1.0444444444444445,
+        "sha256": "de6b600bd3a7cecf3879da2c3b9d5c7173d21ee7390ba0f80a7cc0d113c6958d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/peacobara-side.webp",
+            "widthPx": 376,
+            "heightPx": 360,
+            "aspect": 1.0444444444444445,
+            "sha256": "de6b600bd3a7cecf3879da2c3b9d5c7173d21ee7390ba0f80a7cc0d113c6958d"
+          },
+          "front": {
+            "src": "assets/size-review/peacobara-front.webp",
+            "widthPx": 364,
+            "heightPx": 360,
+            "aspect": 1.011111111111111,
+            "sha256": "b48290b4d9a9c31f682e821d3e2f1024de5ceb376bc31e3e449a615837e42db3"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "826ea5cb7bdc64a6c951aecf0e23e32279056fedd6fa60c3c613501a6dfb8e2d"
+    },
+    {
+      "id": "crabuki",
+      "name": "Crabanuki",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 4.66891380997,
+      "lengthStuds": 7.40375405282,
+      "weightKg": 281.9599117,
+      "parents": [
+        "Crab",
+        "Tanuki"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/crabuki-side.webp",
+        "widthPx": 480,
+        "heightPx": 302,
+        "aspect": 1.5894039735099337,
+        "sha256": "e43383e09fc9af13d38635d50cb611f362a8b7a4d537a8b3d5c35110a454ea72",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/crabuki-side.webp",
+            "widthPx": 480,
+            "heightPx": 302,
+            "aspect": 1.5894039735099337,
+            "sha256": "e43383e09fc9af13d38635d50cb611f362a8b7a4d537a8b3d5c35110a454ea72"
+          },
+          "front": {
+            "src": "assets/size-review/crabuki-front.webp",
+            "widthPx": 438,
+            "heightPx": 360,
+            "aspect": 1.2166666666666666,
+            "sha256": "3b7b49587f516e685ed13c94a7421223788df33561e778d188a448f752ffc7ff"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "79d421ed1b4258a72ac981854f320254635657526ea4efbcde4cd0cabe3bfec7"
+    },
+    {
+      "id": "tricerahops",
+      "name": "Tricerahops",
+      "biome": "Lost World",
+      "biomeId": "lost_world",
+      "rank": 13,
+      "heightStuds": 27.0200506371,
+      "lengthStuds": 31.3112419146,
+      "weightKg": 7394.98731801,
+      "parents": [
+        "Triceratops",
+        "Cane Toad"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/tricerahops-side.webp",
+        "widthPx": 417,
+        "heightPx": 360,
+        "aspect": 1.1583333333333334,
+        "sha256": "7d603c6a144547af5a5ee1e5d5aae173ada87c7f272f2222f76c70f13dba7281",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/tricerahops-side.webp",
+            "widthPx": 417,
+            "heightPx": 360,
+            "aspect": 1.1583333333333334,
+            "sha256": "7d603c6a144547af5a5ee1e5d5aae173ada87c7f272f2222f76c70f13dba7281"
+          },
+          "front": {
+            "src": "assets/size-review/tricerahops-front.webp",
+            "widthPx": 392,
+            "heightPx": 360,
+            "aspect": 1.0888888888888888,
+            "sha256": "e63bde4112eb9b5d8f95e7a78578a89005e19723511a3d8f8ab2826f3b080db0"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "5cd1deeca89bdfdf738650a28200de5ffc72b8317b8067a2c0dc975ea9e0bc0d"
+    },
+    {
+      "id": "platypuffin",
+      "name": "Platypuffin",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 5.81756921396,
+      "lengthStuds": 6.65100796035,
+      "weightKg": 97.9597080032,
+      "parents": [
+        "Platypus",
+        "Atlantic Puffin"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/platypuffin-side.webp",
+        "widthPx": 412,
+        "heightPx": 360,
+        "aspect": 1.1444444444444444,
+        "sha256": "a5771562f3c2dc92f50f5eed8bef4a0b83b1ab50ad6dd36ff1e06dc67001d666",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/platypuffin-side.webp",
+            "widthPx": 412,
+            "heightPx": 360,
+            "aspect": 1.1444444444444444,
+            "sha256": "a5771562f3c2dc92f50f5eed8bef4a0b83b1ab50ad6dd36ff1e06dc67001d666"
+          },
+          "front": {
+            "src": "assets/size-review/platypuffin-front.webp",
+            "widthPx": 293,
+            "heightPx": 360,
+            "aspect": 0.8138888888888889,
+            "sha256": "feb0d65a310a36c08a0f3e8826ef8ba39f3b1430e27d05a672dcbe933c12bf76"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "4874fba68f0983b49ecff9e0f3f004d73449e0133a93bd021b6e9966696f30cb"
+    },
+    {
+      "id": "clownurchin",
+      "name": "Clownurchin",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 6.51866965028,
+      "lengthStuds": 6.45902921279,
+      "weightKg": 2659.84378867,
+      "parents": [
+        "Clownfish",
+        "Sea Urchin"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/clownurchin-side.webp",
+        "widthPx": 356,
+        "heightPx": 360,
+        "aspect": 0.9888888888888889,
+        "sha256": "a7731a837b5e8f0d035c3e2c93273a8c8ad0e0d46a3b7b0918a8749b9892aeb6",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/clownurchin-side.webp",
+            "widthPx": 356,
+            "heightPx": 360,
+            "aspect": 0.9888888888888889,
+            "sha256": "a7731a837b5e8f0d035c3e2c93273a8c8ad0e0d46a3b7b0918a8749b9892aeb6"
+          },
+          "front": {
+            "src": "assets/size-review/clownurchin-front.webp",
+            "widthPx": 347,
+            "heightPx": 360,
+            "aspect": 0.9638888888888889,
+            "sha256": "ade199bb11d18f9c8a4be5b1ced164203a31213740b12ce394ae5a3087ae599b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "b3d7fae1918ca7f79e0aed4e5bc53042ab2871d330c4e1fb1ac8dc2410592bd3"
+    },
+    {
+      "id": "chinchillark",
+      "name": "Chinchillark",
+      "biome": "Cloudtop Cliffs",
+      "biomeId": "sky_mountains",
+      "rank": 11,
+      "heightStuds": 7.63058295275,
+      "lengthStuds": 6.93412063488,
+      "weightKg": 288.494974179,
+      "parents": [
+        "Long-tailed Chinchilla",
+        "Eurasian Skylark"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/chinchillark-side.webp",
+        "widthPx": 327,
+        "heightPx": 360,
+        "aspect": 0.9083333333333333,
+        "sha256": "8860768873a2c7a837f35cf9df72f4178d2dac33e80c788cce0add3c53b73b13",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/chinchillark-side.webp",
+            "widthPx": 327,
+            "heightPx": 360,
+            "aspect": 0.9083333333333333,
+            "sha256": "8860768873a2c7a837f35cf9df72f4178d2dac33e80c788cce0add3c53b73b13"
+          },
+          "front": {
+            "src": "assets/size-review/chinchillark-front.webp",
+            "widthPx": 403,
+            "heightPx": 360,
+            "aspect": 1.1194444444444445,
+            "sha256": "d1b48c51bb32a08877519e44e0c2c42cdd1d2f74bcc7b95f5abdfba3abc7a49c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "c31f010a2c963bd0f30c0401cb6b3c47832c09e38a6ed4378357eb5f820c8112"
+    },
+    {
+      "id": "badgermunk",
+      "name": "Badgermunk",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 6.94393880169,
+      "lengthStuds": 7.09682377929,
+      "weightKg": 164.577208192,
+      "parents": [
+        "American Badger",
+        "Eastern Chipmunk"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "fc8a3d70d078046f848bc98d3e25d83a7debc9e1859a821f9fe205a978f214e1"
+    },
+    {
+      "id": "albatrossaurus",
+      "name": "Albatrossaurus Rex",
+      "biome": "Lost World",
+      "biomeId": "lost_world",
+      "rank": 13,
+      "heightStuds": 24.6622759404,
+      "lengthStuds": 32.027060423,
+      "weightKg": 2839.94364964,
+      "parents": [
+        "Tyrannosaurus rex",
+        "Albatross"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/albatrossaurus-side.webp",
+        "widthPx": 467,
+        "heightPx": 360,
+        "aspect": 1.2972222222222223,
+        "sha256": "45e3a9dc7bbd88850c24841df39f36f10503486d3ad90aa7f7fd4e9b3715685c",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/albatrossaurus-side.webp",
+            "widthPx": 467,
+            "heightPx": 360,
+            "aspect": 1.2972222222222223,
+            "sha256": "45e3a9dc7bbd88850c24841df39f36f10503486d3ad90aa7f7fd4e9b3715685c"
+          },
+          "front": {
+            "src": "assets/size-review/albatrossaurus-front.webp",
+            "widthPx": 404,
+            "heightPx": 360,
+            "aspect": 1.1222222222222222,
+            "sha256": "fef193e813f4e4896c48f28aeacc14db686a79260f41d96f1813fbaaa289f24a"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "18297f113115d4d3d3751ef58f86ba227099a1cae0252d464d5bf2df231733a0"
+    },
+    {
+      "id": "bearbecue",
+      "name": "Bearbecue",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 10.3782583082,
+      "lengthStuds": 14.7358141447,
+      "weightKg": 909.633341763,
+      "parents": [
+        "Brown Bear",
+        "Phoenix"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/bearbecue-side.webp",
+        "widthPx": 480,
+        "heightPx": 338,
+        "aspect": 1.4201183431952662,
+        "sha256": "839ddb9939f3f64bda5a11e21dcf521ff9b0d49df1ab2dbbb16deadb5d6fa127",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/bearbecue-side.webp",
+            "widthPx": 480,
+            "heightPx": 338,
+            "aspect": 1.4201183431952662,
+            "sha256": "839ddb9939f3f64bda5a11e21dcf521ff9b0d49df1ab2dbbb16deadb5d6fa127"
+          },
+          "front": {
+            "src": "assets/size-review/bearbecue-front.webp",
+            "widthPx": 392,
+            "heightPx": 360,
+            "aspect": 1.0888888888888888,
+            "sha256": "936af4e01245fdad3f7b86e552e9e690eea21f4508820b1a8eedb1d987ee009c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "3750e592357a01b38972fdddec269d9252c25f85b235d68cef7f4e242ef5bb35"
+    },
+    {
+      "id": "donkeyote",
+      "name": "Donkeyote",
+      "biome": "Clover Farm",
+      "biomeId": "farmland",
+      "rank": 2,
+      "heightStuds": 9.84656415219,
+      "lengthStuds": 11.0749015214,
+      "weightKg": 760.385617826,
+      "parents": [
+        "Donkey",
+        "Coyote"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/donkeyote-side.webp",
+        "widthPx": 405,
+        "heightPx": 360,
+        "aspect": 1.125,
+        "sha256": "be2772f564d5c25b8295298a200f9f7f4d60668d4c8cacc92d3eb1b6b1213f06",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/donkeyote-side.webp",
+            "widthPx": 405,
+            "heightPx": 360,
+            "aspect": 1.125,
+            "sha256": "be2772f564d5c25b8295298a200f9f7f4d60668d4c8cacc92d3eb1b6b1213f06"
+          },
+          "front": {
+            "src": "assets/size-review/donkeyote-front.webp",
+            "widthPx": 227,
+            "heightPx": 360,
+            "aspect": 0.6305555555555555,
+            "sha256": "35dab11a79f427299266d2cf10c85760e6bcc461e1dc728e1dfb4c806071fa80"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "fad99759fbb7c70b750ae01ebd04597ce277cca5ad8662579818b8260912b053"
+    },
+    {
+      "id": "goosemoose",
+      "name": "Goosemoose",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 16.2872867647,
+      "lengthStuds": 11.1839232894,
+      "weightKg": 1647.82107209,
+      "parents": [
+        "Canada Goose",
+        "Moose"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/goosemoose-side.webp",
+        "widthPx": 247,
+        "heightPx": 360,
+        "aspect": 0.6861111111111111,
+        "sha256": "53d96d26347dc31bebf2e0aa679f24a135e4771f324a9e371ff3bd8095840451",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/goosemoose-side.webp",
+            "widthPx": 247,
+            "heightPx": 360,
+            "aspect": 0.6861111111111111,
+            "sha256": "53d96d26347dc31bebf2e0aa679f24a135e4771f324a9e371ff3bd8095840451"
+          },
+          "front": {
+            "src": "assets/size-review/goosemoose-front.webp",
+            "widthPx": 352,
+            "heightPx": 360,
+            "aspect": 0.9777777777777777,
+            "sha256": "21dfa4ab2cb7892331287a780e5e942b510072d6653a9fae1893dd8bcbe1d7e0"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "9b406a5c365ce43b542d61eb618a2df2b9dafe7ff4efbb4b7636e0a96d5f5afa"
+    },
+    {
+      "id": "iguanarwhal",
+      "name": "Iguanarwhal",
+      "biome": "Deepwater Abyss",
+      "biomeId": "deep_ocean",
+      "rank": 9,
+      "heightStuds": 10.9980751919,
+      "lengthStuds": 24.9772194167,
+      "weightKg": 3891.8593538,
+      "parents": [
+        "Grand Cayman Blue Iguana",
+        "Narwhal"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/iguanarwhal-side.webp",
+        "widthPx": 480,
+        "heightPx": 211,
+        "aspect": 2.2748815165876777,
+        "sha256": "984e8b102a33931a408872d97332cf0eb498b922d56f4380ee2f81d6e526dffc",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/iguanarwhal-side.webp",
+            "widthPx": 480,
+            "heightPx": 211,
+            "aspect": 2.2748815165876777,
+            "sha256": "984e8b102a33931a408872d97332cf0eb498b922d56f4380ee2f81d6e526dffc"
+          },
+          "front": {
+            "src": "assets/size-review/iguanarwhal-front.webp",
+            "widthPx": 480,
+            "heightPx": 302,
+            "aspect": 1.5894039735099337,
+            "sha256": "662e7104c279eba76fb078b60e2605300ee4bfae18fed9812fa7fa489ad5a199"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "45699d3b42ccd73b6a9d82f49ce91cb0fa08d75ded43dde416030c63fe3701f3"
+    },
+    {
+      "id": "lobsteray",
+      "name": "Lobsteray",
+      "biome": "Rainbow Coral Reef",
+      "biomeId": "coral_reef",
+      "rank": 7,
+      "heightStuds": 4.49945015278,
+      "lengthStuds": 7.74538642548,
+      "weightKg": 159.720696181,
+      "parents": [
+        "American Lobster",
+        "Cownose Ray"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/lobsteray-side.webp",
+        "widthPx": 480,
+        "heightPx": 279,
+        "aspect": 1.7204301075268817,
+        "sha256": "207ef5bfe0922240e2480cac9d378f7028717389ebd9ee8fa125b6f72d1eabba",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/lobsteray-side.webp",
+            "widthPx": 480,
+            "heightPx": 279,
+            "aspect": 1.7204301075268817,
+            "sha256": "207ef5bfe0922240e2480cac9d378f7028717389ebd9ee8fa125b6f72d1eabba"
+          },
+          "front": {
+            "src": "assets/size-review/lobsteray-front.webp",
+            "widthPx": 480,
+            "heightPx": 332,
+            "aspect": 1.4457831325301205,
+            "sha256": "844797e9edf77212da586b5a2e5c2e926c7374d97b04b1a7099a3f3cdf0088f2"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "d8a26acff24b689e6424c97acd22abf1679d188e46045cc381464747480e85ac"
+    },
+    {
+      "id": "geckostrich",
+      "name": "Geckostrich",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 10.9886924342,
+      "lengthStuds": 8.97264262598,
+      "weightKg": 378.665292141,
+      "parents": [
+        "Leopard Gecko",
+        "Ostrich"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/geckostrich-side.webp",
+        "widthPx": 294,
+        "heightPx": 360,
+        "aspect": 0.8166666666666667,
+        "sha256": "64418c30fb4ab69c0983fcf956d934ddea16b86511bfe6b3f230651be9f66f3b",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/geckostrich-side.webp",
+            "widthPx": 294,
+            "heightPx": 360,
+            "aspect": 0.8166666666666667,
+            "sha256": "64418c30fb4ab69c0983fcf956d934ddea16b86511bfe6b3f230651be9f66f3b"
+          },
+          "front": {
+            "src": "assets/size-review/geckostrich-front.webp",
+            "widthPx": 343,
+            "heightPx": 360,
+            "aspect": 0.9527777777777777,
+            "sha256": "6c64647cdcb179c727120ebee1d2dd7d1c60f213de59931a200847d9554e4f0b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "488d499d5fe2a5c57fa1e4f93f644c9371d2086ef5ef6d440189ef391cb8e946"
+    },
+    {
+      "id": "harpyeena",
+      "name": "Harpyeena",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 8.66249173297,
+      "lengthStuds": 9.8699323602,
+      "weightKg": 507.005197004,
+      "parents": [
+        "Harpy Eagle",
+        "Spotted Hyena"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/harpyeena-side.webp",
+        "widthPx": 410,
+        "heightPx": 360,
+        "aspect": 1.1388888888888888,
+        "sha256": "22b13d91d5e8f2e1fe9c969a1c10b1533ed35375455928ea5e2334a25a9bcff0",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/harpyeena-side.webp",
+            "widthPx": 410,
+            "heightPx": 360,
+            "aspect": 1.1388888888888888,
+            "sha256": "22b13d91d5e8f2e1fe9c969a1c10b1533ed35375455928ea5e2334a25a9bcff0"
+          },
+          "front": {
+            "src": "assets/size-review/harpyeena-front.webp",
+            "widthPx": 377,
+            "heightPx": 360,
+            "aspect": 1.0472222222222223,
+            "sha256": "29c06bc337ee4d579d4c269a016576bd3bf3fd856c6e9983d8a2b96d22135190"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "d80f2a85c1bf978f14bb9916c79a76bf9e5ba261fb1b8c0c10cf38ff529dd2ca"
+    },
+    {
+      "id": "jerboar",
+      "name": "Jerboar",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 7.08416871256,
+      "lengthStuds": 8.83159354441,
+      "weightKg": 328.982428034,
+      "parents": [
+        "Euphrates Jerboa",
+        "Eurasian Wild Boar"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/jerboar-side.webp",
+        "widthPx": 449,
+        "heightPx": 360,
+        "aspect": 1.2472222222222222,
+        "sha256": "d96c4972a98e9a00e70e6ec730159ddb19b07bdf875ccf866ab160077d717716",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/jerboar-side.webp",
+            "widthPx": 449,
+            "heightPx": 360,
+            "aspect": 1.2472222222222222,
+            "sha256": "d96c4972a98e9a00e70e6ec730159ddb19b07bdf875ccf866ab160077d717716"
+          },
+          "front": {
+            "src": "assets/size-review/jerboar-front.webp",
+            "widthPx": 265,
+            "heightPx": 360,
+            "aspect": 0.7361111111111112,
+            "sha256": "d2c7d2d8bf052546247e5f43f94ae1f2450833b314c06bdaf07aac42e17aeb02"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "8963bed34c98552242008e5a059f9af49e3591840db9ca2f7be99c1f72d86454"
+    },
+    {
+      "id": "pangolinx",
+      "name": "Pangolinx",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 6.65675810131,
+      "lengthStuds": 7.35748344607,
+      "weightKg": 138.913444819,
+      "parents": [
+        "White-bellied Pangolin",
+        "Canada Lynx"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/pangolinx-side.webp",
+        "widthPx": 398,
+        "heightPx": 360,
+        "aspect": 1.1055555555555556,
+        "sha256": "a8c4ce8a43a57d2d1c67d5fe538344e8b775bcd6ba940719274bef025a22657e",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/pangolinx-side.webp",
+            "widthPx": 398,
+            "heightPx": 360,
+            "aspect": 1.1055555555555556,
+            "sha256": "a8c4ce8a43a57d2d1c67d5fe538344e8b775bcd6ba940719274bef025a22657e"
+          },
+          "front": {
+            "src": "assets/size-review/pangolinx-front.webp",
+            "widthPx": 180,
+            "heightPx": 360,
+            "aspect": 0.5,
+            "sha256": "70fc47927ca54ea2770d44fd02d30752ba32c2671875309090303f8b26b3c674"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "139c14441c0dcec9d5993385fd42fe855931448d23eaeb3da3037791bdf7aca9"
+    },
+    {
+      "id": "shrimpanzee",
+      "name": "Shrimpanzee",
+      "biome": "Deepwater Abyss",
+      "biomeId": "deep_ocean",
+      "rank": 9,
+      "heightStuds": 6.14332955215,
+      "lengthStuds": 8.06060620295,
+      "weightKg": 678.138083478,
+      "parents": [
+        "Pink Shrimp",
+        "Chimpanzee"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/shrimpanzee-side.webp",
+        "widthPx": 472,
+        "heightPx": 360,
+        "aspect": 1.3111111111111111,
+        "sha256": "214cfd279b859459c1304f09825cd59d8d3a37e0bfb64696d70e40942fce4ee1",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/shrimpanzee-side.webp",
+            "widthPx": 472,
+            "heightPx": 360,
+            "aspect": 1.3111111111111111,
+            "sha256": "214cfd279b859459c1304f09825cd59d8d3a37e0bfb64696d70e40942fce4ee1"
+          },
+          "front": {
+            "src": "assets/size-review/shrimpanzee-front.webp",
+            "widthPx": 327,
+            "heightPx": 360,
+            "aspect": 0.9083333333333333,
+            "sha256": "adb2cb575495bfd4727dcf8a999c29f84f38b8438f60a0a7a4b1bda091f7a128"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "9ddf8dfdfd59009f76b1f2609f6f65e7d3add5d9ad12b7e90c482e7fa9aaa92f"
+    },
+    {
+      "id": "vulturkey",
+      "name": "Vulturkey",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 7.56424082279,
+      "lengthStuds": 4.8868257279,
+      "weightKg": 185.059639087,
+      "parents": [
+        "Turkey Vulture",
+        "Wild Turkey"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/vulturkey-side.webp",
+        "widthPx": 233,
+        "heightPx": 360,
+        "aspect": 0.6472222222222223,
+        "sha256": "d125194dc9e232f122f1e9797921645f02be61126723e037a9b4e796cfb465ae",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/vulturkey-side.webp",
+            "widthPx": 233,
+            "heightPx": 360,
+            "aspect": 0.6472222222222223,
+            "sha256": "d125194dc9e232f122f1e9797921645f02be61126723e037a9b4e796cfb465ae"
+          },
+          "front": {
+            "src": "assets/size-review/vulturkey-front.webp",
+            "widthPx": 354,
+            "heightPx": 360,
+            "aspect": 0.9833333333333333,
+            "sha256": "9bfab619b0ef4989daf16c99bf2c32cc55f00ad7690d3b83ef34facde000aab1"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "d1be62df19f4b60929c5292b65b2da054d131a13b50ea0c463729e0425fd3c03"
+    },
+    {
+      "id": "humminglow",
+      "name": "Humminglow",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 5.66669270752,
+      "lengthStuds": 4.47026360818,
+      "weightKg": 31.2070783754,
+      "parents": [
+        "Ruby-throated Hummingbird",
+        "Big Dipper Firefly"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/humminglow-side.webp",
+        "widthPx": 284,
+        "heightPx": 360,
+        "aspect": 0.7888888888888889,
+        "sha256": "ed50b70631b08edb53c4a7fe129d41b6d33c5c08b4ac786b15440be2bd0c43d3",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/humminglow-side.webp",
+            "widthPx": 284,
+            "heightPx": 360,
+            "aspect": 0.7888888888888889,
+            "sha256": "ed50b70631b08edb53c4a7fe129d41b6d33c5c08b4ac786b15440be2bd0c43d3"
+          },
+          "front": {
+            "src": "assets/size-review/humminglow-front.webp",
+            "widthPx": 389,
+            "heightPx": 360,
+            "aspect": 1.0805555555555555,
+            "sha256": "00e2cd27db29b9729e7a4c8c9ab2b665c8ca652e3fe45e2961b79f8b4b381417"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "3b5352de0a3baa3c615255dd02d10c58846e0bdc3b9eb5c08c91dc78861973a1"
+    },
+    {
+      "id": "glidigan",
+      "name": "Sugarwing",
+      "biome": "Cloudtop Cliffs",
+      "biomeId": "sky_mountains",
+      "rank": 11,
+      "heightStuds": 5.75813740867,
+      "lengthStuds": 7.8108449405,
+      "weightKg": 149.321948456,
+      "parents": [
+        "Sugar Glider",
+        "White-tailed Ptarmigan"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/glidigan-side.webp",
+        "widthPx": 480,
+        "heightPx": 353,
+        "aspect": 1.3597733711048159,
+        "sha256": "58a577c45486a51e3842e9266b57f5c644b302f7f0df340db3fcdc02d00fb86b",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/glidigan-side.webp",
+            "widthPx": 480,
+            "heightPx": 353,
+            "aspect": 1.3597733711048159,
+            "sha256": "58a577c45486a51e3842e9266b57f5c644b302f7f0df340db3fcdc02d00fb86b"
+          },
+          "front": {
+            "src": "assets/size-review/glidigan-front.webp",
+            "widthPx": 422,
+            "heightPx": 360,
+            "aspect": 1.1722222222222223,
+            "sha256": "58cfd47c47df308856fd6cbbde7527b9c4fc93c39091d9cfd27f0db99c2d6c6b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "23ba85ae7acd237efa2672579ef8229e5982fed45cd050926c4eff3a64350a19"
+    },
+    {
+      "id": "quokkaflash",
+      "name": "Quokkacopter",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 5.60604426119,
+      "lengthStuds": 6.76019660617,
+      "weightKg": 202.4488468,
+      "parents": [
+        "Quokka",
+        "Common Green Darner Dragonfly"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/quokkaflash-side.webp",
+        "widthPx": 434,
+        "heightPx": 360,
+        "aspect": 1.2055555555555555,
+        "sha256": "71493fa03ec3310b490ce68ec4afd0043fc694fe237b6939458fa7e7a42beaa2",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/quokkaflash-side.webp",
+            "widthPx": 434,
+            "heightPx": 360,
+            "aspect": 1.2055555555555555,
+            "sha256": "71493fa03ec3310b490ce68ec4afd0043fc694fe237b6939458fa7e7a42beaa2"
+          },
+          "front": {
+            "src": "assets/size-review/quokkaflash-front.webp",
+            "widthPx": 476,
+            "heightPx": 360,
+            "aspect": 1.3222222222222222,
+            "sha256": "3c4aa55b2972af98be1d11918c56087af128a46087e2abc660e19344ad8b876f"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "ebb7800e35c74e8654bbce1922e92a284dc83cd904304ba412eab5054b2d9075"
+    },
+    {
+      "id": "manapill",
+      "name": "Manapill",
+      "biome": "Ripplewater Lake",
+      "biomeId": "lake",
+      "rank": 3,
+      "heightStuds": 10.6256966626,
+      "lengthStuds": 14.8244861826,
+      "weightKg": 1059.52027083,
+      "parents": [
+        "Florida Manatee",
+        "Common Pillbug"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/manapill-side.webp",
+        "widthPx": 480,
+        "heightPx": 344,
+        "aspect": 1.3953488372093024,
+        "sha256": "fa97436c63305b033b89fa8fa69a911cf74c47c051f96a85942cb50ec3402c2b",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/manapill-side.webp",
+            "widthPx": 480,
+            "heightPx": 344,
+            "aspect": 1.3953488372093024,
+            "sha256": "fa97436c63305b033b89fa8fa69a911cf74c47c051f96a85942cb50ec3402c2b"
+          },
+          "front": {
+            "src": "assets/size-review/manapill-front.webp",
+            "widthPx": 368,
+            "heightPx": 360,
+            "aspect": 1.0222222222222221,
+            "sha256": "3af86ba4d58713100de1874cff98c9395aaf9dc37d0bc23c1112a5d0dd3e247e"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "e05c6a887953b286e1b325cd387220cfcabdeb1f6abcd2b32f5fe5a2059579b5"
+    },
+    {
+      "id": "ladymole",
+      "name": "Ladymole",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 4.0990111331,
+      "lengthStuds": 5.83673487411,
+      "weightKg": 98.6992527431,
+      "parents": [
+        "Eastern Mole",
+        "Seven-spotted Lady Beetle"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/ladymole-side.webp",
+        "widthPx": 480,
+        "heightPx": 337,
+        "aspect": 1.42433234421365,
+        "sha256": "63d339058519b6b076bb593521586f7ccaea5accf015fdcd46ece5ed86098573",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/ladymole-side.webp",
+            "widthPx": 480,
+            "heightPx": 337,
+            "aspect": 1.42433234421365,
+            "sha256": "63d339058519b6b076bb593521586f7ccaea5accf015fdcd46ece5ed86098573"
+          },
+          "front": {
+            "src": "assets/size-review/ladymole-front.webp",
+            "widthPx": 425,
+            "heightPx": 360,
+            "aspect": 1.1805555555555556,
+            "sha256": "13cc48a7d72c1e0c41770288bad0e8a43535e026712833db6f801639c0c02b3d"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "27971f8da5902ee6d60cca0f0e31b83d80012e5e4b1415928947c674ebf206b0"
+    },
+    {
+      "id": "thorny-mantis",
+      "name": "Thorny Mantis",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 6.19672914165,
+      "lengthStuds": 7.37659057846,
+      "weightKg": 604.343156705,
+      "parents": [
+        "Thorny Devil",
+        "Praying Mantis"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/thorny-mantis-side.webp",
+        "widthPx": 428,
+        "heightPx": 360,
+        "aspect": 1.1888888888888889,
+        "sha256": "33986af0890a25d1730a6989ee5c65fd080d8bd1046c004273f666b7f1cd5d2f",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/thorny-mantis-side.webp",
+            "widthPx": 428,
+            "heightPx": 360,
+            "aspect": 1.1888888888888889,
+            "sha256": "33986af0890a25d1730a6989ee5c65fd080d8bd1046c004273f666b7f1cd5d2f"
+          },
+          "front": {
+            "src": "assets/size-review/thorny-mantis-front.webp",
+            "widthPx": 339,
+            "heightPx": 360,
+            "aspect": 0.9416666666666667,
+            "sha256": "b0ab65c28cddadf8effefd9688fba15f1c0fd7ebc069c757cc653b2873c20986"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "dc62416dff2a53f4dbe8bfd6c50be641fd63de8748f967b976344c2efc81683c"
+    },
+    {
+      "id": "kiwi",
+      "name": "Treewi",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 6.98762844027,
+      "lengthStuds": 6.27270862146,
+      "weightKg": 105.789678952,
+      "parents": [
+        "Kiwi",
+        "Ent"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/kiwi-side.webp",
+        "widthPx": 323,
+        "heightPx": 360,
+        "aspect": 0.8972222222222223,
+        "sha256": "887d1d1c88f7e4006f07c8dae5af03982e6e9f923753ba58ded141f3342dfcfb",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/kiwi-side.webp",
+            "widthPx": 323,
+            "heightPx": 360,
+            "aspect": 0.8972222222222223,
+            "sha256": "887d1d1c88f7e4006f07c8dae5af03982e6e9f923753ba58ded141f3342dfcfb"
+          },
+          "front": {
+            "src": "assets/size-review/kiwi-front.webp",
+            "widthPx": 269,
+            "heightPx": 360,
+            "aspect": 0.7472222222222222,
+            "sha256": "13f938343e5a9b0b857609d682ee43fe7fc4f90aadc1c161c5e816cc8b50c07b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "7a05b060c41e48b3d71a568ecfb6fa624c8a19f7c51eaec717b5229110c696ac"
+    },
+    {
+      "id": "skant",
+      "name": "Skunkle Ant",
+      "biome": "Acorn Woods",
+      "biomeId": "forest",
+      "rank": 4,
+      "heightStuds": 4.40686495464,
+      "lengthStuds": 6.87216749293,
+      "weightKg": 142.654727059,
+      "parents": [
+        "Striped Skunk",
+        "Black Garden Ant"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/skant-side.webp",
+        "widthPx": 480,
+        "heightPx": 308,
+        "aspect": 1.5584415584415585,
+        "sha256": "a43fcd53ba1ee513ef3e232eb71d8b8a967addeaa028136110be210620d1568d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/skant-side.webp",
+            "widthPx": 480,
+            "heightPx": 308,
+            "aspect": 1.5584415584415585,
+            "sha256": "a43fcd53ba1ee513ef3e232eb71d8b8a967addeaa028136110be210620d1568d"
+          },
+          "front": {
+            "src": "assets/size-review/skant-front.webp",
+            "widthPx": 290,
+            "heightPx": 360,
+            "aspect": 0.8055555555555556,
+            "sha256": "a7d3cba4c25c8367104e0b19e7ab3c2bab8e98d47f09bfabb8589e0dbea3935c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "228c69c61e5c91d85d7eb27a6a4f1324f45135ad937efd241ed1e88d4c98e783"
+    },
+    {
+      "id": "ferretwyrm",
+      "name": "Ferretwyrm",
+      "biome": "Cloudtop Cliffs",
+      "biomeId": "sky_mountains",
+      "rank": 11,
+      "heightStuds": 11.8537364845,
+      "lengthStuds": 30.4060888765,
+      "weightKg": 1234.200652,
+      "parents": [
+        "Ferret",
+        "Dragon"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/ferretwyrm-side.webp",
+        "widthPx": 480,
+        "heightPx": 187,
+        "aspect": 2.5668449197860963,
+        "sha256": "cd28034f1c289fb940d0427bb972e7d69427ef39b81afe6f743ba5f05b02770a",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/ferretwyrm-side.webp",
+            "widthPx": 480,
+            "heightPx": 187,
+            "aspect": 2.5668449197860963,
+            "sha256": "cd28034f1c289fb940d0427bb972e7d69427ef39b81afe6f743ba5f05b02770a"
+          },
+          "front": {
+            "src": "assets/size-review/ferretwyrm-front.webp",
+            "widthPx": 210,
+            "heightPx": 360,
+            "aspect": 0.5833333333333334,
+            "sha256": "9753509e1ec234cb60b8fc8aac7c0927fa9169fede6de322697512c532f74f46"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "c06656d3cbf1bf87e7d69b75b6cf35f70098b3ce3d238ed15abbcbc8c69d92d1"
+    },
+    {
+      "id": "tapirrot",
+      "name": "Tapirrot",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 11.790667922,
+      "lengthStuds": 12.6846217105,
+      "weightKg": 1059.60547452,
+      "parents": [
+        "Tapir",
+        "Scarlet Macaw"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/tapirrot-side.webp",
+        "widthPx": 387,
+        "heightPx": 360,
+        "aspect": 1.075,
+        "sha256": "74fe53b1c7dee2b4cae498199c4de439c42a48beaa3dcf90ba96a0e8ea6c3886",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/tapirrot-side.webp",
+            "widthPx": 387,
+            "heightPx": 360,
+            "aspect": 1.075,
+            "sha256": "74fe53b1c7dee2b4cae498199c4de439c42a48beaa3dcf90ba96a0e8ea6c3886"
+          },
+          "front": {
+            "src": "assets/size-review/tapirrot-front.webp",
+            "widthPx": 328,
+            "heightPx": 360,
+            "aspect": 0.9111111111111111,
+            "sha256": "8d9bdb15b949f7212388a21898783e4057cb16de7b18c0938a418bf68625546c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "75b93c46ae2b83b0671f332c3a085d71f31341e69cca36179126aff269bec5c2"
+    },
+    {
+      "id": "millimouse",
+      "name": "Squeakapede",
+      "biome": "Sunnyside Backyard",
+      "biomeId": "backyard",
+      "rank": 1,
+      "heightStuds": 1.82439401468,
+      "lengthStuds": 6.12057474729,
+      "weightKg": 25.4815892804,
+      "parents": [
+        "Millipede",
+        "Mouse"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/millimouse-side.webp",
+        "widthPx": 480,
+        "heightPx": 143,
+        "aspect": 3.3566433566433567,
+        "sha256": "60a5143b518906f752498c508348e8e797f30f8a22e6e6f82de790a56a134f2f",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/millimouse-side.webp",
+            "widthPx": 480,
+            "heightPx": 143,
+            "aspect": 3.3566433566433567,
+            "sha256": "60a5143b518906f752498c508348e8e797f30f8a22e6e6f82de790a56a134f2f"
+          },
+          "front": {
+            "src": "assets/size-review/millimouse-front.webp",
+            "widthPx": 385,
+            "heightPx": 360,
+            "aspect": 1.0694444444444444,
+            "sha256": "87d6dea8c0020c5f055180dd0382b4a3b970268e6fac6f84a1ae634107129a3b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "799abb89f073ccf18aff0db6ca667d127cd08cbad01853ffce8ac874ab6e94d2"
+    },
+    {
+      "id": "swobra",
+      "name": "Swobra",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 5.45293798114,
+      "lengthStuds": 9.72450657895,
+      "weightKg": 56.3448131559,
+      "parents": [
+        "Swan",
+        "Cobra"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/swobra-side.webp",
+        "widthPx": 480,
+        "heightPx": 270,
+        "aspect": 1.7777777777777777,
+        "sha256": "cca67ed5925aef444c284ee470a83c9416b78dcd419df5ae6cafea0db5bf0b9d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/swobra-side.webp",
+            "widthPx": 480,
+            "heightPx": 270,
+            "aspect": 1.7777777777777777,
+            "sha256": "cca67ed5925aef444c284ee470a83c9416b78dcd419df5ae6cafea0db5bf0b9d"
+          },
+          "front": {
+            "src": "assets/size-review/swobra-front.webp",
+            "widthPx": 349,
+            "heightPx": 360,
+            "aspect": 0.9694444444444444,
+            "sha256": "bb2ad8b197c951c62d8b8fe0b24472ad74d42b9e2321ca793efc9bd41ba0df6b"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "b0631f1467a6079666e193d493e82fedbcda0905713a68349754c8e6e2590bc7"
+    },
+    {
+      "id": "camoucan",
+      "name": "Camoucan",
+      "biome": "Golden Dunes",
+      "biomeId": "desert",
+      "rank": 6,
+      "heightStuds": 15.8774145356,
+      "lengthStuds": 10.9626528652,
+      "weightKg": 2001.28691333,
+      "parents": [
+        "Camel",
+        "Toucan"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/camoucan-side.webp",
+        "widthPx": 327,
+        "heightPx": 360,
+        "aspect": 0.9083333333333333,
+        "sha256": "a268c47dad6effef92eb54debfdcbecda89f5e965671f2465737ffa7e301d557",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/camoucan-side.webp",
+            "widthPx": 327,
+            "heightPx": 360,
+            "aspect": 0.9083333333333333,
+            "sha256": "a268c47dad6effef92eb54debfdcbecda89f5e965671f2465737ffa7e301d557"
+          },
+          "front": {
+            "src": "assets/size-review/camoucan-front.webp",
+            "widthPx": 120,
+            "heightPx": 360,
+            "aspect": 0.3333333333333333,
+            "sha256": "887c02d48d142ff59ee5c4b8a75f2b80bf11a4b25de80a1becb180a1c55e699d"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "917ab2952f8f7a0fb0e0a33e9b652309c57c65a595925dce414d44b4b5bf061e"
+    },
+    {
+      "id": "wolguin",
+      "name": "Wolguin",
+      "biome": "Unassigned",
+      "biomeId": null,
+      "rank": null,
+      "heightStuds": 10.28125,
+      "lengthStuds": 7.32675510831,
+      "weightKg": 183.057499166,
+      "parents": [
+        "Wolf",
+        "Penguin"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "unassigned",
+      "revision": "11d18be1c6d413c4fb8351a5e84a32b9f124fd7309259d7f99bb9edc5c68189b"
+    },
+    {
+      "id": "sholphin",
+      "name": "Sholphin",
+      "biome": "Unassigned",
+      "biomeId": null,
+      "rank": null,
+      "heightStuds": 5.03238645383,
+      "lengthStuds": 14.2927173824,
+      "weightKg": 1209.98785264,
+      "parents": [
+        "Shark",
+        "Dolphin"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "unassigned",
+      "revision": "592ffa45ff73e4420c38b30d57150485294c7557d462a507386e5eed56eff02e"
+    },
+    {
+      "id": "rhinodo",
+      "name": "Rhinomodo",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 10.5016506099,
+      "lengthStuds": 24.2135563286,
+      "weightKg": 12560.1689975,
+      "parents": [
+        "Rhinoceros",
+        "Komodo dragon"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/rhinodo-side.webp",
+        "widthPx": 480,
+        "heightPx": 208,
+        "aspect": 2.3076923076923075,
+        "sha256": "eec1f5004f1afc8dbde35862b86af8b99d584abc6b4dea6d6f5ffaf63dd66cda",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/rhinodo-side.webp",
+            "widthPx": 480,
+            "heightPx": 208,
+            "aspect": 2.3076923076923075,
+            "sha256": "eec1f5004f1afc8dbde35862b86af8b99d584abc6b4dea6d6f5ffaf63dd66cda"
+          },
+          "front": {
+            "src": "assets/size-review/rhinodo-front.webp",
+            "widthPx": 281,
+            "heightPx": 360,
+            "aspect": 0.7805555555555556,
+            "sha256": "a99ac6cc6e08cd2948c9c775b4451dbc95b2a8af2620aca691b41885545eb8ba"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "65185d7931ad46b4fcae7b85f3a5ce0a69cbd23679fa8dddd77edeefdc8bb1b3"
+    },
+    {
+      "id": "tigebra",
+      "name": "Tigebra",
+      "biome": "Jungle Wilds",
+      "biomeId": "jungle",
+      "rank": 5,
+      "heightStuds": 12.5591490374,
+      "lengthStuds": 16.046248611,
+      "weightKg": 2555.33507459,
+      "parents": [
+        "Tiger",
+        "Zebra"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/tigebra-side.webp",
+        "widthPx": 460,
+        "heightPx": 360,
+        "aspect": 1.2777777777777777,
+        "sha256": "d8187264bf7d7be3cb1d3293a177903cd05859d58fe5d04aa12f85afcb6a91ff",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/tigebra-side.webp",
+            "widthPx": 460,
+            "heightPx": 360,
+            "aspect": 1.2777777777777777,
+            "sha256": "d8187264bf7d7be3cb1d3293a177903cd05859d58fe5d04aa12f85afcb6a91ff"
+          },
+          "front": {
+            "src": "assets/size-review/tigebra-front.webp",
+            "widthPx": 172,
+            "heightPx": 360,
+            "aspect": 0.4777777777777778,
+            "sha256": "3ba8da06e4df15b57d8f0e6a54ceada066695022d5348e485a705755be102765"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "53890ce69cab929a9b3a644d231fe3a649b89f8a7c4a67dd56bff250d87a4e3c"
+    },
+    {
+      "id": "pumacuna",
+      "name": "Pumacu\u00f1a",
+      "biome": "Cloudtop Cliffs",
+      "biomeId": "sky_mountains",
+      "rank": 11,
+      "heightStuds": 13.6389462988,
+      "lengthStuds": 16.1743421053,
+      "weightKg": 601.375367853,
+      "parents": [
+        "Cougar",
+        "Vicu\u00f1a"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/pumacuna-side.webp",
+        "widthPx": 427,
+        "heightPx": 360,
+        "aspect": 1.1861111111111111,
+        "sha256": "0be8c576606c824dc1656c54f6c0d2952578ffbceab2f8d32a97e4f4b8a65528",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/pumacuna-side.webp",
+            "widthPx": 427,
+            "heightPx": 360,
+            "aspect": 1.1861111111111111,
+            "sha256": "0be8c576606c824dc1656c54f6c0d2952578ffbceab2f8d32a97e4f4b8a65528"
+          },
+          "front": {
+            "src": "assets/size-review/pumacuna-front.webp",
+            "widthPx": 89,
+            "heightPx": 360,
+            "aspect": 0.24722222222222223,
+            "sha256": "d28469161960fe46531322ba06ad7f0ece23ae4d5d943166bc91b3b278ead791"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "e51dd9da558a8e4d7360448a5cc4049c1b2078869c6526e9f60bd868bf44ffe3"
+    },
+    {
+      "id": "tuamander",
+      "name": "Tuamander",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 2.88970814908,
+      "lengthStuds": 7.80747484205,
+      "weightKg": 66.8629984445,
+      "parents": [
+        "Fire Salamander",
+        "Tuatara"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/tuamander-side.webp",
+        "widthPx": 480,
+        "heightPx": 178,
+        "aspect": 2.696629213483146,
+        "sha256": "46b53f7f2f65200f7b2425c7ed13542b9fffc88d6b5853b8df9798f26688a4a1",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/tuamander-side.webp",
+            "widthPx": 480,
+            "heightPx": 178,
+            "aspect": 2.696629213483146,
+            "sha256": "46b53f7f2f65200f7b2425c7ed13542b9fffc88d6b5853b8df9798f26688a4a1"
+          },
+          "front": {
+            "src": "assets/size-review/tuamander-front.webp",
+            "widthPx": 348,
+            "heightPx": 360,
+            "aspect": 0.9666666666666667,
+            "sha256": "c62f03891407e475a7e93e4f13a8dbfa30dadcab8e2bd698b6f9345a6b99035c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "5b3502e35cb779b08778864682a884df2d93601e8143168b450ebae7881f5417"
+    },
+    {
+      "id": "seastang",
+      "name": "Trojan Seahorse",
+      "biome": "Unassigned",
+      "biomeId": null,
+      "rank": null,
+      "heightStuds": 13.3808171875,
+      "lengthStuds": 7.96074997015,
+      "weightKg": 1086.7099723,
+      "parents": [
+        "Horse",
+        "Seahorse"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "unassigned",
+      "revision": "0d6128c6b86505a08933f3c9d1fb33839f8ca93f95376359ae1cbb7b94b04f8b"
+    },
+    {
+      "id": "lavunco",
+      "name": "Sizzilizard",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 5.97379067609,
+      "lengthStuds": 7.24140141166,
+      "weightKg": 186.506236678,
+      "parents": [
+        "Galapagos lava lizard",
+        "Volcano junco"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/lavunco-side.webp",
+        "widthPx": 436,
+        "heightPx": 360,
+        "aspect": 1.211111111111111,
+        "sha256": "84cfb467facc0d3f85c00fbff592daa99319a5441d71babd2d12920c3e0c8630",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/lavunco-side.webp",
+            "widthPx": 436,
+            "heightPx": 360,
+            "aspect": 1.211111111111111,
+            "sha256": "84cfb467facc0d3f85c00fbff592daa99319a5441d71babd2d12920c3e0c8630"
+          },
+          "front": {
+            "src": "assets/size-review/lavunco-front.webp",
+            "widthPx": 355,
+            "heightPx": 360,
+            "aspect": 0.9861111111111112,
+            "sha256": "0c82d29d8315164038b1ad8f7235aa0b5ae48d6ce3a0b0e93690800b02f2452f"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "9ce62f677a3299857cd08b1bcf5afa90ef7e9f11b7b17739dce33bda908dbe23"
+    },
+    {
+      "id": "shellure",
+      "name": "Snanglerfish",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 5.09276448295,
+      "lengthStuds": 8.33662645175,
+      "weightKg": 181.876437234,
+      "parents": [
+        "Anglerfish",
+        "Land snail"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/shellure-side.webp",
+        "widthPx": 480,
+        "heightPx": 293,
+        "aspect": 1.6382252559726962,
+        "sha256": "cb9df7f8393ae931fe5ee2c4b308ca995bb19b69f1e603d443b95b361e74b306",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/shellure-side.webp",
+            "widthPx": 480,
+            "heightPx": 293,
+            "aspect": 1.6382252559726962,
+            "sha256": "cb9df7f8393ae931fe5ee2c4b308ca995bb19b69f1e603d443b95b361e74b306"
+          },
+          "front": {
+            "src": "assets/size-review/shellure-front.webp",
+            "widthPx": 337,
+            "heightPx": 360,
+            "aspect": 0.9361111111111111,
+            "sha256": "f330e87fb81b76c6c6bd286f9a735001f35b498174ef0bf1fffe0276d87923c8"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "af9684088c76a9180483ac6b80117c2ab952bbbddb1e057e0e544b6f84157c9c"
+    },
+    {
+      "id": "lemu",
+      "name": "Lemu",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 12.9189144737,
+      "lengthStuds": 12.1959101676,
+      "weightKg": 277.562476727,
+      "parents": [
+        "Ring-tailed lemur",
+        "Emu"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/lemu-side.webp",
+        "widthPx": 340,
+        "heightPx": 360,
+        "aspect": 0.9444444444444444,
+        "sha256": "a86473812a34cceea628a1b7f8bc376dfe2110168960d09c6dd7e9eea48e9e86",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/lemu-side.webp",
+            "widthPx": 340,
+            "heightPx": 360,
+            "aspect": 0.9444444444444444,
+            "sha256": "a86473812a34cceea628a1b7f8bc376dfe2110168960d09c6dd7e9eea48e9e86"
+          },
+          "front": {
+            "src": "assets/size-review/lemu-front.webp",
+            "widthPx": 186,
+            "heightPx": 360,
+            "aspect": 0.5166666666666667,
+            "sha256": "2fb9f35e779f0807eec8f370c7bcf7c25ee09c2346385217f27370c72a7dd3f2"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "0a69a7708c3e55ccfeb33ca59ca1dfcf9a9edec1f3f06f6752ea1af274e51fe9"
+    },
+    {
+      "id": "aardog",
+      "name": "Aardbark",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 8.79717139536,
+      "lengthStuds": 14.0431743421,
+      "weightKg": 540.01866067,
+      "parents": [
+        "African wild dog",
+        "Aardvark"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/aardog-side.webp",
+        "widthPx": 480,
+        "heightPx": 301,
+        "aspect": 1.5946843853820598,
+        "sha256": "b617496ed40df62b99d3d823eaf62ee8b76edc71c14fa35db40b25d7899bf58d",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/aardog-side.webp",
+            "widthPx": 480,
+            "heightPx": 301,
+            "aspect": 1.5946843853820598,
+            "sha256": "b617496ed40df62b99d3d823eaf62ee8b76edc71c14fa35db40b25d7899bf58d"
+          },
+          "front": {
+            "src": "assets/size-review/aardog-front.webp",
+            "widthPx": 221,
+            "heightPx": 360,
+            "aspect": 0.6138888888888889,
+            "sha256": "8305615d7244c67975f54b491f769125b947ebbe82987a32447650b0be43cb66"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "9bdc75bbaa58d8c9d99e18bf0a484ec0cc19ab19e1b2476b5292a6c345772ca0"
+    },
+    {
+      "id": "twigfrill",
+      "name": "Twigfrill",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 4.06908258675,
+      "lengthStuds": 8.49707027503,
+      "weightKg": 16.1891352565,
+      "parents": [
+        "Frilled lizard",
+        "Thorny stick insect"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/twigfrill-side.webp",
+        "widthPx": 480,
+        "heightPx": 230,
+        "aspect": 2.0869565217391304,
+        "sha256": "b94ceb1a5b73b3351f620ecd102aff17937cd1a9e3c0320fe471a34a4046ba3a",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/twigfrill-side.webp",
+            "widthPx": 480,
+            "heightPx": 230,
+            "aspect": 2.0869565217391304,
+            "sha256": "b94ceb1a5b73b3351f620ecd102aff17937cd1a9e3c0320fe471a34a4046ba3a"
+          },
+          "front": {
+            "src": "assets/size-review/twigfrill-front.webp",
+            "widthPx": 335,
+            "heightPx": 360,
+            "aspect": 0.9305555555555556,
+            "sha256": "e0eef12deab10e5178b793a7f50e0dee22ed6165670fd0b1e666296f3515889e"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "70506943a1e22536d9f642f47ec10973b5e63c8740aa0984b88ca99e4f1c604a"
+    },
+    {
+      "id": "wolverevil",
+      "name": "Wolverevil",
+      "biome": "The Burning Depths",
+      "biomeId": "inferno",
+      "rank": 12,
+      "heightStuds": 5.18513970169,
+      "lengthStuds": 8.86842242217,
+      "weightKg": 267.498648253,
+      "parents": [
+        "Wolverine",
+        "Tasmanian devil"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/wolverevil-side.webp",
+        "widthPx": 480,
+        "heightPx": 281,
+        "aspect": 1.708185053380783,
+        "sha256": "90906db5180dc7b5352377945f98d699bce173f94e168f81676202fce638f1e5",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/wolverevil-side.webp",
+            "widthPx": 480,
+            "heightPx": 281,
+            "aspect": 1.708185053380783,
+            "sha256": "90906db5180dc7b5352377945f98d699bce173f94e168f81676202fce638f1e5"
+          },
+          "front": {
+            "src": "assets/size-review/wolverevil-front.webp",
+            "widthPx": 268,
+            "heightPx": 360,
+            "aspect": 0.7444444444444445,
+            "sha256": "baf7b9cceb7179526fd5eaac69fd9240e80cb6bda19ec2e8236a9caae65dbad5"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "0592ced7853a6c9cec70a4a9b2fd3677683769279bacf506ba764ce7dd6ee477"
+    },
+    {
+      "id": "cracklecrest",
+      "name": "Cracklecrest",
+      "biome": "Ember Mountain",
+      "biomeId": "volcano",
+      "rank": 10,
+      "heightStuds": 5.51748800968,
+      "lengthStuds": 7.91040169515,
+      "weightKg": 161.642977715,
+      "parents": [
+        "Spotted-tailed quoll",
+        "Hoopoe"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": {
+        "src": "assets/size-review/cracklecrest-side.webp",
+        "widthPx": 480,
+        "heightPx": 335,
+        "aspect": 1.4328358208955223,
+        "sha256": "831294acaf97acc9610ac36c12882d52588fb99b512597e59e4b8f64ce179d6f",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/cracklecrest-side.webp",
+            "widthPx": 480,
+            "heightPx": 335,
+            "aspect": 1.4328358208955223,
+            "sha256": "831294acaf97acc9610ac36c12882d52588fb99b512597e59e4b8f64ce179d6f"
+          },
+          "front": {
+            "src": "assets/size-review/cracklecrest-front.webp",
+            "widthPx": 158,
+            "heightPx": 360,
+            "aspect": 0.4388888888888889,
+            "sha256": "3e8f0acca374642ac97cdb32d9aff958bbf21abf724c6408ed5fbc3087c94e01"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "availability": "ready",
+      "revision": "0189faad08dfe4cb11a18b6bb8cfdb19a4e835e0b54cff9aefb59bee9d30fb72"
+    },
+    {
+      "id": "noddlepod",
+      "name": "Noddlepod",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 6.6041314098,
+      "lengthStuds": 4.41142189546,
+      "weightKg": 15.8044571007,
+      "parents": [],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "6a8344c6bb1d3674b275f4c168fc10ae19484a5c8aaa0875b2fba460417734ee"
+    },
+    {
+      "id": "hushstilt",
+      "name": "Hushstilt",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 8.225,
+      "lengthStuds": 3.24320090373,
+      "weightKg": 30.5309405007,
+      "parents": [],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "1e80d5e4782d8be5d7c5646cb76936d6a3b648baa7044a12e6e64ce0dbbe3e1b"
+    },
+    {
+      "id": "orbwink",
+      "name": "Orbwink",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 6.73492424049,
+      "lengthStuds": 3.51076679369,
+      "weightKg": 16.7621841474,
+      "parents": [],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "7ac7120341a1b874279255daed9d1ceac96ae833afdb18c7d924d73b04383bd3"
+    },
+    {
+      "id": "riftshell",
+      "name": "Riftshell",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 7.315,
+      "lengthStuds": 5.97683047891,
+      "weightKg": 21.4770908573,
+      "parents": [],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "e04ef9fa7fcade75d784994e044b2b5a1f1e3e2fe7696e93e02c52bc4e9c123e"
+    },
+    {
+      "id": "cindergoo",
+      "name": "Cindergoo",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 2.46183977269,
+      "lengthStuds": 6.92168515277,
+      "weightKg": 18.1956671965,
+      "parents": [
+        "Velvet worm",
+        "Sea cucumber"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "29c4d35dcf32f95c92ddd73bc9e282d31a84ee29c859157ece4c531f8316c7d7"
+    },
+    {
+      "id": "lumifin",
+      "name": "Lumifin",
+      "biome": "Moonbeam Expanse",
+      "biomeId": "outer_space",
+      "rank": 14,
+      "heightStuds": 7.58259975963,
+      "lengthStuds": 3.27717370851,
+      "weightKg": 73.0487848468,
+      "parents": [
+        "Sea angel",
+        "Lanternfish"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "fb02b271c431c22d07b1a8e3b9cc8a04ed70b122cba996e0de3b70851ce2c24e"
+    },
+    {
+      "id": "sneezepuff",
+      "name": "Sneezepuff",
+      "biome": "Moonbeam Expanse",
+      "biomeId": "outer_space",
+      "rank": 14,
+      "heightStuds": 4.91604892873,
+      "lengthStuds": 7.95230371364,
+      "weightKg": 242.82534245,
+      "parents": [
+        "Pika",
+        "Sea mouse"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "a6dff8debd8af00e8667b004256b801f60a55762f0e5483b81c580116862bd7f"
+    },
+    {
+      "id": "starfrill",
+      "name": "Starfrill",
+      "biome": "Meteor event",
+      "biomeId": "meteor",
+      "rank": null,
+      "heightStuds": 1.81341583716,
+      "lengthStuds": 6.81524758425,
+      "weightKg": 17.369102398,
+      "parents": [
+        "Sea star",
+        "Sea anemone"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "704c0fd77254c07557da2f852e9c153ec020e5776a5d7d13322e482417fa7d4b"
+    },
+    {
+      "id": "skitterhusk",
+      "name": "Skitterhusk",
+      "biome": "Moonbeam Expanse",
+      "biomeId": "outer_space",
+      "rank": 14,
+      "heightStuds": 2.07948431388,
+      "lengthStuds": 8.10255268995,
+      "weightKg": 55.775880217,
+      "parents": [
+        "Mudskipper",
+        "Bichir"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "preview-pending",
+      "revision": "fb273c2c6c00f8b84931e1a2675d8ac044de71aa125055dcbd4888033bf9fa44"
+    },
+    {
+      "id": "ram-butan",
+      "name": "Rambutan",
+      "biome": "Special Hatchery",
+      "biomeId": "special",
+      "rank": null,
+      "heightStuds": 6.45438924045,
+      "lengthStuds": 7.501875,
+      "weightKg": 303.742998818,
+      "parents": [
+        "Ram",
+        "Rambutan fruit"
+      ],
+      "quality": "Superior",
+      "roll": 1.75,
+      "modeled": true,
+      "art": null,
+      "availability": "inactive",
+      "revision": "7d3bff6504524bd5c64f738e11b6c5b2f5bf1a24fe4fdb1fa6873ffb1de2108c"
+    }
+  ],
+  "media": [
+    "assets/size-review/aardog-front.webp",
+    "assets/size-review/aardog-side.webp",
+    "assets/size-review/albatrossaurus-front.webp",
+    "assets/size-review/albatrossaurus-side.webp",
+    "assets/size-review/alpanda-front.webp",
+    "assets/size-review/alpanda-side.webp",
+    "assets/size-review/armadillope-front.webp",
+    "assets/size-review/armadillope-side.webp",
+    "assets/size-review/banaconda-front.webp",
+    "assets/size-review/banaconda-side.webp",
+    "assets/size-review/batacuda-front.webp",
+    "assets/size-review/batacuda-side.webp",
+    "assets/size-review/bearbecue-front.webp",
+    "assets/size-review/bearbecue-side.webp",
+    "assets/size-review/botterfly-front.webp",
+    "assets/size-review/botterfly-side.webp",
+    "assets/size-review/bunblebee-front.webp",
+    "assets/size-review/bunblebee-side.webp",
+    "assets/size-review/camoucan-front.webp",
+    "assets/size-review/camoucan-side.webp",
+    "assets/size-review/chinchillark-front.webp",
+    "assets/size-review/chinchillark-side.webp",
+    "assets/size-review/clownurchin-front.webp",
+    "assets/size-review/clownurchin-side.webp",
+    "assets/size-review/cockapoodle-front.webp",
+    "assets/size-review/cockapoodle-side.webp",
+    "assets/size-review/crabuki-front.webp",
+    "assets/size-review/crabuki-side.webp",
+    "assets/size-review/cracklecrest-front.webp",
+    "assets/size-review/cracklecrest-side.webp",
+    "assets/size-review/crocodoodle-doo-front.webp",
+    "assets/size-review/crocodoodle-doo-side.webp",
+    "assets/size-review/dandylion-front.webp",
+    "assets/size-review/dandylion-side.webp",
+    "assets/size-review/donkeyote-front.webp",
+    "assets/size-review/donkeyote-side.webp",
+    "assets/size-review/dragorilla-front.webp",
+    "assets/size-review/dragorilla-side.webp",
+    "assets/size-review/ferretwyrm-front.webp",
+    "assets/size-review/ferretwyrm-side.webp",
+    "assets/size-review/flamingoat-front.webp",
+    "assets/size-review/flamingoat-side.webp",
+    "assets/size-review/froggle-front.webp",
+    "assets/size-review/froggle-side.webp",
+    "assets/size-review/geckostrich-front.webp",
+    "assets/size-review/geckostrich-side.webp",
+    "assets/size-review/giraffish-front.webp",
+    "assets/size-review/giraffish-side.webp",
+    "assets/size-review/glidigan-front.webp",
+    "assets/size-review/glidigan-side.webp",
+    "assets/size-review/goosemoose-front.webp",
+    "assets/size-review/goosemoose-side.webp",
+    "assets/size-review/hamsturtle-front.webp",
+    "assets/size-review/hamsturtle-side.webp",
+    "assets/size-review/harpyeena-front.webp",
+    "assets/size-review/harpyeena-side.webp",
+    "assets/size-review/hootopotamus-front.webp",
+    "assets/size-review/hootopotamus-side.webp",
+    "assets/size-review/humminglow-front.webp",
+    "assets/size-review/humminglow-side.webp",
+    "assets/size-review/iguanarwhal-front.webp",
+    "assets/size-review/iguanarwhal-side.webp",
+    "assets/size-review/jellyphant-front.webp",
+    "assets/size-review/jellyphant-side.webp",
+    "assets/size-review/jerboar-front.webp",
+    "assets/size-review/jerboar-side.webp",
+    "assets/size-review/kiwi-front.webp",
+    "assets/size-review/kiwi-side.webp",
+    "assets/size-review/koalameleon-front.webp",
+    "assets/size-review/koalameleon-side.webp",
+    "assets/size-review/ladymole-front.webp",
+    "assets/size-review/ladymole-side.webp",
+    "assets/size-review/lavunco-front.webp",
+    "assets/size-review/lavunco-side.webp",
+    "assets/size-review/lemu-front.webp",
+    "assets/size-review/lemu-side.webp",
+    "assets/size-review/lobsteray-front.webp",
+    "assets/size-review/lobsteray-side.webp",
+    "assets/size-review/manapill-front.webp",
+    "assets/size-review/manapill-side.webp",
+    "assets/size-review/meerkabou-front.webp",
+    "assets/size-review/meerkabou-side.webp",
+    "assets/size-review/millimouse-front.webp",
+    "assets/size-review/millimouse-side.webp",
+    "assets/size-review/mooroo-front.webp",
+    "assets/size-review/mooroo-side.webp",
+    "assets/size-review/pangolinx-front.webp",
+    "assets/size-review/pangolinx-side.webp",
+    "assets/size-review/peacobara-front.webp",
+    "assets/size-review/peacobara-side.webp",
+    "assets/size-review/pelicanary-front.webp",
+    "assets/size-review/pelicanary-side.webp",
+    "assets/size-review/platypuffin-front.webp",
+    "assets/size-review/platypuffin-side.webp",
+    "assets/size-review/player.webp",
+    "assets/size-review/porcupython-front.webp",
+    "assets/size-review/porcupython-side.webp",
+    "assets/size-review/puffalo-front.webp",
+    "assets/size-review/puffalo-side.webp",
+    "assets/size-review/puglet-front.webp",
+    "assets/size-review/puglet-side.webp",
+    "assets/size-review/pumacuna-front.webp",
+    "assets/size-review/pumacuna-side.webp",
+    "assets/size-review/quokkaflash-front.webp",
+    "assets/size-review/quokkaflash-side.webp",
+    "assets/size-review/rhinodo-front.webp",
+    "assets/size-review/rhinodo-side.webp",
+    "assets/size-review/scorpicorn-front.webp",
+    "assets/size-review/scorpicorn-side.webp",
+    "assets/size-review/shellure-front.webp",
+    "assets/size-review/shellure-side.webp",
+    "assets/size-review/shrimpanzee-front.webp",
+    "assets/size-review/shrimpanzee-side.webp",
+    "assets/size-review/skant-front.webp",
+    "assets/size-review/skant-side.webp",
+    "assets/size-review/slothtopus-front.webp",
+    "assets/size-review/slothtopus-side.webp",
+    "assets/size-review/swobra-front.webp",
+    "assets/size-review/swobra-side.webp",
+    "assets/size-review/tapirrot-front.webp",
+    "assets/size-review/tapirrot-side.webp",
+    "assets/size-review/tarantulama-front.webp",
+    "assets/size-review/tarantulama-side.webp",
+    "assets/size-review/thorny-mantis-front.webp",
+    "assets/size-review/thorny-mantis-side.webp",
+    "assets/size-review/tigebra-front.webp",
+    "assets/size-review/tigebra-side.webp",
+    "assets/size-review/tricerahops-front.webp",
+    "assets/size-review/tricerahops-side.webp",
+    "assets/size-review/tuamander-front.webp",
+    "assets/size-review/tuamander-side.webp",
+    "assets/size-review/twigfrill-front.webp",
+    "assets/size-review/twigfrill-side.webp",
+    "assets/size-review/vulturkey-front.webp",
+    "assets/size-review/vulturkey-side.webp",
+    "assets/size-review/wolverevil-front.webp",
+    "assets/size-review/wolverevil-side.webp",
+    "assets/size-review/woolrus-front.webp",
+    "assets/size-review/woolrus-side.webp",
+    "assets/size-review/wriggsalotl-front.webp",
+    "assets/size-review/wriggsalotl-side.webp"
+  ]
+}

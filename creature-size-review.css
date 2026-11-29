@@ -1,0 +1,46 @@
+.size-review { max-width: 65rem; }
+.size-review [hidden] { display: none !important; }
+.size-controls { display: flex; align-items: end; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.4rem; }
+.size-controls label { display: grid; gap: .35rem; font-weight: 600; flex: 1 1 11rem; }
+.size-controls select, .size-review button { min-height: 2.65rem; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: .45rem; padding: .45rem .7rem; }
+.size-review button:enabled { cursor: pointer; }
+.size-review button:enabled:hover, .size-controls select:focus-visible { border-color: var(--accent); }
+.size-review button:disabled { opacity: .55; }
+.size-paging { display: flex; gap: .4rem; }
+#size-specimen header { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem; }
+#size-specimen h2, #size-habitat { margin: 0; }
+#size-habitat, #size-caption, .size-facts dt { color: var(--muted); }
+.size-figure { margin: 1rem 0; }
+#size-view-control { display:flex; justify-content:flex-end; align-items:center; gap:.5rem; font-size:.86rem; margin-bottom:.4rem; }
+#size-view { font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:.4rem; padding:.4rem; }
+#size-stage { position: relative; height: clamp(17rem, 45vw, 25rem); overflow: hidden; border: 1px solid var(--line); border-radius: .7rem; background: #202a2e; }
+#size-stage img { position: absolute; max-width: none; object-fit: contain; margin: 0; padding: 0; }
+#size-ruler { position: absolute; inset: 0; pointer-events: none; }
+.size-line { color: #c7d0ce; font: .75rem/1 system-ui, sans-serif; position: absolute; inset-inline: .4rem .75rem; display: flex; gap: .5rem; align-items: center; }
+.size-line::after { content: ""; flex: 1; border-top: 1px solid #546069; }
+.size-line[data-ground]::after { border-color: #c0c8c5; }
+.size-subject { position: absolute; transform: translateX(-50%); text-align: center; color: #eef2ee; font-weight: 600; font-size: .84rem; }
+#size-caption { font-size: .88rem; margin: .5rem 0; }
+.size-facts { display: grid; grid-template-columns: repeat(auto-fit,minmax(8.5rem,1fr)); gap: .8rem 1.4rem; margin: 1.1rem 0; }
+.size-facts div { border-top: 1px solid var(--line); padding-top: .45rem; }
+.size-facts dt { margin: 0 0 .15rem; font-size: .84rem; }
+.size-facts dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.size-vote { margin: 1.3rem 0; border-top: 1px solid var(--line); padding-top: .8rem; }
+.size-vote h3 { margin: 0 0 .65rem; }
+#size-projection { color: var(--accent); font-weight: 600; }
+#size-compare { display:inline-flex; align-items:center; gap:.45rem; padding:.45rem 0; }
+.size-review-voting { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:1.5rem; align-items:start; }
+.size-review-voting fieldset { margin:0; padding:0; border:0; min-width:0; }
+.size-review-voting legend { font-size:1.15rem; font-weight:700; padding:0; margin:0 0 .7rem; }
+.size-vote-options { display:grid; grid-template-columns:repeat(auto-fit,minmax(9.4rem,1fr)); gap:.45rem; }
+.size-vote-options label { display:flex; align-items:center; gap:.2rem; min-height:2.5rem; background:var(--panel); padding:.3rem .55rem; border:1px solid var(--line); border-radius:.4rem; cursor:pointer; font-size:.9rem; }
+.size-vote-options label:has(:checked) { border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
+.size-vote-options input { accent-color:var(--accent); }
+.size-vote-actions { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem; }
+.size-vote-actions a { display:inline-flex; align-items:center; min-height:2.65rem; padding:.3rem .8rem; border-radius:.45rem; background:var(--action); color:white; font-weight:600; }
+.size-vote-actions a[aria-disabled="true"] { opacity:.65; }
+.size-review-voting table { width:100%; border-collapse:collapse; font-size:.9rem; }
+.size-review-voting td, .size-review-voting th { padding:.3rem .4rem; text-align:start; border-bottom:1px solid var(--line); }
+.size-review-voting textarea { display:block; width:100%; min-height:5rem; margin:.5rem 0; }
+@media(max-width:780px){ .size-review-voting {grid-template-columns:minmax(0,1fr);} }
+@media(max-width:540px){ .size-controls label { flex: 1 1 42%; } .size-paging { width:100%; justify-content:space-between; } .size-facts {grid-template-columns:repeat(2,minmax(0,1fr));} }

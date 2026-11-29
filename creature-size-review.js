@@ -170,6 +170,19 @@
           + fmt.format(row.lengthStuds * score.multiplier) + " studs long.";
       }
     });
+    const navigation = document.createElement("button");
+    navigation.type = "button";
+    navigation.textContent = "Next creature";
+    navigation.disabled = index >= rows.length - 1;
+    navigation.addEventListener("click", () => {
+      const next = rows[index + 1];
+      if (!next) return;
+      select(next.id);
+      const heading = byId("name");
+      heading.focus({preventScroll: true});
+      heading.scrollIntoView({block: "start"});
+    });
+    byId("ballot").querySelector(".size-vote-actions")?.append(navigation);
   }
   function filter(preferred) {
     rows = dataset.rows.filter(item => !biome.value || item.biome === biome.value);

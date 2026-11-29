@@ -9,6 +9,7 @@
 .size-paging { display: flex; gap: .4rem; }
 #size-specimen header { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem; }
 #size-specimen h2, #size-habitat { margin: 0; }
+#size-name { scroll-margin-top: 6rem; }
 #size-habitat, #size-caption, .size-facts dt { color: var(--muted); }
 .size-figure { margin: 1rem 0; }
 #size-view-control { display:flex; justify-content:flex-end; align-items:center; gap:.5rem; font-size:.86rem; margin-bottom:.4rem; }

@@ -21,6 +21,7 @@
 .size-line[data-ground]::after { border-color: #c0c8c5; }
 .size-subject { position: absolute; transform: translateX(-50%); text-align: center; color: #eef2ee; font-weight: 600; font-size: .84rem; }
 #size-caption { font-size: .88rem; margin: .5rem 0; }
+#size-reference { display:block; width:auto; max-width:100%; max-height:22rem; margin:1rem auto; }
 .size-facts { display: grid; grid-template-columns: repeat(auto-fit,minmax(8.5rem,1fr)); gap: .8rem 1.4rem; margin: 1.1rem 0; }
 .size-facts div { border-top: 1px solid var(--line); padding-top: .45rem; }
 .size-facts dt { margin: 0 0 .15rem; font-size: .84rem; }

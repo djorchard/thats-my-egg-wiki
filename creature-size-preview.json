@@ -29,9 +29,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "e26e19d647d6e986972398c8d8e70a38ce2eca5d2786fa3971f585d0c4a6e1af"
+      "art": {
+        "src": "assets/size-review/grim-creeper-side.webp",
+        "widthPx": 380,
+        "heightPx": 590,
+        "aspect": 0.6440677966101694,
+        "sha256": "7fab4e09793833fbd976942b2bd207a8026a20ae0e9b0937ed5d3120405bead9",
+        "view": "side",
+        "views": {
+          "front": {
+            "src": "assets/size-review/grim-creeper-front.webp",
+            "widthPx": 377,
+            "heightPx": 590,
+            "aspect": 0.6389830508474577,
+            "sha256": "9c03b68feff578946499e2309b92467e4e40cca3bf2a0c581c64eba8af8aee8e"
+          },
+          "side": {
+            "src": "assets/size-review/grim-creeper-side.webp",
+            "widthPx": 380,
+            "heightPx": 590,
+            "aspect": 0.6440677966101694,
+            "sha256": "7fab4e09793833fbd976942b2bd207a8026a20ae0e9b0937ed5d3120405bead9"
+          }
+        },
+        "source": "Measured front and side Studio views of the current textured hatchling, captured with a level one-degree camera. Maximum perspective scale error is 0.43%."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "7b7ee7fb7e0f1b99dfbdcf29e09cb9c30453949bfaf77b075e8274dabf381051"
     },
     {
       "id": "labraduck",
@@ -49,9 +77,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "c24285b09eb4aa46af771d47142d8dbec908e5b3ba549e51c8d533975ecd4448"
+      "art": {
+        "src": "assets/size-review/labraduck-side.webp",
+        "widthPx": 255,
+        "heightPx": 360,
+        "aspect": 0.7083333333333334,
+        "sha256": "9d51abbacb7a1a33d306ab9ae903a0b9184c8a5efc24532bd37fb3f4d961586e",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/labraduck-side.webp",
+            "widthPx": 255,
+            "heightPx": 360,
+            "aspect": 0.7083333333333334,
+            "sha256": "9d51abbacb7a1a33d306ab9ae903a0b9184c8a5efc24532bd37fb3f4d961586e"
+          },
+          "front": {
+            "src": "assets/size-review/labraduck-front.webp",
+            "widthPx": 353,
+            "heightPx": 360,
+            "aspect": 0.9805555555555555,
+            "sha256": "7745e961ea6907fa03b6e3f8af5508200340ee601f161d3a2c3908af3fea7431"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "7be7626566ce2b958b3c5aa981467ae10b9a6bf6c8a9e505e7fadf3bc485ab1f"
     },
     {
       "id": "bunblebee",
@@ -94,7 +150,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "c7f741cceada1047bda6edc5a98fb1f560de3caf01a53b38337a61d1a51b73dc"
     },
     {
@@ -138,7 +198,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "097a3b977beb27e221ee2187b1b213edef39cb3fa34a249aaee571158317599d"
     },
     {
@@ -182,7 +246,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "32efe05e4a6390467884d56b5fb38baf05a556730008586ced6ff607d98375e4"
     },
     {
@@ -226,7 +294,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "7d110810a226baa73071ff2f05e96ad5543a8f1108a668984450a0a91d2a338d"
     },
     {
@@ -245,9 +317,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "ee086efb14d42e8828ebab33baf4a7abee108763ab1758780d1a4dfe55bcdbee"
+      "art": {
+        "src": "assets/size-review/cluckitty-side.webp",
+        "widthPx": 316,
+        "heightPx": 360,
+        "aspect": 0.8777777777777778,
+        "sha256": "99d8197f24748e99abdae7cd605e832bf520112949eb5c5c912a2383be2cd2e4",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/cluckitty-side.webp",
+            "widthPx": 316,
+            "heightPx": 360,
+            "aspect": 0.8777777777777778,
+            "sha256": "99d8197f24748e99abdae7cd605e832bf520112949eb5c5c912a2383be2cd2e4"
+          },
+          "front": {
+            "src": "assets/size-review/cluckitty-front.webp",
+            "widthPx": 392,
+            "heightPx": 360,
+            "aspect": 1.0888888888888888,
+            "sha256": "85170993f3ad1ff0eb397782bf3ced4fb92840b45aa06f6998e52db2f617c34c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "2f7a08c07aae9412ad84ac141173d67afef71321c1201c0ee0ca8e7ea03571b0"
     },
     {
       "id": "puglet",
@@ -290,7 +390,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "d13bed82824fb498f5f76fef70ecbae7ae20ff22212374d14290a097c7c16273"
     },
     {
@@ -334,7 +438,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "16da748a90c81661889caceedc62c1f568dfde18b7f4169b9d36340afc131f40"
     },
     {
@@ -378,7 +486,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "5af3764d194c7db660130d47071529c862f8e2ff68651a5338c3935cfba92d1c"
     },
     {
@@ -422,7 +534,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "58c333bf0c606901e49997005a67236c173f753ba3e3d18b8fcb1cedd79884e5"
     },
     {
@@ -466,7 +582,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "34c5719a71f58d250b22fbac48fdb7f5840f78435502ade926494fed7a3e3142"
     },
     {
@@ -510,7 +630,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "sky_foothills",
+      "referenceRank": 8,
+      "referenceBiome": "Cloudstone Caverns",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "183c3350f4b1b77d6fc86fb2894aaa615a7d0a6528e6b3f8fe3fd4be60bdc760"
     },
     {
@@ -554,7 +678,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "54d6a23b6a0ddb73102958b66bdad500260b00cd75f5fd9d9de320c1470e16a8"
     },
     {
@@ -598,7 +726,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "4b3c7745789fca10a3221712de0eaff55e217f640b1c310b454734341ab3618a"
     },
     {
@@ -642,7 +774,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "97cfafe1abf04d29306190a3003960e63eee9f6ceb900399026d0ba1a79038f8"
     },
     {
@@ -686,7 +822,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "3ec1d3c46eb08a15a8793c60d05f92fd4cee156bf4755390506f6913bb58d23f"
     },
     {
@@ -730,7 +870,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "deep_ocean",
+      "referenceRank": 9,
+      "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "62d527df1ec5efe19a642531bcd2d797c7b7e4ef791ebf34ecb03f412f97e320"
     },
     {
@@ -774,7 +918,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "0256ad52d72273f41f55b5b57ae23f608c1d07717673774fa085e9caee470d48"
     },
     {
@@ -818,7 +966,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "843775d8f6fc3e2fd9bb727ad78541dcec766a9c1e7a3a5fbcef21144ec485b9"
     },
     {
@@ -837,9 +989,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "b7160eeb4c16890b112e86fbdce31d17b526a356baf6f9144b084f77604615d6"
+      "art": {
+        "src": "assets/size-review/purranha-side.webp",
+        "widthPx": 480,
+        "heightPx": 328,
+        "aspect": 1.4634146341463414,
+        "sha256": "56c2a4a29d6835cc3b93f69d27abd856990f77b2ba5561119f75be78a71fef18",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/purranha-side.webp",
+            "widthPx": 480,
+            "heightPx": 328,
+            "aspect": 1.4634146341463414,
+            "sha256": "56c2a4a29d6835cc3b93f69d27abd856990f77b2ba5561119f75be78a71fef18"
+          },
+          "front": {
+            "src": "assets/size-review/purranha-front.webp",
+            "widthPx": 388,
+            "heightPx": 360,
+            "aspect": 1.0777777777777777,
+            "sha256": "6506a79f187a5d62b8610e107fdeeb19a4953aa113cbe6e09d57b5d80b95ff96"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "d0e32787732fbe63038fd6a29f1e38b2715a36487b1c0a63885e1aafd457f482"
     },
     {
       "id": "squirreel",
@@ -858,7 +1038,11 @@
       "roll": 1.75,
       "modeled": true,
       "art": null,
+      "referenceBiomeId": null,
+      "referenceRank": null,
+      "referenceBiome": "Unassigned",
       "availability": "unassigned",
+      "voteEligible": false,
       "revision": "65f8447bf527738927b1a4d4ca521fcddd2a5a2f848551e8d9d8041cc457df28"
     },
     {
@@ -902,7 +1086,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "5370ec661ee0a9045572ad862f8c3ec54f829cbb9b9fad40c79c665e6419c319"
     },
     {
@@ -946,7 +1134,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "9e53e0093f452cf8575f80861dd40d0678d4b85caed5bd23ec090e72baa790a4"
     },
     {
@@ -990,7 +1182,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "c9d002e2a47b64e3b5ed7dc460072799527187510abc048f91fab33196eb3222"
     },
     {
@@ -1034,7 +1230,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "864fcbd4cbbe1b5c99865363b6e8a09f7b1dc3ba6a3940df4600d4cd60671aa1"
     },
     {
@@ -1078,7 +1278,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "deep_ocean",
+      "referenceRank": 9,
+      "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "171b02fddcf7d2af1b15ecfc36ed98cba65f0e461b059a6c6dbdc0104b4d1509"
     },
     {
@@ -1122,7 +1326,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "6f2d420eb3f5f242518a1cef7b788d546a209ed224b108395fcd82cdda0020dd"
     },
     {
@@ -1166,7 +1374,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "deep_ocean",
+      "referenceRank": 9,
+      "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "41bfd15ebdc285d356a6669b52076835c0f781d155de714832cc9be9233e87e7"
     },
     {
@@ -1210,7 +1422,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "7ddaba25546734d765e299be10c9dfdad9456e37f1054887959f0f0698613377"
     },
     {
@@ -1254,7 +1470,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "7b3ab4f940fad248b791c2865fb166e4f4c66e53169f19267825176b49452301"
     },
     {
@@ -1298,7 +1518,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "900b60778feaa331e3a6cfec24d2ea2fd2501673d986c5e92ae05ddaf0a45c8a"
     },
     {
@@ -1342,7 +1566,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "3a5fbd34c9e55be86c1dbe6548d90f2451f701d9f2513b2c818f72763de49d24"
     },
     {
@@ -1386,7 +1614,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "826ea5cb7bdc64a6c951aecf0e23e32279056fedd6fa60c3c613501a6dfb8e2d"
     },
     {
@@ -1430,7 +1662,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "79d421ed1b4258a72ac981854f320254635657526ea4efbcde4cd0cabe3bfec7"
     },
     {
@@ -1474,7 +1710,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lost_world",
+      "referenceRank": 13,
+      "referenceBiome": "Lost World",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "5cd1deeca89bdfdf738650a28200de5ffc72b8317b8067a2c0dc975ea9e0bc0d"
     },
     {
@@ -1518,7 +1758,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "4874fba68f0983b49ecff9e0f3f004d73449e0133a93bd021b6e9966696f30cb"
     },
     {
@@ -1562,7 +1806,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "b3d7fae1918ca7f79e0aed4e5bc53042ab2871d330c4e1fb1ac8dc2410592bd3"
     },
     {
@@ -1606,7 +1854,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "sky_mountains",
+      "referenceRank": 11,
+      "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "c31f010a2c963bd0f30c0401cb6b3c47832c09e38a6ed4378357eb5f820c8112"
     },
     {
@@ -1625,9 +1877,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "fc8a3d70d078046f848bc98d3e25d83a7debc9e1859a821f9fe205a978f214e1"
+      "art": {
+        "src": "assets/size-review/badgermunk-side.webp",
+        "widthPx": 368,
+        "heightPx": 360,
+        "aspect": 1.0222222222222221,
+        "sha256": "33b6ad80c479011aa21d6f287166499fb734b9273a1d88fd85ff40d31097e81f",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/badgermunk-side.webp",
+            "widthPx": 368,
+            "heightPx": 360,
+            "aspect": 1.0222222222222221,
+            "sha256": "33b6ad80c479011aa21d6f287166499fb734b9273a1d88fd85ff40d31097e81f"
+          },
+          "front": {
+            "src": "assets/size-review/badgermunk-front.webp",
+            "widthPx": 259,
+            "heightPx": 360,
+            "aspect": 0.7194444444444444,
+            "sha256": "0769a9f2f133aa86ecb7ed0255ef1f02d47f033ff618cbd67f35e7c1f703b1da"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "be9b922df2af9473341e6dd52396bdff3e66cb390bce02d1f68a8b1fb369e8d7"
     },
     {
       "id": "albatrossaurus",
@@ -1670,7 +1950,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lost_world",
+      "referenceRank": 13,
+      "referenceBiome": "Lost World",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "18297f113115d4d3d3751ef58f86ba227099a1cae0252d464d5bf2df231733a0"
     },
     {
@@ -1714,7 +1998,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "3750e592357a01b38972fdddec269d9252c25f85b235d68cef7f4e242ef5bb35"
     },
     {
@@ -1758,7 +2046,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "farmland",
+      "referenceRank": 2,
+      "referenceBiome": "Clover Farm",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "fad99759fbb7c70b750ae01ebd04597ce277cca5ad8662579818b8260912b053"
     },
     {
@@ -1802,7 +2094,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "9b406a5c365ce43b542d61eb618a2df2b9dafe7ff4efbb4b7636e0a96d5f5afa"
     },
     {
@@ -1846,7 +2142,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "deep_ocean",
+      "referenceRank": 9,
+      "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "45699d3b42ccd73b6a9d82f49ce91cb0fa08d75ded43dde416030c63fe3701f3"
     },
     {
@@ -1890,7 +2190,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "coral_reef",
+      "referenceRank": 7,
+      "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "d8a26acff24b689e6424c97acd22abf1679d188e46045cc381464747480e85ac"
     },
     {
@@ -1934,7 +2238,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "488d499d5fe2a5c57fa1e4f93f644c9371d2086ef5ef6d440189ef391cb8e946"
     },
     {
@@ -1978,7 +2286,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "d80f2a85c1bf978f14bb9916c79a76bf9e5ba261fb1b8c0c10cf38ff529dd2ca"
     },
     {
@@ -2022,7 +2334,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "8963bed34c98552242008e5a059f9af49e3591840db9ca2f7be99c1f72d86454"
     },
     {
@@ -2066,7 +2382,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "139c14441c0dcec9d5993385fd42fe855931448d23eaeb3da3037791bdf7aca9"
     },
     {
@@ -2110,7 +2430,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "deep_ocean",
+      "referenceRank": 9,
+      "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "9ddf8dfdfd59009f76b1f2609f6f65e7d3add5d9ad12b7e90c482e7fa9aaa92f"
     },
     {
@@ -2154,7 +2478,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "d1be62df19f4b60929c5292b65b2da054d131a13b50ea0c463729e0425fd3c03"
     },
     {
@@ -2198,7 +2526,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "3b5352de0a3baa3c615255dd02d10c58846e0bdc3b9eb5c08c91dc78861973a1"
     },
     {
@@ -2242,7 +2574,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "sky_mountains",
+      "referenceRank": 11,
+      "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "23ba85ae7acd237efa2672579ef8229e5982fed45cd050926c4eff3a64350a19"
     },
     {
@@ -2286,7 +2622,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "ebb7800e35c74e8654bbce1922e92a284dc83cd904304ba412eab5054b2d9075"
     },
     {
@@ -2330,7 +2670,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "lake",
+      "referenceRank": 3,
+      "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "e05c6a887953b286e1b325cd387220cfcabdeb1f6abcd2b32f5fe5a2059579b5"
     },
     {
@@ -2374,7 +2718,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "27971f8da5902ee6d60cca0f0e31b83d80012e5e4b1415928947c674ebf206b0"
     },
     {
@@ -2418,7 +2766,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "dc62416dff2a53f4dbe8bfd6c50be641fd63de8748f967b976344c2efc81683c"
     },
     {
@@ -2462,7 +2814,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "7a05b060c41e48b3d71a568ecfb6fa624c8a19f7c51eaec717b5229110c696ac"
     },
     {
@@ -2506,7 +2862,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "forest",
+      "referenceRank": 4,
+      "referenceBiome": "Acorn Woods",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "228c69c61e5c91d85d7eb27a6a4f1324f45135ad937efd241ed1e88d4c98e783"
     },
     {
@@ -2550,7 +2910,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "sky_mountains",
+      "referenceRank": 11,
+      "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "c06656d3cbf1bf87e7d69b75b6cf35f70098b3ce3d238ed15abbcbc8c69d92d1"
     },
     {
@@ -2594,7 +2958,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "75b93c46ae2b83b0671f332c3a085d71f31341e69cca36179126aff269bec5c2"
     },
     {
@@ -2638,7 +3006,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "799abb89f073ccf18aff0db6ca667d127cd08cbad01853ffce8ac874ab6e94d2"
     },
     {
@@ -2682,7 +3054,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "b0631f1467a6079666e193d493e82fedbcda0905713a68349754c8e6e2590bc7"
     },
     {
@@ -2726,7 +3102,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "desert",
+      "referenceRank": 6,
+      "referenceBiome": "Golden Dunes",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "917ab2952f8f7a0fb0e0a33e9b652309c57c65a595925dce414d44b4b5bf061e"
     },
     {
@@ -2746,7 +3126,11 @@
       "roll": 1.75,
       "modeled": true,
       "art": null,
+      "referenceBiomeId": null,
+      "referenceRank": null,
+      "referenceBiome": "Unassigned",
       "availability": "unassigned",
+      "voteEligible": false,
       "revision": "11d18be1c6d413c4fb8351a5e84a32b9f124fd7309259d7f99bb9edc5c68189b"
     },
     {
@@ -2766,7 +3150,11 @@
       "roll": 1.75,
       "modeled": true,
       "art": null,
+      "referenceBiomeId": null,
+      "referenceRank": null,
+      "referenceBiome": "Unassigned",
       "availability": "unassigned",
+      "voteEligible": false,
       "revision": "592ffa45ff73e4420c38b30d57150485294c7557d462a507386e5eed56eff02e"
     },
     {
@@ -2810,7 +3198,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "65185d7931ad46b4fcae7b85f3a5ce0a69cbd23679fa8dddd77edeefdc8bb1b3"
     },
     {
@@ -2854,7 +3246,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "jungle",
+      "referenceRank": 5,
+      "referenceBiome": "Jungle Wilds",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "53890ce69cab929a9b3a644d231fe3a649b89f8a7c4a67dd56bff250d87a4e3c"
     },
     {
@@ -2898,7 +3294,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "sky_mountains",
+      "referenceRank": 11,
+      "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "e51dd9da558a8e4d7360448a5cc4049c1b2078869c6526e9f60bd868bf44ffe3"
     },
     {
@@ -2942,7 +3342,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "5b3502e35cb779b08778864682a884df2d93601e8143168b450ebae7881f5417"
     },
     {
@@ -2962,7 +3366,11 @@
       "roll": 1.75,
       "modeled": true,
       "art": null,
+      "referenceBiomeId": null,
+      "referenceRank": null,
+      "referenceBiome": "Unassigned",
       "availability": "unassigned",
+      "voteEligible": false,
       "revision": "0d6128c6b86505a08933f3c9d1fb33839f8ca93f95376359ae1cbb7b94b04f8b"
     },
     {
@@ -3006,7 +3414,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "9ce62f677a3299857cd08b1bcf5afa90ef7e9f11b7b17739dce33bda908dbe23"
     },
     {
@@ -3050,7 +3462,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "af9684088c76a9180483ac6b80117c2ab952bbbddb1e057e0e544b6f84157c9c"
     },
     {
@@ -3094,7 +3510,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "0a69a7708c3e55ccfeb33ca59ca1dfcf9a9edec1f3f06f6752ea1af274e51fe9"
     },
     {
@@ -3138,7 +3558,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "9bdc75bbaa58d8c9d99e18bf0a484ec0cc19ab19e1b2476b5292a6c345772ca0"
     },
     {
@@ -3182,7 +3606,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "70506943a1e22536d9f642f47ec10973b5e63c8740aa0984b88ca99e4f1c604a"
     },
     {
@@ -3226,7 +3654,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "inferno",
+      "referenceRank": 12,
+      "referenceBiome": "The Burning Depths",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "0592ced7853a6c9cec70a4a9b2fd3677683769279bacf506ba764ce7dd6ee477"
     },
     {
@@ -3270,7 +3702,11 @@
         },
         "source": "Orthographic views rendered from the textured game mesh."
       },
+      "referenceBiomeId": "volcano",
+      "referenceRank": 10,
+      "referenceBiome": "Ember Mountain",
       "availability": "ready",
+      "voteEligible": true,
       "revision": "0189faad08dfe4cb11a18b6bb8cfdb19a4e835e0b54cff9aefb59bee9d30fb72"
     },
     {
@@ -3286,9 +3722,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "6a8344c6bb1d3674b275f4c168fc10ae19484a5c8aaa0875b2fba460417734ee"
+      "art": {
+        "src": "assets/size-review/noddlepod-side.webp",
+        "widthPx": 241,
+        "heightPx": 360,
+        "aspect": 0.6694444444444444,
+        "sha256": "20d81e7abdd7d57d98d4abc410b28a8f887ed601902f03adcfa487bb8f256266",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/noddlepod-side.webp",
+            "widthPx": 241,
+            "heightPx": 360,
+            "aspect": 0.6694444444444444,
+            "sha256": "20d81e7abdd7d57d98d4abc410b28a8f887ed601902f03adcfa487bb8f256266"
+          },
+          "front": {
+            "src": "assets/size-review/noddlepod-front.webp",
+            "widthPx": 344,
+            "heightPx": 360,
+            "aspect": 0.9555555555555556,
+            "sha256": "2c4d9eafc828a5592753400c2b95219af7033df4baf0ea5234c341e3541078fe"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "22f89f9343e4ec65a567e95e114c780d44d2dbb4c03686889153ce701532724f"
     },
     {
       "id": "hushstilt",
@@ -3303,9 +3767,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "1e80d5e4782d8be5d7c5646cb76936d6a3b648baa7044a12e6e64ce0dbbe3e1b"
+      "art": {
+        "src": "assets/size-review/hushstilt-side.webp",
+        "widthPx": 141,
+        "heightPx": 360,
+        "aspect": 0.39166666666666666,
+        "sha256": "838b36ed223c6811f414dcf2b14a4232435085bd6e0389ee25c2fc241cbda2c5",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/hushstilt-side.webp",
+            "widthPx": 141,
+            "heightPx": 360,
+            "aspect": 0.39166666666666666,
+            "sha256": "838b36ed223c6811f414dcf2b14a4232435085bd6e0389ee25c2fc241cbda2c5"
+          },
+          "front": {
+            "src": "assets/size-review/hushstilt-front.webp",
+            "widthPx": 194,
+            "heightPx": 360,
+            "aspect": 0.5388888888888889,
+            "sha256": "a770e30197ec692ff774075fdedd04368da1bb819202e008887a84ff5e49caa3"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "dd20ef40550f2bff3e44a9609dd561565679d2dd86644d5f3741b3065aac3bf5"
     },
     {
       "id": "orbwink",
@@ -3320,9 +3812,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "7ac7120341a1b874279255daed9d1ceac96ae833afdb18c7d924d73b04383bd3"
+      "art": {
+        "src": "assets/size-review/orbwink-side.webp",
+        "widthPx": 188,
+        "heightPx": 360,
+        "aspect": 0.5222222222222223,
+        "sha256": "1c51db04d7f0fc41ecb82fe15f0a7da6e6f5928fb0294c1e31be0731ac812256",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/orbwink-side.webp",
+            "widthPx": 188,
+            "heightPx": 360,
+            "aspect": 0.5222222222222223,
+            "sha256": "1c51db04d7f0fc41ecb82fe15f0a7da6e6f5928fb0294c1e31be0731ac812256"
+          },
+          "front": {
+            "src": "assets/size-review/orbwink-front.webp",
+            "widthPx": 289,
+            "heightPx": 360,
+            "aspect": 0.8027777777777778,
+            "sha256": "d98990104372c606aa445584c5ec8810d16b73ee9946362bd74834a06c831db5"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "1a82339d6a44f4eb1333ff17f2a69d8a30630a810576152cb9d62891fecaf7cc"
     },
     {
       "id": "riftshell",
@@ -3337,9 +3857,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "e04ef9fa7fcade75d784994e044b2b5a1f1e3e2fe7696e93e02c52bc4e9c123e"
+      "art": {
+        "src": "assets/size-review/riftshell-side.webp",
+        "widthPx": 294,
+        "heightPx": 360,
+        "aspect": 0.8166666666666667,
+        "sha256": "f8befb58c531c924f79831992aad603eedd9f86ef563f191ad8605a8b9be9447",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/riftshell-side.webp",
+            "widthPx": 294,
+            "heightPx": 360,
+            "aspect": 0.8166666666666667,
+            "sha256": "f8befb58c531c924f79831992aad603eedd9f86ef563f191ad8605a8b9be9447"
+          },
+          "front": {
+            "src": "assets/size-review/riftshell-front.webp",
+            "widthPx": 326,
+            "heightPx": 360,
+            "aspect": 0.9055555555555556,
+            "sha256": "efb5a8a9cc334810a142877b1bb6ca0c99a65c70ab071476e4192fc30743817a"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "0fe9fd780f6b63b1e73030e1e40a1e28eccfc76f0ac5958eb6f9178771f602e3"
     },
     {
       "id": "cindergoo",
@@ -3357,9 +3905,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "29c4d35dcf32f95c92ddd73bc9e282d31a84ee29c859157ece4c531f8316c7d7"
+      "art": {
+        "src": "assets/size-review/cindergoo-side.webp",
+        "widthPx": 480,
+        "heightPx": 170,
+        "aspect": 2.823529411764706,
+        "sha256": "5831d0c6c33b2cb04add8bccdc6f795b0c9dbf54e597440df06700761aed2ee9",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/cindergoo-side.webp",
+            "widthPx": 480,
+            "heightPx": 170,
+            "aspect": 2.823529411764706,
+            "sha256": "5831d0c6c33b2cb04add8bccdc6f795b0c9dbf54e597440df06700761aed2ee9"
+          },
+          "front": {
+            "src": "assets/size-review/cindergoo-front.webp",
+            "widthPx": 467,
+            "heightPx": 360,
+            "aspect": 1.2972222222222223,
+            "sha256": "c44253cf318c0bbe4507618173c4d202ecf1980b81ce4086d5b0f5b01b94dacc"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "c3c4f11db294f4c4c34af5e8ad10abbbc1a0275351b911608748965f72d4a4b2"
     },
     {
       "id": "lumifin",
@@ -3377,9 +3953,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "fb02b271c431c22d07b1a8e3b9cc8a04ed70b122cba996e0de3b70851ce2c24e"
+      "art": {
+        "src": "assets/size-review/lumifin-side.webp",
+        "widthPx": 155,
+        "heightPx": 360,
+        "aspect": 0.4305555555555556,
+        "sha256": "502077c688a547d185ef8d9153b888a16853bf69810fa024db32209a852c7f7e",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/lumifin-side.webp",
+            "widthPx": 155,
+            "heightPx": 360,
+            "aspect": 0.4305555555555556,
+            "sha256": "502077c688a547d185ef8d9153b888a16853bf69810fa024db32209a852c7f7e"
+          },
+          "front": {
+            "src": "assets/size-review/lumifin-front.webp",
+            "widthPx": 385,
+            "heightPx": 360,
+            "aspect": 1.0694444444444444,
+            "sha256": "15ebb8f0ba442777f28abe4335f8da4d95cb899e1ba579fb5db092cea0799e22"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "outer_space",
+      "referenceRank": 14,
+      "referenceBiome": "Moonbeam Expanse",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "a5b65ba55f6ccea5213e6704c4e95ac0fc79bfbdcf01ffca3fbf8d14cad4e7c5"
     },
     {
       "id": "sneezepuff",
@@ -3397,9 +4001,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "a6dff8debd8af00e8667b004256b801f60a55762f0e5483b81c580116862bd7f"
+      "art": {
+        "src": "assets/size-review/sneezepuff-side.webp",
+        "widthPx": 480,
+        "heightPx": 296,
+        "aspect": 1.6216216216216217,
+        "sha256": "eeec1ca1e0f5aeb6cbef0c4191316e9116c231e5012eb2b062d1f750f2a6be26",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/sneezepuff-side.webp",
+            "widthPx": 480,
+            "heightPx": 296,
+            "aspect": 1.6216216216216217,
+            "sha256": "eeec1ca1e0f5aeb6cbef0c4191316e9116c231e5012eb2b062d1f750f2a6be26"
+          },
+          "front": {
+            "src": "assets/size-review/sneezepuff-front.webp",
+            "widthPx": 378,
+            "heightPx": 360,
+            "aspect": 1.05,
+            "sha256": "4cdbba9dc2bc8874287c5992a456c4cfa060f82987102a987015c617bf7a963c"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "outer_space",
+      "referenceRank": 14,
+      "referenceBiome": "Moonbeam Expanse",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "f19d4d8b728ef9dcba9d8ca26ee5467c704122c5722ef9a4421ea5e49f0811fa"
     },
     {
       "id": "starfrill",
@@ -3417,9 +4049,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "704c0fd77254c07557da2f852e9c153ec020e5776a5d7d13322e482417fa7d4b"
+      "art": {
+        "src": "assets/size-review/starfrill-side.webp",
+        "widthPx": 480,
+        "heightPx": 128,
+        "aspect": 3.75,
+        "sha256": "c6d85c42ba6f7fbf4fa25eb8a91c740a1db400fabf47cf2b345a917c156ba5bb",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/starfrill-side.webp",
+            "widthPx": 480,
+            "heightPx": 128,
+            "aspect": 3.75,
+            "sha256": "c6d85c42ba6f7fbf4fa25eb8a91c740a1db400fabf47cf2b345a917c156ba5bb"
+          },
+          "front": {
+            "src": "assets/size-review/starfrill-front.webp",
+            "widthPx": 480,
+            "heightPx": 122,
+            "aspect": 3.9344262295081966,
+            "sha256": "10ccbf1885664cabc182c847f80c898602ab4ef18e2640335fb412963a501b17"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "backyard",
+      "referenceRank": 1,
+      "referenceBiome": "Sunnyside Backyard",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "d7ba40d6274b3c9292761205ec017ec3508b3ed9596604f8bd80f9fea1ab9efd"
     },
     {
       "id": "skitterhusk",
@@ -3437,9 +4097,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "preview-pending",
-      "revision": "fb273c2c6c00f8b84931e1a2675d8ac044de71aa125055dcbd4888033bf9fa44"
+      "art": {
+        "src": "assets/size-review/skitterhusk-side.webp",
+        "widthPx": 480,
+        "heightPx": 123,
+        "aspect": 3.902439024390244,
+        "sha256": "1fc5ac7904681651f3fe4684392cd1ca1227a50f83d7faeec223c6fec8b35d6c",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/skitterhusk-side.webp",
+            "widthPx": 480,
+            "heightPx": 123,
+            "aspect": 3.902439024390244,
+            "sha256": "1fc5ac7904681651f3fe4684392cd1ca1227a50f83d7faeec223c6fec8b35d6c"
+          },
+          "front": {
+            "src": "assets/size-review/skitterhusk-front.webp",
+            "widthPx": 480,
+            "heightPx": 233,
+            "aspect": 2.060085836909871,
+            "sha256": "517a65103da7ee5667d4648e106af0602f438f2c7e891f1d399bb260dc99e5ee"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "outer_space",
+      "referenceRank": 14,
+      "referenceBiome": "Moonbeam Expanse",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "c70c9dd488b1d6fd483c59693608148d56049f8be630af900ae016e67345fd26"
     },
     {
       "id": "ram-butan",
@@ -3457,9 +4145,37 @@
       "quality": "Superior",
       "roll": 1.75,
       "modeled": true,
-      "art": null,
-      "availability": "inactive",
-      "revision": "7d3bff6504524bd5c64f738e11b6c5b2f5bf1a24fe4fdb1fa6873ffb1de2108c"
+      "art": {
+        "src": "assets/size-review/ram-butan-side.webp",
+        "widthPx": 403,
+        "heightPx": 360,
+        "aspect": 1.1194444444444445,
+        "sha256": "ce35002c181b1ce005680f6138eed3d2cbdad538a8d14f6913fd672a0acf4501",
+        "view": "side",
+        "views": {
+          "side": {
+            "src": "assets/size-review/ram-butan-side.webp",
+            "widthPx": 403,
+            "heightPx": 360,
+            "aspect": 1.1194444444444445,
+            "sha256": "ce35002c181b1ce005680f6138eed3d2cbdad538a8d14f6913fd672a0acf4501"
+          },
+          "front": {
+            "src": "assets/size-review/ram-butan-front.webp",
+            "widthPx": 277,
+            "heightPx": 360,
+            "aspect": 0.7694444444444445,
+            "sha256": "177bbd775f2c338075837ebe3a18d85ad93b3752ab904ad24c3b6e286caebf4f"
+          }
+        },
+        "source": "Orthographic views rendered from the textured game mesh."
+      },
+      "referenceBiomeId": "special",
+      "referenceRank": null,
+      "referenceBiome": "Special Hatchery",
+      "availability": "ready",
+      "voteEligible": true,
+      "revision": "1d46540f10fde14316125bf20356f5ef106855707001d3ef3dc4e1db1336aff8"
     }
   ],
   "media": [
@@ -3471,6 +4187,8 @@
     "assets/size-review/alpanda-side.webp",
     "assets/size-review/armadillope-front.webp",
     "assets/size-review/armadillope-side.webp",
+    "assets/size-review/badgermunk-front.webp",
+    "assets/size-review/badgermunk-side.webp",
     "assets/size-review/banaconda-front.webp",
     "assets/size-review/banaconda-side.webp",
     "assets/size-review/batacuda-front.webp",
@@ -3485,8 +4203,12 @@
     "assets/size-review/camoucan-side.webp",
     "assets/size-review/chinchillark-front.webp",
     "assets/size-review/chinchillark-side.webp",
+    "assets/size-review/cindergoo-front.webp",
+    "assets/size-review/cindergoo-side.webp",
     "assets/size-review/clownurchin-front.webp",
     "assets/size-review/clownurchin-side.webp",
+    "assets/size-review/cluckitty-front.webp",
+    "assets/size-review/cluckitty-side.webp",
     "assets/size-review/cockapoodle-front.webp",
     "assets/size-review/cockapoodle-side.webp",
     "assets/size-review/crabuki-front.webp",
@@ -3515,6 +4237,8 @@
     "assets/size-review/glidigan-side.webp",
     "assets/size-review/goosemoose-front.webp",
     "assets/size-review/goosemoose-side.webp",
+    "assets/size-review/grim-creeper-front.webp",
+    "assets/size-review/grim-creeper-side.webp",
     "assets/size-review/hamsturtle-front.webp",
     "assets/size-review/hamsturtle-side.webp",
     "assets/size-review/harpyeena-front.webp",
@@ -3523,6 +4247,8 @@
     "assets/size-review/hootopotamus-side.webp",
     "assets/size-review/humminglow-front.webp",
     "assets/size-review/humminglow-side.webp",
+    "assets/size-review/hushstilt-front.webp",
+    "assets/size-review/hushstilt-side.webp",
     "assets/size-review/iguanarwhal-front.webp",
     "assets/size-review/iguanarwhal-side.webp",
     "assets/size-review/jellyphant-front.webp",
@@ -3533,6 +4259,8 @@
     "assets/size-review/kiwi-side.webp",
     "assets/size-review/koalameleon-front.webp",
     "assets/size-review/koalameleon-side.webp",
+    "assets/size-review/labraduck-front.webp",
+    "assets/size-review/labraduck-side.webp",
     "assets/size-review/ladymole-front.webp",
     "assets/size-review/ladymole-side.webp",
     "assets/size-review/lavunco-front.webp",
@@ -3541,6 +4269,8 @@
     "assets/size-review/lemu-side.webp",
     "assets/size-review/lobsteray-front.webp",
     "assets/size-review/lobsteray-side.webp",
+    "assets/size-review/lumifin-front.webp",
+    "assets/size-review/lumifin-side.webp",
     "assets/size-review/manapill-front.webp",
     "assets/size-review/manapill-side.webp",
     "assets/size-review/meerkabou-front.webp",
@@ -3549,6 +4279,10 @@
     "assets/size-review/millimouse-side.webp",
     "assets/size-review/mooroo-front.webp",
     "assets/size-review/mooroo-side.webp",
+    "assets/size-review/noddlepod-front.webp",
+    "assets/size-review/noddlepod-side.webp",
+    "assets/size-review/orbwink-front.webp",
+    "assets/size-review/orbwink-side.webp",
     "assets/size-review/pangolinx-front.webp",
     "assets/size-review/pangolinx-side.webp",
     "assets/size-review/peacobara-front.webp",
@@ -3566,10 +4300,16 @@
     "assets/size-review/puglet-side.webp",
     "assets/size-review/pumacuna-front.webp",
     "assets/size-review/pumacuna-side.webp",
+    "assets/size-review/purranha-front.webp",
+    "assets/size-review/purranha-side.webp",
     "assets/size-review/quokkaflash-front.webp",
     "assets/size-review/quokkaflash-side.webp",
+    "assets/size-review/ram-butan-front.webp",
+    "assets/size-review/ram-butan-side.webp",
     "assets/size-review/rhinodo-front.webp",
     "assets/size-review/rhinodo-side.webp",
+    "assets/size-review/riftshell-front.webp",
+    "assets/size-review/riftshell-side.webp",
     "assets/size-review/scorpicorn-front.webp",
     "assets/size-review/scorpicorn-side.webp",
     "assets/size-review/shellure-front.webp",
@@ -3578,8 +4318,14 @@
     "assets/size-review/shrimpanzee-side.webp",
     "assets/size-review/skant-front.webp",
     "assets/size-review/skant-side.webp",
+    "assets/size-review/skitterhusk-front.webp",
+    "assets/size-review/skitterhusk-side.webp",
     "assets/size-review/slothtopus-front.webp",
     "assets/size-review/slothtopus-side.webp",
+    "assets/size-review/sneezepuff-front.webp",
+    "assets/size-review/sneezepuff-side.webp",
+    "assets/size-review/starfrill-front.webp",
+    "assets/size-review/starfrill-side.webp",
     "assets/size-review/swobra-front.webp",
     "assets/size-review/swobra-side.webp",
     "assets/size-review/tapirrot-front.webp",

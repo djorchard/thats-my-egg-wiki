@@ -36,6 +36,8 @@
     }
     place(player, byId("player-label"), start, ph, pw);
     place(animal, byId("animal-label"), start + pw * ppu + gap, ch, cw);
+    byId("caption").textContent = "The player stands " + fmt.format(ph) + " studs tall. In this view the creature spans "
+      + fmt.format(cw) + " studs across and stands " + fmt.format(ch) + " studs tall. One stud is 0.28 metres.";
     const interval = [1,2,5,10,20,50,100].find(n => n * ppu >= 38) || 100;
     const lines = [];
     for (let studs = 0; ground - studs * ppu >= 10; studs += interval) {
@@ -66,6 +68,9 @@
     byId("ballot").replaceChildren();
     byId("projection").hidden = true;
     byId("compare").hidden = true;
+    byId("reference").hidden = true;
+    byId("scoring-note").hidden = true;
+    stage.hidden = false;
     byId("team-preview").checked = false;
     byId("animal-label").textContent = "Current size";
     suggested = 1;
@@ -85,12 +90,20 @@
     history.replaceState(null, "", url);
     byId("specimen").hidden = false;
     byId("name").textContent = row.name;
-    byId("habitat").textContent = row.biome + (row.rank ? " · Level " + row.rank : "");
+    const habitat = [row.biome];
+    if (row.biomeId === "meteor" && row.referenceBiome) {
+      habitat.push(row.referenceBiome + " impact", "Level " + row.referenceRank);
+    } else if (row.rank) {
+      habitat.push("Level " + row.rank);
+    } else if (row.biomeId) {
+      habitat.push("Unranked");
+    }
+    byId("habitat").textContent = habitat.join(" · ");
     const length = n => Number.isFinite(n) ? fmt.format(n) + " studs (" + fmt.format(n * .28) + " m)" : "Unmeasured";
     facts([
       ["Parents", row.parents?.length ? row.parents.join(" + ") : "Unrecorded"],
       ["Quality", row.quality + " · " + fmt.format(row.roll) + "× size roll"],
-      ["Height", length(row.heightStuds)], ["Length", length(row.lengthStuds)],
+      ["Game height", length(row.heightStuds)], ["Game length", length(row.lengthStuds)],
       ["Weight", Number.isFinite(row.weightKg) ? fmt.format(row.weightKg) + " kg" : "Unmeasured"]
     ]);
     const figure = byId("stage").closest("figure");
@@ -109,6 +122,18 @@
     byId("view-control").hidden = views.length < 2;
     byId("view").replaceChildren(...views.map(([key]) => new Option(key.charAt(0).toUpperCase()+key.slice(1), key)));
     byId("view").value = views.find(([, value]) => value.src === activeArt.src)?.[0] || views[0]?.[0] || "";
+    if (row.voteEligible === false) {
+      const reference = byId("reference");
+      reference.src = row.art.src;
+      reference.alt = row.name + " in the recorded Studio view";
+      reference.hidden = false;
+      stage.hidden = true;
+      byId("view-control").hidden = true;
+      byId("caption").textContent = row.art.source;
+      figure.hidden = false;
+      showStatus("Voting opens when there is a measured view alongside the player.");
+      return;
+    }
     showStatus("Loading the scale comparison.");
     try {
       const [petImage, playerImage] = await Promise.all([loadArt(row.art.src), loadArt(dataset.player.src)]);
@@ -116,8 +141,6 @@
       animal.src = petImage.src;
       player.src = playerImage.src;
       animal.alt = row.name + " at its " + row.quality + " height";
-      byId("caption").textContent = "Both figures use the same scale. The reference player stands "
-        + fmt.format(dataset.player.heightStuds) + " studs tall. One stud is 0.28 metres.";
       for (const e of [animal, player, byId("player-label"), byId("animal-label"), figure]) e.hidden = false;
       visible = true;
       position();
@@ -130,6 +153,7 @@
       byId("ballot").textContent = "Voting is temporarily unavailable.";
       return;
     }
+    byId("scoring-note").hidden = false;
     ballot = window.SizeReviewVotes.mount({
       root:byId("ballot"), creatureId:row.id, revision:row.revision, labels:choices,
       onScore(score) {

@@ -12,6 +12,10 @@
   let sequence = 0;
   const panels = new Set();
 
+  function suggestedScale(score) {
+    return 2 ** (-score / 3);
+  }
+
   function summarize(counts) {
     if (!Array.isArray(counts) || counts.length !== 7 ||
         counts.some(value => !Number.isSafeInteger(value) || value < 0)) {
@@ -19,7 +23,7 @@
     }
     const count = counts.reduce((sum, value) => sum + value, 0);
     const average = count ? counts.reduce((sum, value, i) => sum + value * (i - 3), 0) / count : null;
-    return {count, average, multiplier: count ? 2 ** (-average / 3) : 1};
+    return {count, average, multiplier: count ? suggestedScale(average) : 1};
   }
 
   const number = new Intl.NumberFormat('en', {maximumFractionDigits: 2});
@@ -97,7 +101,7 @@
       return input;
     });
     form.append(choiceList);
-    const instructions = element('p', 'Choose a score, then paste your ballot as a comment on GitHub and submit it while signed in. Return here for the shared results. Your latest ballot replaces your previous vote for this preview. GitHub usernames and comments are public.');
+    const instructions = element('p', 'Choose a score, copy the ballot and submit it as a GitHub comment using your team account. Return here for the results. Each team member gets one vote per preview and can change it. GitHub usernames and comments are public.');
     const actions = element('div');
     actions.className = 'size-vote-actions';
     const submit = element('a', 'Copy vote and open GitHub');
@@ -160,7 +164,7 @@
     const table = element('table');
     table.setAttribute('aria-label', 'Team votes for this exact preview');
     const head = table.createTHead().insertRow();
-    for (const caption of ['Option', 'Score', 'Votes']) {
+    for (const caption of ['Option', 'Score', 'Target size', 'Votes']) {
       const th = element('th', caption);
       th.scope = 'col';
       head.append(th);
@@ -172,6 +176,7 @@
       th.scope = 'row';
       row.append(th);
       row.insertCell().textContent = signed(i - 3);
+      row.insertCell().textContent = number.format(suggestedScale(i - 3) * 100) + '%';
       return row.insertCell();
     });
     const status = element('span');

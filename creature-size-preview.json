@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "specimen": {
-    "quality": "Superior",
-    "roll": 1.75,
-    "baseTierChance": 0.02
+    "quality": "Fine",
+    "roll": 1.25,
+    "baseTierChance": 0.1
   },
   "player": {
     "src": "assets/size-review/player.webp",
@@ -22,12 +22,12 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 7.875,
-      "lengthStuds": 7.875,
-      "weightKg": 26.796875,
+      "heightStuds": 5.625,
+      "lengthStuds": 5.625,
+      "weightKg": 9.765625,
       "parents": [],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/grim-creeper-side.webp",
@@ -59,7 +59,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7b7ee7fb7e0f1b99dfbdcf29e09cb9c30453949bfaf77b075e8274dabf381051"
+      "revision": "8b09d4029c7ca9c670a9a90fe22d0128d6e1c25b8d2f4e3a8d6e216ea56b1214"
     },
     {
       "id": "labraduck",
@@ -67,15 +67,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 6.80877493464,
-      "lengthStuds": 5.70628123362,
-      "weightKg": 216.580385082,
+      "heightStuds": 4.8634106676,
+      "lengthStuds": 4.07591516687,
+      "weightKg": 78.9287117646,
       "parents": [
         "Labrador",
         "Duck"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/labraduck-side.webp",
@@ -107,7 +107,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7be7626566ce2b958b3c5aa981467ae10b9a6bf6c8a9e505e7fadf3bc485ab1f"
+      "revision": "70318393025529083290e9a0c254daa6a437ec222861ee3513e9f43f79836706"
     },
     {
       "id": "bunblebee",
@@ -115,15 +115,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 6.20529977298,
-      "lengthStuds": 5.46235649078,
-      "weightKg": 123.149984211,
+      "heightStuds": 4.4323569807,
+      "lengthStuds": 3.9016832077,
+      "weightKg": 44.8797318553,
       "parents": [
         "Bumblebee",
         "Rabbit"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/bunblebee-side.webp",
@@ -155,7 +155,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c7f741cceada1047bda6edc5a98fb1f560de3caf01a53b38337a61d1a51b73dc"
+      "revision": "b6c3da0ba0d26635a3966b1260afbac34ad12efcf1b71a07d6dc67e52ef9a8ca"
     },
     {
       "id": "hamsturtle",
@@ -163,15 +163,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 4.1988775067,
-      "lengthStuds": 6.20744339608,
-      "weightKg": 534.550210793,
+      "heightStuds": 2.99919821907,
+      "lengthStuds": 4.43388814006,
+      "weightKg": 194.806928132,
       "parents": [
         "Hamster",
         "Turtle"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/hamsturtle-side.webp",
@@ -203,7 +203,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "097a3b977beb27e221ee2187b1b213edef39cb3fa34a249aaee571158317599d"
+      "revision": "d63481bb74117bb525ef0ac42176f5c98aabf4aae86f8e47eeab2230e9a244b3"
     },
     {
       "id": "wriggsalotl",
@@ -211,15 +211,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 2.96185061481,
-      "lengthStuds": 6.02780490404,
-      "weightKg": 33.5882265779,
+      "heightStuds": 2.11560758201,
+      "lengthStuds": 4.30557493146,
+      "weightKg": 12.2406073535,
       "parents": [
         "Worm",
         "Axolotl"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/wriggsalotl-side.webp",
@@ -251,7 +251,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "32efe05e4a6390467884d56b5fb38baf05a556730008586ced6ff607d98375e4"
+      "revision": "5f1f047c88a7756571678eb2f8dd61b388bc34e5e2987bf78207b07c98a90162"
     },
     {
       "id": "cockapoodle",
@@ -259,15 +259,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 6.82113240411,
-      "lengthStuds": 5.92322751017,
-      "weightKg": 155.860366759,
+      "heightStuds": 4.87223743151,
+      "lengthStuds": 4.23087679298,
+      "weightKg": 56.8004252037,
       "parents": [
         "Cockatoo",
         "Poodle"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/cockapoodle-side.webp",
@@ -299,7 +299,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7d110810a226baa73071ff2f05e96ad5543a8f1108a668984450a0a91d2a338d"
+      "revision": "64cfa199d5030231bdd144ef61ef0e063c4d9036787cd652e670ef966860dce9"
     },
     {
       "id": "cluckitty",
@@ -307,15 +307,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 6.74922679776,
-      "lengthStuds": 5.9351021353,
-      "weightKg": 131.778233551,
+      "heightStuds": 4.82087628411,
+      "lengthStuds": 4.23935866807,
+      "weightKg": 48.0241375915,
       "parents": [
         "Chicken",
         "Kitten"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/cluckitty-side.webp",
@@ -347,7 +347,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "2f7a08c07aae9412ad84ac141173d67afef71321c1201c0ee0ca8e7ea03571b0"
+      "revision": "8d122a0d6360553d1249eee21c79361e7b937d723c8a1b7c73f56a0a44d9ec55"
     },
     {
       "id": "puglet",
@@ -355,15 +355,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 6.80256779086,
-      "lengthStuds": 8.37338178454,
-      "weightKg": 1084.78328052,
+      "heightStuds": 4.85897699347,
+      "lengthStuds": 5.98098698896,
+      "weightKg": 395.329183863,
       "parents": [
         "Pig",
         "Pug"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/puglet-side.webp",
@@ -395,7 +395,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d13bed82824fb498f5f76fef70ecbae7ae20ff22212374d14290a097c7c16273"
+      "revision": "334c7c437eeced0679ef7260a0173a97324ea89669e1dd4983efd856aba2c002"
     },
     {
       "id": "alpanda",
@@ -403,15 +403,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 10.8404605263,
-      "lengthStuds": 9.56855910958,
-      "weightKg": 619.128506219,
+      "heightStuds": 7.74318609021,
+      "lengthStuds": 6.83468507827,
+      "weightKg": 225.629922091,
       "parents": [
         "Alpaca",
         "Panda"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/alpanda-side.webp",
@@ -443,7 +443,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "16da748a90c81661889caceedc62c1f568dfde18b7f4169b9d36340afc131f40"
+      "revision": "dc59fdcba27db5483d39abb5035cd3fb456d22aa6aabd3d4f4b371140d10ab31"
     },
     {
       "id": "woolrus",
@@ -451,15 +451,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 14.0715844783,
-      "lengthStuds": 16.395054375,
-      "weightKg": 4010.72765193,
+      "heightStuds": 10.0511317702,
+      "lengthStuds": 11.710753125,
+      "weightKg": 1461.63544167,
       "parents": [
         "Sheep",
         "Walrus"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/woolrus-side.webp",
@@ -491,7 +491,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "5af3764d194c7db660130d47071529c862f8e2ff68651a5338c3935cfba92d1c"
+      "revision": "8a6ffaba5eedc6b5bea204d0492c61fcf51534e427fb47c2c1b2f2351c1d1ec0"
     },
     {
       "id": "mooroo",
@@ -499,15 +499,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 16.6389766749,
-      "lengthStuds": 15.5785683744,
-      "weightKg": 2309.541928,
+      "heightStuds": 11.8849833392,
+      "lengthStuds": 11.1275488389,
+      "weightKg": 841.669798834,
       "parents": [
         "Cow",
         "Kangaroo"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/mooroo-side.webp",
@@ -539,7 +539,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "58c333bf0c606901e49997005a67236c173f753ba3e3d18b8fcb1cedd79884e5"
+      "revision": "0299d2e20823536c0eb3bcaa6a8c4b2cafc3e8072fd29d01adfd2b598db9bd08"
     },
     {
       "id": "hootopotamus",
@@ -547,15 +547,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 16.8131574339,
-      "lengthStuds": 19.0507072612,
-      "weightKg": 7007.9985561,
+      "heightStuds": 12.0093981671,
+      "lengthStuds": 13.6076480437,
+      "weightKg": 2553.93533386,
       "parents": [
         "Owl",
         "Hippopotamus"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/hootopotamus-side.webp",
@@ -587,7 +587,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "34c5719a71f58d250b22fbac48fdb7f5840f78435502ade926494fed7a3e3142"
+      "revision": "7adb65fb8daaa8360ceac554408ed92bcc1f43fd9a5741a434b104954e4762ee"
     },
     {
       "id": "froggle",
@@ -595,15 +595,15 @@
       "biome": "Cloudstone Caverns",
       "biomeId": "sky_foothills",
       "rank": 8,
-      "heightStuds": 7.24750704639,
-      "lengthStuds": 7.83069395502,
-      "weightKg": 70.03175015,
+      "heightStuds": 5.17679074742,
+      "lengthStuds": 5.59335282501,
+      "weightKg": 25.521774836,
       "parents": [
         "Frog",
         "Eagle"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/froggle-side.webp",
@@ -635,7 +635,7 @@
       "referenceBiome": "Cloudstone Caverns",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "183c3350f4b1b77d6fc86fb2894aaa615a7d0a6528e6b3f8fe3fd4be60bdc760"
+      "revision": "4e89c5b8055d6a826873ab9a431db52a65cb4b735b37ea8062c4c73a717df5a0"
     },
     {
       "id": "puffalo",
@@ -643,15 +643,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 11.8295183755,
-      "lengthStuds": 15.8745197368,
-      "weightKg": 1558.44401863,
+      "heightStuds": 8.4496559825,
+      "lengthStuds": 11.3389426691,
+      "weightKg": 567.946070929,
       "parents": [
         "Pufferfish",
         "Buffalo"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/puffalo-side.webp",
@@ -683,7 +683,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "54d6a23b6a0ddb73102958b66bdad500260b00cd75f5fd9d9de320c1470e16a8"
+      "revision": "32093890471c386e2d1cd8d9a28e2520761aba3b9ad002c2bfd00f6bb96ffe31"
     },
     {
       "id": "koalameleon",
@@ -691,15 +691,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 6.01447683279,
-      "lengthStuds": 7.12014893575,
-      "weightKg": 146.974463762,
+      "heightStuds": 4.29605488056,
+      "lengthStuds": 5.08582066839,
+      "weightKg": 53.5621223622,
       "parents": [
         "Koala",
         "Chameleon"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/koalameleon-side.webp",
@@ -731,7 +731,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "4b3c7745789fca10a3221712de0eaff55e217f640b1c310b454734341ab3618a"
+      "revision": "2ed098d4b5fd83efa02dfb98ca94e17fd1c773436ef00c00740b0d531d07bd0c"
     },
     {
       "id": "botterfly",
@@ -739,15 +739,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 6.54516256266,
-      "lengthStuds": 6.96411392888,
-      "weightKg": 151.907794239,
+      "heightStuds": 4.67511611619,
+      "lengthStuds": 4.97436709206,
+      "weightKg": 55.3599833233,
       "parents": [
         "Butterfly",
         "Otter"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/botterfly-side.webp",
@@ -779,7 +779,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "97cfafe1abf04d29306190a3003960e63eee9f6ceb900399026d0ba1a79038f8"
+      "revision": "11fc075e07133764f459540ae4e405160ec5cf8b994e01f6eabedeb03a7bd409"
     },
     {
       "id": "crocodoodle-doo",
@@ -787,15 +787,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 15.2689813344,
-      "lengthStuds": 21.7355210628,
-      "weightKg": 405.748354227,
+      "heightStuds": 10.9064152389,
+      "lengthStuds": 15.5253721877,
+      "weightKg": 147.86747603,
       "parents": [
         "Crocodile",
         "Rooster"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/crocodoodle-doo-side.webp",
@@ -827,7 +827,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "3ec1d3c46eb08a15a8793c60d05f92fd4cee156bf4755390506f6913bb58d23f"
+      "revision": "e7d8cd8b8375de7cf116ef6d5b84a11d3f78f4feaa6a765ee5c3e55aa0d2b1f7"
     },
     {
       "id": "slothtopus",
@@ -835,15 +835,15 @@
       "biome": "Deepwater Abyss",
       "biomeId": "deep_ocean",
       "rank": 9,
-      "heightStuds": 7.13697226774,
-      "lengthStuds": 7.90578860274,
-      "weightKg": 217.944374854,
+      "heightStuds": 5.0978373341,
+      "lengthStuds": 5.6469918591,
+      "weightKg": 79.4257925853,
       "parents": [
         "Sloth",
         "Octopus"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/slothtopus-side.webp",
@@ -875,7 +875,7 @@
       "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "62d527df1ec5efe19a642531bcd2d797c7b7e4ef791ebf34ecb03f412f97e320"
+      "revision": "27fdc8fc795d431ae9eb64a75ce46d3e442d4acd4f4fa1bc9d003d5d276d2972"
     },
     {
       "id": "flamingoat",
@@ -883,15 +883,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 8.77981085526,
-      "lengthStuds": 8.65364872382,
-      "weightKg": 231.045489499,
+      "heightStuds": 6.27129346804,
+      "lengthStuds": 6.18117765987,
+      "weightKg": 84.2002512751,
       "parents": [
         "Flamingo",
         "Goat"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/flamingoat-side.webp",
@@ -923,7 +923,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "0256ad52d72273f41f55b5b57ae23f608c1d07717673774fa085e9caee470d48"
+      "revision": "19ef492a3e70668aa5f4e9687a6d93494b9a393ddd9527fc89ffa94cc455675d"
     },
     {
       "id": "giraffish",
@@ -931,15 +931,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 23.895781531,
-      "lengthStuds": 23.3160590507,
-      "weightKg": 2130.2362966,
+      "heightStuds": 17.0684153793,
+      "lengthStuds": 16.6543278934,
+      "weightKg": 776.325180977,
       "parents": [
         "Giraffe",
         "Fish"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/giraffish-side.webp",
@@ -971,7 +971,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "843775d8f6fc3e2fd9bb727ad78541dcec766a9c1e7a3a5fbcef21144ec485b9"
+      "revision": "b17cd68fa38181ca80667a2c0c83936891ce52cf346119e734953f6cb3734f80"
     },
     {
       "id": "purranha",
@@ -979,15 +979,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 4.53113197745,
-      "lengthStuds": 6.6374569575,
-      "weightKg": 313.255973964,
+      "heightStuds": 3.23652284104,
+      "lengthStuds": 4.74104068393,
+      "weightKg": 114.160340366,
       "parents": [
         "Cat",
         "Piranha"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/purranha-side.webp",
@@ -1019,7 +1019,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d0e32787732fbe63038fd6a29f1e38b2715a36487b1c0a63885e1aafd457f482"
+      "revision": "c62fac70186fd6ade57b3716af10aee75ee81ed187bcd1913afd988adab558d9"
     },
     {
       "id": "squirreel",
@@ -1027,15 +1027,15 @@
       "biome": "Unassigned",
       "biomeId": null,
       "rank": null,
-      "heightStuds": 1.32398406839,
-      "lengthStuds": 6.2265312495,
-      "weightKg": 153.862955129,
+      "heightStuds": 0.945702905993,
+      "lengthStuds": 4.44752232107,
+      "weightKg": 56.0725055135,
       "parents": [
         "Squirrel",
         "Eel"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": null,
       "referenceBiomeId": null,
@@ -1043,7 +1043,7 @@
       "referenceBiome": "Unassigned",
       "availability": "unassigned",
       "voteEligible": false,
-      "revision": "65f8447bf527738927b1a4d4ca521fcddd2a5a2f848551e8d9d8041cc457df28"
+      "revision": "2fd226864d6d7f8d7c4d4226f928202fcd6cdf286fc3505476906ec7ad508329"
     },
     {
       "id": "dandylion",
@@ -1051,15 +1051,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 9.38005954813,
-      "lengthStuds": 11.0958059211,
-      "weightKg": 548.238618436,
+      "heightStuds": 6.70004253438,
+      "lengthStuds": 7.92557565793,
+      "weightKg": 199.795414882,
       "parents": [
         "Lion",
         "Dandelion"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/dandylion-side.webp",
@@ -1091,7 +1091,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "5370ec661ee0a9045572ad862f8c3ec54f829cbb9b9fad40c79c665e6419c319"
+      "revision": "1e6561e70d2fd942ee665f27e0704e7099ca0fa8bedc13fc896207c3cba0d32e"
     },
     {
       "id": "pelicanary",
@@ -1099,15 +1099,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 7.91420396292,
-      "lengthStuds": 7.22893320912,
-      "weightKg": 22.8880505069,
+      "heightStuds": 5.65300283066,
+      "lengthStuds": 5.1635237208,
+      "weightKg": 8.34112627802,
       "parents": [
         "Pelican",
         "Canary"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/pelicanary-side.webp",
@@ -1139,7 +1139,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "9e53e0093f452cf8575f80861dd40d0678d4b85caed5bd23ec090e72baa790a4"
+      "revision": "dd64732215af385cb6badf808183dcf3c56cc444f4cdd03258681465e2c29c63"
     },
     {
       "id": "tarantulama",
@@ -1147,15 +1147,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 8.03059787825,
-      "lengthStuds": 9.16185444079,
-      "weightKg": 442.85694662,
+      "heightStuds": 5.73614134161,
+      "lengthStuds": 6.54418174342,
+      "weightKg": 161.391015532,
       "parents": [
         "Tarantula",
         "Llama"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/tarantulama-side.webp",
@@ -1187,7 +1187,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c9d002e2a47b64e3b5ed7dc460072799527187510abc048f91fab33196eb3222"
+      "revision": "6093d5227f6593982e36a9b4d6439373b9d5855f2c123f19c8d5a90f35da2afa"
     },
     {
       "id": "scorpicorn",
@@ -1195,15 +1195,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 15.1059199244,
-      "lengthStuds": 17.2265625,
-      "weightKg": 2318.79103721,
+      "heightStuds": 10.7899428031,
+      "lengthStuds": 12.3046875,
+      "weightKg": 845.040465456,
       "parents": [
         "Scorpion",
         "Unicorn"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/scorpicorn-side.webp",
@@ -1235,7 +1235,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "864fcbd4cbbe1b5c99865363b6e8a09f7b1dc3ba6a3940df4600d4cd60671aa1"
+      "revision": "bb4b04aad688330e9639866a73be7ee4e97eec51ffbe9235538aacf55d30409a"
     },
     {
       "id": "batacuda",
@@ -1243,15 +1243,15 @@
       "biome": "Deepwater Abyss",
       "biomeId": "deep_ocean",
       "rank": 9,
-      "heightStuds": 8.10060896421,
-      "lengthStuds": 7.40379471603,
-      "weightKg": 116.688242498,
+      "heightStuds": 5.78614926015,
+      "lengthStuds": 5.28842479716,
+      "weightKg": 42.524869715,
       "parents": [
         "Bat",
         "Barracuda"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/batacuda-side.webp",
@@ -1283,7 +1283,7 @@
       "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "171b02fddcf7d2af1b15ecfc36ed98cba65f0e461b059a6c6dbdc0104b4d1509"
+      "revision": "2c339f67060f12fd36af231440f714b55f511095291a310991d821f09c631369"
     },
     {
       "id": "dragorilla",
@@ -1291,15 +1291,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 23.9091128244,
-      "lengthStuds": 29.8603718484,
-      "weightKg": 1168.93328348,
+      "heightStuds": 17.0779377317,
+      "lengthStuds": 21.3288370346,
+      "weightKg": 425.996094563,
       "parents": [
         "Dragon",
         "Gorilla"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/dragorilla-side.webp",
@@ -1331,7 +1331,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "6f2d420eb3f5f242518a1cef7b788d546a209ed224b108395fcd82cdda0020dd"
+      "revision": "29c8da51653825cfaf0a195a5c756491473307166c03c759dc164e9eb5ca6b65"
     },
     {
       "id": "jellyphant",
@@ -1339,15 +1339,15 @@
       "biome": "Deepwater Abyss",
       "biomeId": "deep_ocean",
       "rank": 9,
-      "heightStuds": 27.7036802459,
-      "lengthStuds": 28.0189257154,
-      "weightKg": 4606.91954686,
+      "heightStuds": 19.7883430328,
+      "lengthStuds": 20.0135183681,
+      "weightKg": 1678.9065404,
       "parents": [
         "Jellyfish",
         "Elephant"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/jellyphant-side.webp",
@@ -1379,7 +1379,7 @@
       "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "41bfd15ebdc285d356a6669b52076835c0f781d155de714832cc9be9233e87e7"
+      "revision": "5678ee7c8cfa62ea11cb0f35bc1920db0faebdb1e744dd50d9ad02a9551e4c3a"
     },
     {
       "id": "armadillope",
@@ -1387,15 +1387,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 7.87534329195,
-      "lengthStuds": 8.64950657895,
-      "weightKg": 202.694564436,
+      "heightStuds": 5.62524520854,
+      "lengthStuds": 6.17821898496,
+      "weightKg": 73.8682815,
       "parents": [
         "Armadillo",
         "Antelope"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/armadillope-side.webp",
@@ -1427,7 +1427,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7ddaba25546734d765e299be10c9dfdad9456e37f1054887959f0f0698613377"
+      "revision": "ab67a5a9962729634d07f0a39d38abff316941e9399a15e956576585968356ce"
     },
     {
       "id": "porcupython",
@@ -1435,15 +1435,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 2.59163204016,
-      "lengthStuds": 7.39196127222,
-      "weightKg": 199.660869351,
+      "heightStuds": 1.85116574297,
+      "lengthStuds": 5.2799723373,
+      "weightKg": 72.7627074894,
       "parents": [
         "Porcupine",
         "Python"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/porcupython-side.webp",
@@ -1475,7 +1475,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7b3ab4f940fad248b791c2865fb166e4f4c66e53169f19267825176b49452301"
+      "revision": "1902dfa685630a5e76e09d78b1a21cb73a14e5976191a5fafefeba26951fb58e"
     },
     {
       "id": "meerkabou",
@@ -1483,15 +1483,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 12.206952097,
-      "lengthStuds": 7.27908295597,
-      "weightKg": 687.885588733,
+      "heightStuds": 8.71925149786,
+      "lengthStuds": 5.19934496855,
+      "weightKg": 250.687167906,
       "parents": [
         "Meerkat",
         "Caribou"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/meerkabou-side.webp",
@@ -1523,7 +1523,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "900b60778feaa331e3a6cfec24d2ea2fd2501673d986c5e92ae05ddaf0a45c8a"
+      "revision": "f8853b21109699b8d4e7b79af3ba858e44c024ea22f4d4e2d1cfbe349d230b82"
     },
     {
       "id": "banaconda",
@@ -1531,15 +1531,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 3.68704883796,
-      "lengthStuds": 21.338198492,
-      "weightKg": 93.6202499172,
+      "heightStuds": 2.63360631283,
+      "lengthStuds": 15.2415703514,
+      "weightKg": 34.1181668794,
       "parents": [
         "Banana",
         "Anaconda"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/banaconda-side.webp",
@@ -1571,7 +1571,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "3a5fbd34c9e55be86c1dbe6548d90f2451f701d9f2513b2c818f72763de49d24"
+      "revision": "a60162262d02398a2a697e9533a1c4ef616da788e65c189a0fae0a9ef2fc683f"
     },
     {
       "id": "peacobara",
@@ -1579,15 +1579,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 9.43807715682,
-      "lengthStuds": 9.84375,
-      "weightKg": 611.932416916,
+      "heightStuds": 6.74148368344,
+      "lengthStuds": 7.03125,
+      "weightKg": 223.007440567,
       "parents": [
         "Peacock",
         "Capybara"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/peacobara-side.webp",
@@ -1619,7 +1619,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "826ea5cb7bdc64a6c951aecf0e23e32279056fedd6fa60c3c613501a6dfb8e2d"
+      "revision": "d4a77388b5d2753056d4dcb87c051e47ff5c7fda383d060819eb713677ee0064"
     },
     {
       "id": "crabuki",
@@ -1627,15 +1627,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 4.66891380997,
-      "lengthStuds": 7.40375405282,
-      "weightKg": 281.9599117,
+      "heightStuds": 3.33493843569,
+      "lengthStuds": 5.28839575201,
+      "weightKg": 102.755069862,
       "parents": [
         "Crab",
         "Tanuki"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/crabuki-side.webp",
@@ -1667,7 +1667,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "79d421ed1b4258a72ac981854f320254635657526ea4efbcde4cd0cabe3bfec7"
+      "revision": "1ccdd0bc80ccfa020eb6e679439bd112d18a540e3c0ea5834ffdaf8a6821057a"
     },
     {
       "id": "tricerahops",
@@ -1675,15 +1675,15 @@
       "biome": "Lost World",
       "biomeId": "lost_world",
       "rank": 13,
-      "heightStuds": 27.0200506371,
-      "lengthStuds": 31.3112419146,
-      "weightKg": 7394.98731801,
+      "heightStuds": 19.3000361694,
+      "lengthStuds": 22.3651727961,
+      "weightKg": 2694.96622376,
       "parents": [
         "Triceratops",
         "Cane Toad"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/tricerahops-side.webp",
@@ -1715,7 +1715,7 @@
       "referenceBiome": "Lost World",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "5cd1deeca89bdfdf738650a28200de5ffc72b8317b8067a2c0dc975ea9e0bc0d"
+      "revision": "5fd8328d2ae3231be25a02d124fbcf398701190d32879253e541a0ecd97d5b17"
     },
     {
       "id": "platypuffin",
@@ -1723,15 +1723,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 5.81756921396,
-      "lengthStuds": 6.65100796035,
-      "weightKg": 97.9597080032,
+      "heightStuds": 4.1554065814,
+      "lengthStuds": 4.75071997168,
+      "weightKg": 35.699602042,
       "parents": [
         "Platypus",
         "Atlantic Puffin"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/platypuffin-side.webp",
@@ -1763,7 +1763,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "4874fba68f0983b49ecff9e0f3f004d73449e0133a93bd021b6e9966696f30cb"
+      "revision": "936cf94d0200cf70477bd67f6fab344380276eae9613b535aa7fdc38a8129141"
     },
     {
       "id": "clownurchin",
@@ -1771,15 +1771,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 6.51866965028,
-      "lengthStuds": 6.45902921279,
-      "weightKg": 2659.84378867,
+      "heightStuds": 4.65619260734,
+      "lengthStuds": 4.61359229485,
+      "weightKg": 969.330826775,
       "parents": [
         "Clownfish",
         "Sea Urchin"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/clownurchin-side.webp",
@@ -1811,7 +1811,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "b3d7fae1918ca7f79e0aed4e5bc53042ab2871d330c4e1fb1ac8dc2410592bd3"
+      "revision": "2495676964e70f46c73e6bc12de33cd8c0853527ade806334e5b42f7491c98dd"
     },
     {
       "id": "chinchillark",
@@ -1819,15 +1819,15 @@
       "biome": "Cloudtop Cliffs",
       "biomeId": "sky_mountains",
       "rank": 11,
-      "heightStuds": 7.63058295275,
-      "lengthStuds": 6.93412063488,
-      "weightKg": 288.494974179,
+      "heightStuds": 5.45041639482,
+      "lengthStuds": 4.95294331063,
+      "weightKg": 105.136652398,
       "parents": [
         "Long-tailed Chinchilla",
         "Eurasian Skylark"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/chinchillark-side.webp",
@@ -1859,7 +1859,7 @@
       "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c31f010a2c963bd0f30c0401cb6b3c47832c09e38a6ed4378357eb5f820c8112"
+      "revision": "c0f91c76ee29654529a9a8fc19310023bbc4bbe5aaeda6d630f87e24b87f9428"
     },
     {
       "id": "badgermunk",
@@ -1867,15 +1867,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 6.94393880169,
-      "lengthStuds": 7.09682377929,
-      "weightKg": 164.577208192,
+      "heightStuds": 4.95995628692,
+      "lengthStuds": 5.06915984235,
+      "weightKg": 59.977116688,
       "parents": [
         "American Badger",
         "Eastern Chipmunk"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/badgermunk-side.webp",
@@ -1907,7 +1907,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "be9b922df2af9473341e6dd52396bdff3e66cb390bce02d1f68a8b1fb369e8d7"
+      "revision": "fb9f5dc6ca633df5f88df9f11d1a408807aa03e28513aac709c19a74fe4ec94b"
     },
     {
       "id": "albatrossaurus",
@@ -1915,15 +1915,15 @@
       "biome": "Lost World",
       "biomeId": "lost_world",
       "rank": 13,
-      "heightStuds": 24.6622759404,
-      "lengthStuds": 32.027060423,
-      "weightKg": 2839.94364964,
+      "heightStuds": 17.615911386,
+      "lengthStuds": 22.8764717307,
+      "weightKg": 1034.9648869,
       "parents": [
         "Tyrannosaurus rex",
         "Albatross"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/albatrossaurus-side.webp",
@@ -1955,7 +1955,7 @@
       "referenceBiome": "Lost World",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "18297f113115d4d3d3751ef58f86ba227099a1cae0252d464d5bf2df231733a0"
+      "revision": "6104df2f1c42812d5d5707446c84f5bb56784f8e7a0f3eb5c644a872e3898252"
     },
     {
       "id": "bearbecue",
@@ -1963,15 +1963,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 10.3782583082,
-      "lengthStuds": 14.7358141447,
-      "weightKg": 909.633341763,
+      "heightStuds": 7.41304164871,
+      "lengthStuds": 10.5255815319,
+      "weightKg": 331.499031255,
       "parents": [
         "Brown Bear",
         "Phoenix"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/bearbecue-side.webp",
@@ -2003,7 +2003,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "3750e592357a01b38972fdddec269d9252c25f85b235d68cef7f4e242ef5bb35"
+      "revision": "0eae5231972f2e527088fb48a9ef23f799c6d1f70e6a9b9cc9d138c9cce8a1c0"
     },
     {
       "id": "donkeyote",
@@ -2011,15 +2011,15 @@
       "biome": "Clover Farm",
       "biomeId": "farmland",
       "rank": 2,
-      "heightStuds": 9.84656415219,
-      "lengthStuds": 11.0749015214,
-      "weightKg": 760.385617826,
+      "heightStuds": 7.03326010871,
+      "lengthStuds": 7.91064394386,
+      "weightKg": 277.108461307,
       "parents": [
         "Donkey",
         "Coyote"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/donkeyote-side.webp",
@@ -2051,7 +2051,7 @@
       "referenceBiome": "Clover Farm",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "fad99759fbb7c70b750ae01ebd04597ce277cca5ad8662579818b8260912b053"
+      "revision": "adc05ae54333397b0dd4af510c2334407a74bf6e3d8171a62f762acd90cbfbe6"
     },
     {
       "id": "goosemoose",
@@ -2059,15 +2059,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 16.2872867647,
-      "lengthStuds": 11.1839232894,
-      "weightKg": 1647.82107209,
+      "heightStuds": 11.6337762605,
+      "lengthStuds": 7.98851663529,
+      "weightKg": 600.517883415,
       "parents": [
         "Canada Goose",
         "Moose"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/goosemoose-side.webp",
@@ -2099,7 +2099,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "9b406a5c365ce43b542d61eb618a2df2b9dafe7ff4efbb4b7636e0a96d5f5afa"
+      "revision": "2cd8f567bc1e5fd0d256933d5197445436c619b36553cff408dbbaeedbec6d81"
     },
     {
       "id": "iguanarwhal",
@@ -2107,15 +2107,15 @@
       "biome": "Deepwater Abyss",
       "biomeId": "deep_ocean",
       "rank": 9,
-      "heightStuds": 10.9980751919,
-      "lengthStuds": 24.9772194167,
-      "weightKg": 3891.8593538,
+      "heightStuds": 7.85576799421,
+      "lengthStuds": 17.8408710119,
+      "weightKg": 1418.31609103,
       "parents": [
         "Grand Cayman Blue Iguana",
         "Narwhal"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/iguanarwhal-side.webp",
@@ -2147,7 +2147,7 @@
       "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "45699d3b42ccd73b6a9d82f49ce91cb0fa08d75ded43dde416030c63fe3701f3"
+      "revision": "fb6f0f88c3f69774c7cd35e6d7d3d7ed463c501bce7bcbd2f4c3c3bbbe247485"
     },
     {
       "id": "lobsteray",
@@ -2155,15 +2155,15 @@
       "biome": "Rainbow Coral Reef",
       "biomeId": "coral_reef",
       "rank": 7,
-      "heightStuds": 4.49945015278,
-      "lengthStuds": 7.74538642548,
-      "weightKg": 159.720696181,
+      "heightStuds": 3.21389296627,
+      "lengthStuds": 5.53241887534,
+      "weightKg": 58.2072507948,
       "parents": [
         "American Lobster",
         "Cownose Ray"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/lobsteray-side.webp",
@@ -2195,7 +2195,7 @@
       "referenceBiome": "Rainbow Coral Reef",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d8a26acff24b689e6424c97acd22abf1679d188e46045cc381464747480e85ac"
+      "revision": "0e3e2a673b09b4c92219b35646f3fb0a0779a6b567fadce6077abf6334d99365"
     },
     {
       "id": "geckostrich",
@@ -2203,15 +2203,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 10.9886924342,
-      "lengthStuds": 8.97264262598,
-      "weightKg": 378.665292141,
+      "heightStuds": 7.84906602443,
+      "lengthStuds": 6.40903044713,
+      "weightKg": 137.997555445,
       "parents": [
         "Leopard Gecko",
         "Ostrich"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/geckostrich-side.webp",
@@ -2243,7 +2243,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "488d499d5fe2a5c57fa1e4f93f644c9371d2086ef5ef6d440189ef391cb8e946"
+      "revision": "c98569b4aac4901f1b333fabc2feee0520dc010caafe70f647f383ec656466c2"
     },
     {
       "id": "harpyeena",
@@ -2251,15 +2251,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 8.66249173297,
-      "lengthStuds": 9.8699323602,
-      "weightKg": 507.005197004,
+      "heightStuds": 6.18749409498,
+      "lengthStuds": 7.04995168586,
+      "weightKg": 184.7686578,
       "parents": [
         "Harpy Eagle",
         "Spotted Hyena"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/harpyeena-side.webp",
@@ -2291,7 +2291,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d80f2a85c1bf978f14bb9916c79a76bf9e5ba261fb1b8c0c10cf38ff529dd2ca"
+      "revision": "50114131e580f2d8f7d348bd69b1f9cd9218e05ba1e9f3a2e23255e93d974670"
     },
     {
       "id": "jerboar",
@@ -2299,15 +2299,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 7.08416871256,
-      "lengthStuds": 8.83159354441,
-      "weightKg": 328.982428034,
+      "heightStuds": 5.06012050897,
+      "lengthStuds": 6.30828110315,
+      "weightKg": 119.891555406,
       "parents": [
         "Euphrates Jerboa",
         "Eurasian Wild Boar"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/jerboar-side.webp",
@@ -2339,7 +2339,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "8963bed34c98552242008e5a059f9af49e3591840db9ca2f7be99c1f72d86454"
+      "revision": "f74145f0548d65b81c0d9b044f78095fa4885d9f90e4533dfec5c7bacb455cc7"
     },
     {
       "id": "pangolinx",
@@ -2347,15 +2347,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 6.65675810131,
-      "lengthStuds": 7.35748344607,
-      "weightKg": 138.913444819,
+      "heightStuds": 4.75482721522,
+      "lengthStuds": 5.25534531862,
+      "weightKg": 50.6244332431,
       "parents": [
         "White-bellied Pangolin",
         "Canada Lynx"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/pangolinx-side.webp",
@@ -2387,7 +2387,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "139c14441c0dcec9d5993385fd42fe855931448d23eaeb3da3037791bdf7aca9"
+      "revision": "11fb433eac834996d5431f5ebb43f65f4da43f913d649ba3727fb1af4667efa4"
     },
     {
       "id": "shrimpanzee",
@@ -2395,15 +2395,15 @@
       "biome": "Deepwater Abyss",
       "biomeId": "deep_ocean",
       "rank": 9,
-      "heightStuds": 6.14332955215,
-      "lengthStuds": 8.06060620295,
-      "weightKg": 678.138083478,
+      "heightStuds": 4.38809253725,
+      "lengthStuds": 5.75757585925,
+      "weightKg": 247.134870072,
       "parents": [
         "Pink Shrimp",
         "Chimpanzee"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/shrimpanzee-side.webp",
@@ -2435,7 +2435,7 @@
       "referenceBiome": "Deepwater Abyss",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "9ddf8dfdfd59009f76b1f2609f6f65e7d3add5d9ad12b7e90c482e7fa9aaa92f"
+      "revision": "4b6f476b0a6853034066add6d8bd58cc751bda3c7e3d6503dfd79988c63aa763"
     },
     {
       "id": "vulturkey",
@@ -2443,15 +2443,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 7.56424082279,
-      "lengthStuds": 4.8868257279,
-      "weightKg": 185.059639087,
+      "heightStuds": 5.40302915914,
+      "lengthStuds": 3.49058980564,
+      "weightKg": 67.441559434,
       "parents": [
         "Turkey Vulture",
         "Wild Turkey"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/vulturkey-side.webp",
@@ -2483,7 +2483,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d1be62df19f4b60929c5292b65b2da054d131a13b50ea0c463729e0425fd3c03"
+      "revision": "b60b62ae9ac4e2d07aa327f49afb26a49ccdc05043b5b96cc8da6d4fbb5b88bc"
     },
     {
       "id": "humminglow",
@@ -2491,15 +2491,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 5.66669270752,
-      "lengthStuds": 4.47026360818,
-      "weightKg": 31.2070783754,
+      "heightStuds": 4.04763764823,
+      "lengthStuds": 3.19304543441,
+      "weightKg": 11.3728419735,
       "parents": [
         "Ruby-throated Hummingbird",
         "Big Dipper Firefly"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/humminglow-side.webp",
@@ -2531,7 +2531,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "3b5352de0a3baa3c615255dd02d10c58846e0bdc3b9eb5c08c91dc78861973a1"
+      "revision": "24df234054b6ec8f0cb3c1befe74fd092d5cd67ad78f8516569f22f9623c4b8a"
     },
     {
       "id": "glidigan",
@@ -2539,15 +2539,15 @@
       "biome": "Cloudtop Cliffs",
       "biomeId": "sky_mountains",
       "rank": 11,
-      "heightStuds": 5.75813740867,
-      "lengthStuds": 7.8108449405,
-      "weightKg": 149.321948456,
+      "heightStuds": 4.11295529191,
+      "lengthStuds": 5.5791749575,
+      "weightKg": 54.4176196997,
       "parents": [
         "Sugar Glider",
         "White-tailed Ptarmigan"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/glidigan-side.webp",
@@ -2579,7 +2579,7 @@
       "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "23ba85ae7acd237efa2672579ef8229e5982fed45cd050926c4eff3a64350a19"
+      "revision": "b96dd27548b74a10be6fcc594d02a577a630b07f74d05bf7bf0ff4eb7c0841fe"
     },
     {
       "id": "quokkaflash",
@@ -2587,15 +2587,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 5.60604426119,
-      "lengthStuds": 6.76019660617,
-      "weightKg": 202.4488468,
+      "heightStuds": 4.00431732942,
+      "lengthStuds": 4.82871186155,
+      "weightKg": 73.7787342566,
       "parents": [
         "Quokka",
         "Common Green Darner Dragonfly"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/quokkaflash-side.webp",
@@ -2627,7 +2627,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "ebb7800e35c74e8654bbce1922e92a284dc83cd904304ba412eab5054b2d9075"
+      "revision": "e9dad743394c97bf8d3f275fda2125a9a4b4013d0ce6d214b7953493786b38af"
     },
     {
       "id": "manapill",
@@ -2635,15 +2635,15 @@
       "biome": "Ripplewater Lake",
       "biomeId": "lake",
       "rank": 3,
-      "heightStuds": 10.6256966626,
-      "lengthStuds": 14.8244861826,
-      "weightKg": 1059.52027083,
+      "heightStuds": 7.58978333043,
+      "lengthStuds": 10.5889187019,
+      "weightKg": 386.122547679,
       "parents": [
         "Florida Manatee",
         "Common Pillbug"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/manapill-side.webp",
@@ -2675,7 +2675,7 @@
       "referenceBiome": "Ripplewater Lake",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "e05c6a887953b286e1b325cd387220cfcabdeb1f6abcd2b32f5fe5a2059579b5"
+      "revision": "b8759eda5540563f10ccaa556a78b48d4971c08dbb1b1013a68474249ea00ab6"
     },
     {
       "id": "ladymole",
@@ -2683,15 +2683,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 4.0990111331,
-      "lengthStuds": 5.83673487411,
-      "weightKg": 98.6992527431,
+      "heightStuds": 2.92786509507,
+      "lengthStuds": 4.16909633865,
+      "weightKg": 35.9691154312,
       "parents": [
         "Eastern Mole",
         "Seven-spotted Lady Beetle"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/ladymole-side.webp",
@@ -2723,7 +2723,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "27971f8da5902ee6d60cca0f0e31b83d80012e5e4b1415928947c674ebf206b0"
+      "revision": "79ccebb905fd5b123bb05eba945d756ea2e442dfa3955ccc6ab026c0f4b8e385"
     },
     {
       "id": "thorny-mantis",
@@ -2731,15 +2731,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 6.19672914165,
-      "lengthStuds": 7.37659057846,
-      "weightKg": 604.343156705,
+      "heightStuds": 4.42623510118,
+      "lengthStuds": 5.26899327033,
+      "weightKg": 220.241675184,
       "parents": [
         "Thorny Devil",
         "Praying Mantis"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/thorny-mantis-side.webp",
@@ -2771,7 +2771,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "dc62416dff2a53f4dbe8bfd6c50be641fd63de8748f967b976344c2efc81683c"
+      "revision": "89dee7199a894773d2cb477fa3fba314b9f729096cba1ce3a8ee56792a3377cb"
     },
     {
       "id": "kiwi",
@@ -2779,15 +2779,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 6.98762844027,
-      "lengthStuds": 6.27270862146,
-      "weightKg": 105.789678952,
+      "heightStuds": 4.99116317162,
+      "lengthStuds": 4.48050615819,
+      "weightKg": 38.5530899971,
       "parents": [
         "Kiwi",
         "Ent"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/kiwi-side.webp",
@@ -2819,7 +2819,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "7a05b060c41e48b3d71a568ecfb6fa624c8a19f7c51eaec717b5229110c696ac"
+      "revision": "217743f1514df037aac43a992c6a7642c2f5139b0a50ecdf4d5ea0fc95fd961d"
     },
     {
       "id": "skant",
@@ -2827,15 +2827,15 @@
       "biome": "Acorn Woods",
       "biomeId": "forest",
       "rank": 4,
-      "heightStuds": 4.40686495464,
-      "lengthStuds": 6.87216749293,
-      "weightKg": 142.654727059,
+      "heightStuds": 3.14776068189,
+      "lengthStuds": 4.90869106638,
+      "weightKg": 51.9878742926,
       "parents": [
         "Striped Skunk",
         "Black Garden Ant"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/skant-side.webp",
@@ -2867,7 +2867,7 @@
       "referenceBiome": "Acorn Woods",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "228c69c61e5c91d85d7eb27a6a4f1324f45135ad937efd241ed1e88d4c98e783"
+      "revision": "c7e038d237a6281b6331abcf41dcb3fe14ba0c03d16685b4838b21d51701fa7e"
     },
     {
       "id": "ferretwyrm",
@@ -2875,15 +2875,15 @@
       "biome": "Cloudtop Cliffs",
       "biomeId": "sky_mountains",
       "rank": 11,
-      "heightStuds": 11.8537364845,
-      "lengthStuds": 30.4060888765,
-      "weightKg": 1234.200652,
+      "heightStuds": 8.46695463179,
+      "lengthStuds": 21.7186349118,
+      "weightKg": 449.781578717,
       "parents": [
         "Ferret",
         "Dragon"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/ferretwyrm-side.webp",
@@ -2915,7 +2915,7 @@
       "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c06656d3cbf1bf87e7d69b75b6cf35f70098b3ce3d238ed15abbcbc8c69d92d1"
+      "revision": "fa79443f9e66202bd012b2d827a890f4fb453c8ffe26d2107a6a17772e539d2f"
     },
     {
       "id": "tapirrot",
@@ -2923,15 +2923,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 11.790667922,
-      "lengthStuds": 12.6846217105,
-      "weightKg": 1059.60547452,
+      "heightStuds": 8.42190565857,
+      "lengthStuds": 9.06044407893,
+      "weightKg": 386.153598586,
       "parents": [
         "Tapir",
         "Scarlet Macaw"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/tapirrot-side.webp",
@@ -2963,7 +2963,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "75b93c46ae2b83b0671f332c3a085d71f31341e69cca36179126aff269bec5c2"
+      "revision": "ea319b84a2b29844319b9408f9935cc48388b19ebcedc16de98a1d71e1625e86"
     },
     {
       "id": "millimouse",
@@ -2971,15 +2971,15 @@
       "biome": "Sunnyside Backyard",
       "biomeId": "backyard",
       "rank": 1,
-      "heightStuds": 1.82439401468,
-      "lengthStuds": 6.12057474729,
-      "weightKg": 25.4815892804,
+      "heightStuds": 1.30313858191,
+      "lengthStuds": 4.37183910521,
+      "weightKg": 9.28629346953,
       "parents": [
         "Millipede",
         "Mouse"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/millimouse-side.webp",
@@ -3011,7 +3011,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "799abb89f073ccf18aff0db6ca667d127cd08cbad01853ffce8ac874ab6e94d2"
+      "revision": "1bc4ba1a03c4291ab51b4233d6d69f2eedef01d5291964e13ec6acb8047df6b1"
     },
     {
       "id": "swobra",
@@ -3019,15 +3019,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 5.45293798114,
-      "lengthStuds": 9.72450657895,
-      "weightKg": 56.3448131559,
+      "heightStuds": 3.89495570081,
+      "lengthStuds": 6.94607612782,
+      "weightKg": 20.5338240364,
       "parents": [
         "Swan",
         "Cobra"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/swobra-side.webp",
@@ -3059,7 +3059,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "b0631f1467a6079666e193d493e82fedbcda0905713a68349754c8e6e2590bc7"
+      "revision": "a8b4db196c295ebd0497854f6fb6382337e2e4d98b23f28f5239bdc721aa0b48"
     },
     {
       "id": "camoucan",
@@ -3067,15 +3067,15 @@
       "biome": "Golden Dunes",
       "biomeId": "desert",
       "rank": 6,
-      "heightStuds": 15.8774145356,
-      "lengthStuds": 10.9626528652,
-      "weightKg": 2001.28691333,
+      "heightStuds": 11.3410103826,
+      "lengthStuds": 7.83046633229,
+      "weightKg": 729.331965499,
       "parents": [
         "Camel",
         "Toucan"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/camoucan-side.webp",
@@ -3107,7 +3107,7 @@
       "referenceBiome": "Golden Dunes",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "917ab2952f8f7a0fb0e0a33e9b652309c57c65a595925dce414d44b4b5bf061e"
+      "revision": "d604e99eac6e11df6e55ab31bf46447f15608cc39b7beb498c2a6d7dc30c8870"
     },
     {
       "id": "wolguin",
@@ -3115,15 +3115,15 @@
       "biome": "Unassigned",
       "biomeId": null,
       "rank": null,
-      "heightStuds": 10.28125,
-      "lengthStuds": 7.32675510831,
-      "weightKg": 183.057499166,
+      "heightStuds": 7.34375,
+      "lengthStuds": 5.23339650594,
+      "weightKg": 66.7119166057,
       "parents": [
         "Wolf",
         "Penguin"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": null,
       "referenceBiomeId": null,
@@ -3131,7 +3131,7 @@
       "referenceBiome": "Unassigned",
       "availability": "unassigned",
       "voteEligible": false,
-      "revision": "11d18be1c6d413c4fb8351a5e84a32b9f124fd7309259d7f99bb9edc5c68189b"
+      "revision": "af4d8a80094fd800cbcee89a3e5a123dec2fb5aae7799a79218b343311843e80"
     },
     {
       "id": "sholphin",
@@ -3139,15 +3139,15 @@
       "biome": "Unassigned",
       "biomeId": null,
       "rank": null,
-      "heightStuds": 5.03238645383,
-      "lengthStuds": 14.2927173824,
-      "weightKg": 1209.98785264,
+      "heightStuds": 3.59456175274,
+      "lengthStuds": 10.2090838446,
+      "weightKg": 440.957672245,
       "parents": [
         "Shark",
         "Dolphin"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": null,
       "referenceBiomeId": null,
@@ -3155,7 +3155,7 @@
       "referenceBiome": "Unassigned",
       "availability": "unassigned",
       "voteEligible": false,
-      "revision": "592ffa45ff73e4420c38b30d57150485294c7557d462a507386e5eed56eff02e"
+      "revision": "4d055d0a10acb2aa2ef42684962a095fcdf83bae68df2a8a366e26e4e8094bb7"
     },
     {
       "id": "rhinodo",
@@ -3163,15 +3163,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 10.5016506099,
-      "lengthStuds": 24.2135563286,
-      "weightKg": 12560.1689975,
+      "heightStuds": 7.50117900707,
+      "lengthStuds": 17.2953973776,
+      "weightKg": 4577.32106323,
       "parents": [
         "Rhinoceros",
         "Komodo dragon"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/rhinodo-side.webp",
@@ -3203,7 +3203,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "65185d7931ad46b4fcae7b85f3a5ce0a69cbd23679fa8dddd77edeefdc8bb1b3"
+      "revision": "3dd889a2cd5217c51637013922a5efe7dfb4093255542c46c86ed005f165c9d5"
     },
     {
       "id": "tigebra",
@@ -3211,15 +3211,15 @@
       "biome": "Jungle Wilds",
       "biomeId": "jungle",
       "rank": 5,
-      "heightStuds": 12.5591490374,
-      "lengthStuds": 16.046248611,
-      "weightKg": 2555.33507459,
+      "heightStuds": 8.970820741,
+      "lengthStuds": 11.4616061507,
+      "weightKg": 931.244560711,
       "parents": [
         "Tiger",
         "Zebra"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/tigebra-side.webp",
@@ -3251,7 +3251,7 @@
       "referenceBiome": "Jungle Wilds",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "53890ce69cab929a9b3a644d231fe3a649b89f8a7c4a67dd56bff250d87a4e3c"
+      "revision": "aa004663236f8512ea1c6d2350bdb83bc2e07826aca7b87b65e27b6a6a74efa7"
     },
     {
       "id": "pumacuna",
@@ -3259,15 +3259,15 @@
       "biome": "Cloudtop Cliffs",
       "biomeId": "sky_mountains",
       "rank": 11,
-      "heightStuds": 13.6389462988,
-      "lengthStuds": 16.1743421053,
-      "weightKg": 601.375367853,
+      "heightStuds": 9.74210449914,
+      "lengthStuds": 11.5531015038,
+      "weightKg": 219.16011948,
       "parents": [
         "Cougar",
         "Vicu\u00f1a"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/pumacuna-side.webp",
@@ -3299,7 +3299,7 @@
       "referenceBiome": "Cloudtop Cliffs",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "e51dd9da558a8e4d7360448a5cc4049c1b2078869c6526e9f60bd868bf44ffe3"
+      "revision": "007ad46483ea5b401c0f407dcc4bdab06ecdf6796542e215d68c2ea3e34647ef"
     },
     {
       "id": "tuamander",
@@ -3307,15 +3307,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 2.88970814908,
-      "lengthStuds": 7.80747484205,
-      "weightKg": 66.8629984445,
+      "heightStuds": 2.06407724934,
+      "lengthStuds": 5.57676774432,
+      "weightKg": 24.3669819404,
       "parents": [
         "Fire Salamander",
         "Tuatara"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/tuamander-side.webp",
@@ -3347,7 +3347,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "5b3502e35cb779b08778864682a884df2d93601e8143168b450ebae7881f5417"
+      "revision": "5df2e065d6f0373a9054ff500efc5f169d2f1c0c2af0a57e05cdc13a478cfaf5"
     },
     {
       "id": "seastang",
@@ -3355,15 +3355,15 @@
       "biome": "Unassigned",
       "biomeId": null,
       "rank": null,
-      "heightStuds": 13.3808171875,
-      "lengthStuds": 7.96074997015,
-      "weightKg": 1086.7099723,
+      "heightStuds": 9.5577265625,
+      "lengthStuds": 5.68624997868,
+      "weightKg": 396.031331013,
       "parents": [
         "Horse",
         "Seahorse"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": null,
       "referenceBiomeId": null,
@@ -3371,7 +3371,7 @@
       "referenceBiome": "Unassigned",
       "availability": "unassigned",
       "voteEligible": false,
-      "revision": "0d6128c6b86505a08933f3c9d1fb33839f8ca93f95376359ae1cbb7b94b04f8b"
+      "revision": "6ab4ae38864f0f0ba854fd7610473e4f80255e7050aab52d10fdd1340f7e88c3"
     },
     {
       "id": "lavunco",
@@ -3379,15 +3379,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 5.97379067609,
-      "lengthStuds": 7.24140141166,
-      "weightKg": 186.506236678,
+      "heightStuds": 4.26699334006,
+      "lengthStuds": 5.17242957976,
+      "weightKg": 67.968745145,
       "parents": [
         "Galapagos lava lizard",
         "Volcano junco"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/lavunco-side.webp",
@@ -3419,7 +3419,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "9ce62f677a3299857cd08b1bcf5afa90ef7e9f11b7b17739dce33bda908dbe23"
+      "revision": "c4292648aa54a86b16c4064bace6ba9db764371cd26744a86a3a641b8566850b"
     },
     {
       "id": "shellure",
@@ -3427,15 +3427,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 5.09276448295,
-      "lengthStuds": 8.33662645175,
-      "weightKg": 181.876437234,
+      "heightStuds": 3.63768891639,
+      "lengthStuds": 5.95473317982,
+      "weightKg": 66.2815004497,
       "parents": [
         "Anglerfish",
         "Land snail"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/shellure-side.webp",
@@ -3467,7 +3467,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "af9684088c76a9180483ac6b80117c2ab952bbbddb1e057e0e544b6f84157c9c"
+      "revision": "ce847ff1933fe5084bb3d012baf297f58df5f542abaa73083181e08f0f96b2f4"
     },
     {
       "id": "lemu",
@@ -3475,15 +3475,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 12.9189144737,
-      "lengthStuds": 12.1959101676,
-      "weightKg": 277.562476727,
+      "heightStuds": 9.22779605264,
+      "lengthStuds": 8.71136440543,
+      "weightKg": 101.152506096,
       "parents": [
         "Ring-tailed lemur",
         "Emu"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/lemu-side.webp",
@@ -3515,7 +3515,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "0a69a7708c3e55ccfeb33ca59ca1dfcf9a9edec1f3f06f6752ea1af274e51fe9"
+      "revision": "74efa6e085f354bca47733d4b7c1d52fa59061052e956fb29852d8bc3c911fc8"
     },
     {
       "id": "aardog",
@@ -3523,15 +3523,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 8.79717139536,
-      "lengthStuds": 14.0431743421,
-      "weightKg": 540.01866067,
+      "heightStuds": 6.28369385383,
+      "lengthStuds": 10.0308388158,
+      "weightKg": 196.799803451,
       "parents": [
         "African wild dog",
         "Aardvark"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/aardog-side.webp",
@@ -3563,7 +3563,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "9bdc75bbaa58d8c9d99e18bf0a484ec0cc19ab19e1b2476b5292a6c345772ca0"
+      "revision": "76bc9fe17a54d90ad5ea618b353f7dad5ebd4709e6b80d169dc921ec8f0b505a"
     },
     {
       "id": "twigfrill",
@@ -3571,15 +3571,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 4.06908258675,
-      "lengthStuds": 8.49707027503,
-      "weightKg": 16.1891352565,
+      "heightStuds": 2.90648756196,
+      "lengthStuds": 6.06933591074,
+      "weightKg": 5.89983063284,
       "parents": [
         "Frilled lizard",
         "Thorny stick insect"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/twigfrill-side.webp",
@@ -3611,7 +3611,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "70506943a1e22536d9f642f47ec10973b5e63c8740aa0984b88ca99e4f1c604a"
+      "revision": "51d43840dafd62055acbe0f5a0a096f162b6325d728747d90eb7d86d76c14c0e"
     },
     {
       "id": "wolverevil",
@@ -3619,15 +3619,15 @@
       "biome": "The Burning Depths",
       "biomeId": "inferno",
       "rank": 12,
-      "heightStuds": 5.18513970169,
-      "lengthStuds": 8.86842242217,
-      "weightKg": 267.498648253,
+      "heightStuds": 3.70367121549,
+      "lengthStuds": 6.33458744441,
+      "weightKg": 97.4849301214,
       "parents": [
         "Wolverine",
         "Tasmanian devil"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/wolverevil-side.webp",
@@ -3659,7 +3659,7 @@
       "referenceBiome": "The Burning Depths",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "0592ced7853a6c9cec70a4a9b2fd3677683769279bacf506ba764ce7dd6ee477"
+      "revision": "50c145c9db4c8b487b02af08db4893e0ed2520bf99485ee9005457c7e647cd06"
     },
     {
       "id": "cracklecrest",
@@ -3667,15 +3667,15 @@
       "biome": "Ember Mountain",
       "biomeId": "volcano",
       "rank": 10,
-      "heightStuds": 5.51748800968,
-      "lengthStuds": 7.91040169515,
-      "weightKg": 161.642977715,
+      "heightStuds": 3.94106286406,
+      "lengthStuds": 5.65028692511,
+      "weightKg": 58.9077907125,
       "parents": [
         "Spotted-tailed quoll",
         "Hoopoe"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/cracklecrest-side.webp",
@@ -3707,7 +3707,7 @@
       "referenceBiome": "Ember Mountain",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "0189faad08dfe4cb11a18b6bb8cfdb19a4e835e0b54cff9aefb59bee9d30fb72"
+      "revision": "d1a0a1612fac5f64edb501cb8c84db25fbb4ff1e3d8efe8367f96b5105bacb7b"
     },
     {
       "id": "noddlepod",
@@ -3715,12 +3715,12 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 6.6041314098,
-      "lengthStuds": 4.41142189546,
-      "weightKg": 15.8044571007,
+      "heightStuds": 4.71723672129,
+      "lengthStuds": 3.15101563961,
+      "weightKg": 5.75964180055,
       "parents": [],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/noddlepod-side.webp",
@@ -3752,7 +3752,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "22f89f9343e4ec65a567e95e114c780d44d2dbb4c03686889153ce701532724f"
+      "revision": "182390ca83568c4a0e1b12e00ff658a53864bb4b9e83db41166535252d5cf7c1"
     },
     {
       "id": "hushstilt",
@@ -3760,12 +3760,12 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 8.225,
-      "lengthStuds": 3.24320090373,
-      "weightKg": 30.5309405007,
+      "heightStuds": 5.875,
+      "lengthStuds": 2.31657207409,
+      "weightKg": 11.1264360425,
       "parents": [],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/hushstilt-side.webp",
@@ -3797,7 +3797,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "dd20ef40550f2bff3e44a9609dd561565679d2dd86644d5f3741b3065aac3bf5"
+      "revision": "b7d46835c6949175d34e0f548b4090c8b69b5989cd5466bddff99528b4e08cd9"
     },
     {
       "id": "orbwink",
@@ -3805,12 +3805,12 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 6.73492424049,
-      "lengthStuds": 3.51076679369,
-      "weightKg": 16.7621841474,
+      "heightStuds": 4.81066017178,
+      "lengthStuds": 2.50769056692,
+      "weightKg": 6.1086676922,
       "parents": [],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/orbwink-side.webp",
@@ -3842,7 +3842,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "1a82339d6a44f4eb1333ff17f2a69d8a30630a810576152cb9d62891fecaf7cc"
+      "revision": "9afe9b9843086783adb49c5d2f0893a7e6e9767be9d71ebc59619edd9ac8f04d"
     },
     {
       "id": "riftshell",
@@ -3850,12 +3850,12 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 7.315,
-      "lengthStuds": 5.97683047891,
-      "weightKg": 21.4770908573,
+      "heightStuds": 5.225,
+      "lengthStuds": 4.26916462779,
+      "weightKg": 7.82692815499,
       "parents": [],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/riftshell-side.webp",
@@ -3887,7 +3887,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "0fe9fd780f6b63b1e73030e1e40a1e28eccfc76f0ac5958eb6f9178771f602e3"
+      "revision": "83f48665df74abf5f77e3fb5fb5a899512644c5662f85b7c6dd8bd5f2af825ee"
     },
     {
       "id": "cindergoo",
@@ -3895,15 +3895,15 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 2.46183977269,
-      "lengthStuds": 6.92168515277,
-      "weightKg": 18.1956671965,
+      "heightStuds": 1.75845698049,
+      "lengthStuds": 4.94406082341,
+      "weightKg": 6.6310740512,
       "parents": [
         "Velvet worm",
         "Sea cucumber"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/cindergoo-side.webp",
@@ -3935,7 +3935,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c3c4f11db294f4c4c34af5e8ad10abbbc1a0275351b911608748965f72d4a4b2"
+      "revision": "9e9b50c6f13ab4325dfa52285a8ed1fa052442c3f432c70e6192df455bf9778d"
     },
     {
       "id": "lumifin",
@@ -3943,15 +3943,15 @@
       "biome": "Moonbeam Expanse",
       "biomeId": "outer_space",
       "rank": 14,
-      "heightStuds": 7.58259975963,
-      "lengthStuds": 3.27717370851,
-      "weightKg": 73.0487848468,
+      "heightStuds": 5.41614268545,
+      "lengthStuds": 2.34083836322,
+      "weightKg": 26.6212772765,
       "parents": [
         "Sea angel",
         "Lanternfish"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/lumifin-side.webp",
@@ -3983,7 +3983,7 @@
       "referenceBiome": "Moonbeam Expanse",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "a5b65ba55f6ccea5213e6704c4e95ac0fc79bfbdcf01ffca3fbf8d14cad4e7c5"
+      "revision": "115b1d6aea8dbbeab3dd8bdf4d60db1aad2c1b0737ed9086dfa2173892c54cbc"
     },
     {
       "id": "sneezepuff",
@@ -3991,15 +3991,15 @@
       "biome": "Moonbeam Expanse",
       "biomeId": "outer_space",
       "rank": 14,
-      "heightStuds": 4.91604892873,
-      "lengthStuds": 7.95230371364,
-      "weightKg": 242.82534245,
+      "heightStuds": 3.51146352052,
+      "lengthStuds": 5.68021693831,
+      "weightKg": 88.4932006013,
       "parents": [
         "Pika",
         "Sea mouse"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/sneezepuff-side.webp",
@@ -4031,7 +4031,7 @@
       "referenceBiome": "Moonbeam Expanse",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "f19d4d8b728ef9dcba9d8ca26ee5467c704122c5722ef9a4421ea5e49f0811fa"
+      "revision": "2f03e0be912fd5769dab657fe95157ffb970d722b8752e652a59bcbb681c5fde"
     },
     {
       "id": "starfrill",
@@ -4039,15 +4039,15 @@
       "biome": "Meteor event",
       "biomeId": "meteor",
       "rank": null,
-      "heightStuds": 1.81341583716,
-      "lengthStuds": 6.81524758425,
-      "weightKg": 17.369102398,
+      "heightStuds": 1.29529702654,
+      "lengthStuds": 4.86803398875,
+      "weightKg": 6.32984781268,
       "parents": [
         "Sea star",
         "Sea anemone"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/starfrill-side.webp",
@@ -4079,7 +4079,7 @@
       "referenceBiome": "Sunnyside Backyard",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "d7ba40d6274b3c9292761205ec017ec3508b3ed9596604f8bd80f9fea1ab9efd"
+      "revision": "30bf713918e17d4ad8ceb4d999b875cdc2bcd3d6feaf0ce5743401d9f0810de0"
     },
     {
       "id": "skitterhusk",
@@ -4087,15 +4087,15 @@
       "biome": "Moonbeam Expanse",
       "biomeId": "outer_space",
       "rank": 14,
-      "heightStuds": 2.07948431388,
-      "lengthStuds": 8.10255268995,
-      "weightKg": 55.775880217,
+      "heightStuds": 1.48534593849,
+      "lengthStuds": 5.78753763568,
+      "weightKg": 20.3264869595,
       "parents": [
         "Mudskipper",
         "Bichir"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/skitterhusk-side.webp",
@@ -4127,7 +4127,7 @@
       "referenceBiome": "Moonbeam Expanse",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "c70c9dd488b1d6fd483c59693608148d56049f8be630af900ae016e67345fd26"
+      "revision": "c0442dac00b10c883189ab2821420273ae0f502ae3ba34e95f9e708d94fcb966"
     },
     {
       "id": "ram-butan",
@@ -4135,15 +4135,15 @@
       "biome": "Special Hatchery",
       "biomeId": "special",
       "rank": null,
-      "heightStuds": 6.45438924045,
-      "lengthStuds": 7.501875,
-      "weightKg": 303.742998818,
+      "heightStuds": 4.61027802889,
+      "lengthStuds": 5.35848214286,
+      "weightKg": 110.693512689,
       "parents": [
         "Ram",
         "Rambutan fruit"
       ],
-      "quality": "Superior",
-      "roll": 1.75,
+      "quality": "Fine",
+      "roll": 1.25,
       "modeled": true,
       "art": {
         "src": "assets/size-review/ram-butan-side.webp",
@@ -4175,7 +4175,7 @@
       "referenceBiome": "Special Hatchery",
       "availability": "ready",
       "voteEligible": true,
-      "revision": "1d46540f10fde14316125bf20356f5ef106855707001d3ef3dc4e1db1336aff8"
+      "revision": "0ff9e7936360143f5738df51ed0a19e51df7bb1610cd262c113a2d2979456505"
     }
   ],
   "media": [

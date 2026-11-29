@@ -201,7 +201,7 @@
   byId("prev").addEventListener("click", () => select(rows[rows.indexOf(row)-1]?.id));
   byId("next").addEventListener("click", () => select(rows[rows.indexOf(row)+1]?.id));
   new ResizeObserver(position).observe(stage);
-  fetch("creature-size-preview.json").then(response => {
+  fetch("creature-size-preview.json?v=fine-v1").then(response => {
     if (!response.ok) throw new Error("Roster unavailable");
     return response.json();
   }).then(data => {

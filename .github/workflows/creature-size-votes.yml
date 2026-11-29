@@ -1,0 +1,28 @@
+name: Count creature size votes
+on:
+  issue_comment:
+    types: [created, edited, deleted]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: creature-size-review-tally
+  cancel-in-progress: false
+jobs:
+  count:
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.number == fromJSON(vars.SIZE_REVIEW_ISSUE) && !github.event.issue.pull_request && contains(fromJSON(vars.SIZE_REVIEW_TEAM_IDS), github.event.comment.user.id))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SIZE_REVIEW_TEAM_IDS: ${{ vars.SIZE_REVIEW_TEAM_IDS }}
+      SIZE_REVIEW_ISSUE: ${{ vars.SIZE_REVIEW_ISSUE }}
+    steps:
+      - name: Count GitHub-authenticated team votes
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/${GITHUB_REPOSITORY}/contents/.github/size-review/tally.py?ref=${GITHUB_SHA}" \
+            -H 'Accept: application/vnd.github.raw+json' > "${RUNNER_TEMP}/size-review-tally.py"
+          python3 "${RUNNER_TEMP}/size-review-tally.py"

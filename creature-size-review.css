@@ -21,6 +21,7 @@
 .size-line::after { content: ""; flex: 1; border-top: 1px solid #546069; }
 .size-line[data-ground]::after { border-color: #c0c8c5; }
 .size-subject { position: absolute; transform: translateX(-50%); text-align: center; color: #eef2ee; font-weight: 600; font-size: .84rem; }
+#size-suggested-label { color: #c5d8ff; }
 #size-caption { font-size: .88rem; margin: .5rem 0; }
 #size-reference { display:block; width:auto; max-width:100%; max-height:22rem; margin:1rem auto; }
 .size-facts { display: grid; grid-template-columns: repeat(auto-fit,minmax(8.5rem,1fr)); gap: .8rem 1.4rem; margin: 1.1rem 0; }
@@ -30,7 +31,6 @@
 .size-vote { margin: 1.3rem 0; border-top: 1px solid var(--line); padding-top: .8rem; }
 .size-vote h3 { margin: 0 0 .65rem; }
 #size-projection { color: var(--accent); font-weight: 600; }
-#size-compare { display:inline-flex; align-items:center; gap:.45rem; padding:.45rem 0; }
 .size-review-voting { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:1.5rem; align-items:start; }
 .size-review-voting fieldset { margin:0; padding:0; border:0; min-width:0; }
 .size-review-voting legend { font-size:1.15rem; font-weight:700; padding:0; margin:0 0 .7rem; }

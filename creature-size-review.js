@@ -2,10 +2,11 @@
   "use strict";
   const byId = key => document.getElementById("size-" + key);
   const biome = byId("biome"), creature = byId("creature"), stage = byId("stage");
-  const animal = byId("animal"), player = byId("player");
+  const animal = byId("animal"), player = byId("player"), proposed = byId("suggested");
+  const playerLabel = byId("player-label"), animalLabel = byId("animal-label"), proposedLabel = byId("suggested-label");
   const choices = ["Way too small", "Too small", "Small", "Just right", "Big", "Too big", "Way too big"];
   const fmt = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
-  let dataset, rows = [], row, activeArt, ballot, sequence = 0, viewRequest = 0, visible = false, suggested = 1;
+  let dataset, rows = [], row, activeArt, ballot, sequence = 0, viewRequest = 0, visible = false, suggested = null;
 
   function showStatus(message) {
     byId("state").textContent = message;
@@ -24,21 +25,41 @@
   function position() {
     if (!visible || !stage.clientWidth) return;
     const width = stage.clientWidth, height = stage.clientHeight;
-    const left = 45, right = 16, gap = Math.min(44, width * .08), ground = height - 39;
-    const ph = dataset.player.heightStuds, ch = row.heightStuds * (byId("team-preview").checked ? suggested : 1);
+    const left = 40, right = 12, gap = Math.min(22, width * .045), ground = height - 43;
+    const ph = dataset.player.heightStuds, ch = row.heightStuds;
     const pw = ph * dataset.player.aspect, cw = ch * activeArt.aspect;
-    const ppu = Math.min((ground - 19) / Math.max(ph, ch), (width - left - right - gap) / (pw + cw));
-    const start = left + (width - left - right - ((pw + cw) * ppu + gap)) / 2;
-    function place(img, label, x, h, w) {
-      Object.assign(img.style, {left:x+"px", top:(ground-h*ppu)+"px", height:(h*ppu)+"px", width:(w*ppu)+"px"});
-      label.style.top = (ground + 8) + "px";
-      label.style.left = Math.min(width - 30, Math.max(30, x + w*ppu/2)) + "px";
+    const subjects = [
+      {image:player, label:playerLabel, height:ph, width:pw, labelWidth:42},
+      {image:animal, label:animalLabel, height:ch, width:cw, labelWidth:65}
+    ];
+    if (suggested !== null) {
+      subjects.push({image:proposed, label:proposedLabel, height:ch * suggested, width:cw * suggested, labelWidth:78});
     }
-    place(player, byId("player-label"), start, ph, pw);
-    place(animal, byId("animal-label"), start + pw * ppu + gap, ch, cw);
+    const available = width - left - right - (subjects.length - 1) * gap;
+    if (available <= 0) return;
+    const labelScale = Math.min(1, .85 * available / subjects.reduce((sum, subject) => sum + subject.labelWidth, 0));
+    const slotWidths = scale => subjects.map(subject => Math.max(subject.width * scale, subject.labelWidth * labelScale));
+    const total = slots => slots.reduce((sum, slot) => sum + slot, 0);
+    let low = 0;
+    let high = (ground - 19) / Math.max(...subjects.map(subject => subject.height));
+    for (let i = 0; i < 16; i++) {
+      const mid = (low + high) / 2;
+      if (total(slotWidths(mid)) <= available) low = mid;
+      else high = mid;
+    }
+    const ppu = low;
+    const slots = slotWidths(ppu);
+    let x = left + (available - total(slots)) / 2;
+    subjects.forEach(({image, label, height, width}, i) => {
+      const centre = x + slots[i] / 2;
+      Object.assign(image.style, {left:(centre-width*ppu/2)+"px", top:(ground-height*ppu)+"px",
+        height:(height*ppu)+"px", width:(width*ppu)+"px"});
+      Object.assign(label.style, {left:centre+"px", top:(ground+5)+"px", width:slots[i]+"px"});
+      x += slots[i] + gap;
+    });
     byId("caption").textContent = "The player stands " + fmt.format(ph) + " studs tall. In this view the creature spans "
       + fmt.format(cw) + " studs across and stands " + fmt.format(ch) + " studs tall. One stud is 0.28 metres.";
-    const interval = [1,2,5,10,20,50,100].find(n => n * ppu >= 38) || 100;
+    const interval = [1,2,5,10,20,50,100].find(n => n * ppu >= 38) || Math.ceil(38 / ppu / 100) * 100;
     const lines = [];
     for (let studs = 0; ground - studs * ppu >= 10; studs += interval) {
       const line = document.createElement("span");
@@ -67,14 +88,11 @@
     visible = false;
     byId("ballot").replaceChildren();
     byId("projection").hidden = true;
-    byId("compare").hidden = true;
     byId("reference").hidden = true;
     byId("scoring-note").hidden = true;
     stage.hidden = false;
-    byId("team-preview").checked = false;
-    byId("animal-label").textContent = "Current size";
-    suggested = 1;
-    for (const element of [animal, player, byId("player-label"), byId("animal-label")]) element.hidden = true;
+    suggested = null;
+    for (const element of [animal, player, proposed, playerLabel, animalLabel, proposedLabel]) element.hidden = true;
     byId("ruler").replaceChildren();
     if (!row) {
       byId("specimen").hidden = true;
@@ -139,9 +157,11 @@
       const [petImage, playerImage] = await Promise.all([loadArt(row.art.src), loadArt(dataset.player.src)]);
       if (revision !== sequence) return;
       animal.src = petImage.src;
+      proposed.src = petImage.src;
       player.src = playerImage.src;
       animal.alt = row.name + " at its " + row.quality + " height";
-      for (const e of [animal, player, byId("player-label"), byId("animal-label"), figure]) e.hidden = false;
+      proposed.alt = row.name + " at the size suggested by team votes";
+      for (const e of [animal, player, playerLabel, animalLabel, figure]) e.hidden = false;
       visible = true;
       position();
       showStatus("");
@@ -159,11 +179,8 @@
       onScore(score) {
         if (revision !== sequence) return;
         const result = byId("projection");
-        result.hidden = !(score?.count && Number.isFinite(score.multiplier));
-        suggested = result.hidden ? 1 : score.multiplier;
-        byId("compare").hidden = result.hidden || Math.abs(suggested-1) < .000001;
-        if (byId("compare").hidden) byId("team-preview").checked = false;
-        byId("animal-label").textContent = byId("team-preview").checked ? "Suggested size" : "Current size";
+        suggested = score?.count && Number.isFinite(score.multiplier) && score.multiplier > 0 ? score.multiplier : null;
+        result.hidden = proposed.hidden = proposedLabel.hidden = suggested === null;
         position();
         if (!result.hidden) result.textContent = "At the team’s suggested size, this specimen would stand "
           + fmt.format(row.heightStuds * score.multiplier) + " studs tall and measure "
@@ -198,6 +215,7 @@
       const image = await loadArt(selected.src);
       if (specimen !== sequence || request !== viewRequest) return;
       animal.src = image.src;
+      proposed.src = image.src;
       activeArt = selected;
       position();
       showStatus("");
@@ -206,10 +224,6 @@
       byId("view").value = Object.keys(row.art.views).find(key => row.art.views[key].src === activeArt.src);
       showStatus("This view could not load. The previous view is still displayed.");
     }
-  });
-  byId("team-preview").addEventListener("change", () => {
-    byId("animal-label").textContent = byId("team-preview").checked ? "Suggested size" : "Current size";
-    position();
   });
   byId("prev").addEventListener("click", () => select(rows[rows.indexOf(row)-1]?.id));
   byId("next").addEventListener("click", () => select(rows[rows.indexOf(row)+1]?.id));

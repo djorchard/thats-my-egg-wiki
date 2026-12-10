@@ -1,0 +1,325 @@
+#tutorial-flows,
+#tutorial-gallery {
+  scroll-margin-top: 6rem;
+}
+
+#tutorial-flows select,
+#tutorial-jump {
+  max-width: 100%;
+  min-width: 0;
+}
+
+#tutorial-flows button,
+#tutorial-gallery button {
+  padding: .35rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--row);
+  color: var(--text);
+  font: inherit;
+  font-weight: 650;
+}
+
+#tutorial-gallery button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+#tutorial-browse {
+  margin-block: .35rem .75rem;
+}
+
+.tutorial-flow-steps,
+.tutorial-flow-branches {
+  list-style: none;
+  margin: .65rem 0;
+  padding: 0;
+}
+
+.tutorial-flow-steps > li {
+  position: relative;
+  margin-block-end: 1.45rem;
+}
+
+.tutorial-flow-steps > li:not(:last-child)::after {
+  content: "↓";
+  position: absolute;
+  inset-inline-start: 1rem;
+  bottom: -1.43rem;
+  color: var(--muted);
+  line-height: 1.35rem;
+}
+
+.tutorial-flow-step {
+  display: grid;
+  gap: .5rem;
+  min-width: 0;
+  padding: .65rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+}
+
+.tutorial-flow-decision > .tutorial-flow-step {
+  border-color: #8298ca;
+}
+
+.tutorial-flow-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.tutorial-flow-links a {
+  display: block;
+  flex: 1 1 min(17rem, 100%);
+  min-width: 0;
+  max-width: 42rem;
+  border-radius: .4rem;
+}
+
+.tutorial-card-crop {
+  display: block;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  background: var(--panel);
+}
+
+.tutorial-card-crop img {
+  position: absolute;
+  display: block;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.tutorial-flow-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .75rem;
+}
+
+.tutorial-flow-branches > li {
+  min-width: 0;
+  padding-inline-start: .7rem;
+  border-inline-start: 2px solid #8496b8;
+}
+
+.tutorial-flow-condition {
+  font-weight: 650;
+}
+
+.tutorial-flow-branches .tutorial-flow-steps > li:last-child {
+  margin-bottom: 0;
+}
+
+body.tutorial-panel-open {
+  padding-bottom: var(--tutorial-panel-height, 50dvh);
+}
+
+#tutorial-gallery {
+  position: fixed;
+  z-index: 31;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  height: 50dvh;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: .65rem .65rem 0 0;
+  box-shadow: 0 -.4rem 1.4rem #0005;
+}
+
+#tutorial-panel-resizer,
+.tutorial-sidebar-resizer {
+  touch-action: none;
+  user-select: none;
+}
+
+#tutorial-panel-resizer {
+  flex: 0 0 18px;
+  position: relative;
+  cursor: ns-resize;
+}
+
+#tutorial-panel-resizer::after,
+.tutorial-sidebar-resizer::after {
+  content: "";
+  position: absolute;
+  border-radius: 8px;
+  background: #8496b8;
+}
+
+#tutorial-panel-resizer::after {
+  width: 3rem;
+  height: 3px;
+  top: calc(50% - 1.5px);
+  left: calc(50% - 1.5rem);
+}
+
+#tutorial-panel-resizer:hover,
+.tutorial-sidebar-resizer:hover {
+  background: #8496b833;
+}
+
+.tutorial-gallery-toolbar {
+  position: relative;
+  padding: 0 3.5rem .5rem .85rem;
+}
+
+.tutorial-gallery-toolbar h2 {
+  margin: 0 0 .35rem;
+  font-size: 1rem;
+}
+
+#tutorial-gallery-close {
+  position: absolute;
+  top: 0;
+  right: .8rem;
+  min-width: 2rem;
+  padding: .05rem .4rem;
+  font-size: 1.25rem;
+}
+
+.tutorial-gallery-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem .55rem;
+}
+
+#tutorial-jump {
+  flex: 1 1 12rem;
+}
+
+.tutorial-gallery-frames {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: .35rem .85rem .65rem;
+  border-top: 1px solid var(--line);
+}
+
+.tutorial-gallery-frames figure {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: .3rem;
+  margin: 0;
+}
+
+.tutorial-gallery-frames h3 {
+  margin: 0;
+  font-size: .9rem;
+}
+
+.tutorial-gallery-frames a {
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.tutorial-gallery-frames img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.tutorial-gallery-frames figcaption {
+  max-height: 32%;
+  overflow: auto;
+  font-size: .8rem;
+}
+
+.tutorial-gallery-frames details summary {
+  cursor: pointer;
+}
+
+.tutorial-sidebar-resizer {
+  position: fixed;
+  z-index: 32;
+  bottom: 0;
+  width: 12px;
+  transform: translateX(-50%);
+  cursor: ew-resize;
+}
+
+.tutorial-sidebar-resizer::after {
+  width: 3px;
+  height: 2.5rem;
+  top: calc(50% - 1.25rem);
+  left: calc(50% - 1.5px);
+}
+
+body.tutorial-resizing {
+  user-select: none;
+}
+
+@media (min-width: 681px) {
+  .wiki-reader .shell.tutorial-resized-shell,
+  .shell.tutorial-resized-shell {
+    grid-template-columns: var(--tutorial-sidebar-width) minmax(0, 1fr);
+  }
+  .tutorial-resized-shell .sidebar {
+    max-width: none;
+  }
+}
+
+@media (min-width: 1321px) {
+  .wiki-reader .shell.tutorial-resized-shell {
+    grid-template-columns: var(--tutorial-sidebar-width) minmax(0, 1fr) 200px;
+  }
+}
+
+@media (max-height: 520px) {
+  .tutorial-gallery-toolbar h2,
+  .tutorial-gallery-controls label,
+  .tutorial-gallery-frames h3 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tutorial-gallery-controls {
+    font-size: .85rem;
+  }
+
+  #tutorial-jump {
+    flex-basis: 9rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  body:not(.wiki-reader):has(#tutorial-flows) > header .header-links {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  #tutorial-flows,
+  #tutorial-gallery {
+    scroll-margin-top: 9rem;
+  }
+
+  #tutorial-gallery .tutorial-gallery-toolbar,
+  #tutorial-gallery .tutorial-gallery-frames {
+    padding-inline-start: .55rem;
+  }
+
+  #tutorial-gallery-close {
+    right: .5rem;
+  }
+
+  .tutorial-gallery-controls label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

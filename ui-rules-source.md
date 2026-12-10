@@ -6,31 +6,56 @@ implement it. Check the dated notes and source before reusing older examples.
 
 Start with [fonts and text](#fonts-and-text), [shared components](#components)
 and [layout and navigation](#layout-and-navigation). Use the
-[tile reference](UI_TILES.md) for selection behaviour.
+[tile reference](#tile-reference) for selection behaviour.
+[Cash display](mechanics.html#cash-income) defines
+the inline coin, gain sign and number formatting for every Cash readout.
 Dated sections record specific changes and verification.
 
-## Supplied own-house Home marker, 11 November 2026
+## Garden ownership labels, 6 December 2026
 
-Use Theme.Images.HomeMarker for Daniel's supplied square Home callout above
-the owner's house. Keep its alpha and ScaleType.Fit. Its world width is twice
-the former 4.32-stud Home label, giving an 8.64-stud square. Do not stretch it
-into the former text rectangle. Preserve the full original and a separate
-1024-pixel runtime in assets/ui/home-marker-user-20261111.
+Above each occupied garden, layer the display name over the lower part of the
+owner's circular Roblox avatar portrait. Centre the name at the portrait's
+bottom edge, then place hourly earnings directly below
+the name. Use yellow for the portrait ring, name and earnings on the local
+player's garden and white on
+other gardens. Centre the outlined Cash icon on the earnings row and match
+its visible height and dark outline to the earnings text. Use shared Cash
+formatting and the /h suffix.
+Anchor the label to the persistent garden marker. Show it only to viewers
+inside Home, with a range that covers the entire area. The label respects world depth, HUD and camera hiding. The
+standalone Home icon artwork remains in local project record.
 
-Show it only inside the Home area's horizontal bounds, using the existing
-Home heartbeat and HUD/ownership cleanup. Keep the highest-income crown on
-its independent layer above the owner's icon, with its existing world size.
-Other players' houses retain only the eligible crown. This cosmetic change
-does not require a gameplay review task.
+## Distant Home marker, 9 December 2026
+
+The flat 2D cottage marks the viewer's own garden at lawn level. Show the
+cottage without its bottom arrow when the viewer is outside Home and less
+than 200 studs from the garden footprint. The marker follows garden
+expansions and respects HUD and camera hiding.
+
+Show the original rotating crown on the highest earner's label. Its base
+overlaps roughly 5% of the portrait ring's diameter. Compare the underlying income rates before formatting and hide the
+crown when no player earns Cash.
+
+## Window cleanup on respawn, 10 December 2026
+
+On death and character replacement, shared windows close through their own
+cleanup callbacks. A window that is still visible is hidden so it cannot carry
+over to the next character. The persistent HUD stays available.
 
 ## World input behind windows, 11 November 2026
 
-Every window registered through WindowControls.closeOnX, including exclusive
-windows such as Settings, suppresses native world prompts while visible in an
-enabled ScreenGui. Reuse ActionDock.blockWorldPrompts so placement and held E
+Windows registered through WindowControls.closeOnX suppress native world prompts
+by default while visible in an enabled ScreenGui. This includes Settings.
+Reuse ActionDock.blockWorldPrompts so placement and held E
 actions retain independent ownership and the original native state restores
 after the final owner releases. Registered panel surfaces absorb world clicks.
 Ancestor visibility, reparenting and destruction update the shared claim.
+
+Emotes allows nearby world prompts while open. Its panel still owns clicks
+inside its bounds and still closes with X. The wild egg pickup card uses its
+existing screen fit to clear the panel and its touch layer while Emotes is
+open on phones. A confirmed wild egg pickup closes Emotes, and releasing the
+pickup control early leaves the menu open.
 
 This does not introduce a global attack or movement lock. Clicking the world
 outside the Emotes panel retains normal tool activation; clicking inside the
@@ -40,7 +65,7 @@ Guarded plan 6a4a4222756648a28ca2edf699112716 installed the shared module with
 exact readback. Five focused offline suites pass, source diagnostics are clean
 and a native Edit fixture passes 21 lifecycle/property checks across desktop,
 portrait and landscape sizes. Native prompt state restored and fixture removed.
-Evidence: output/window-prompt-blocking-20261111/native.json. Gameplay, place
+Evidence: local project record. Gameplay, place
 saving and publication were not performed. Review: TME-320.
 
 ## Premium shop wallet and native Robux captions, 10 November 2026
@@ -49,6 +74,10 @@ Cash, Boosts, XP and Donate omit the duplicate Cash balance and coin
 icon inside the shop header because the main top HUD already displays them.
 Keep the existing grocery and aisle wallet visibility, search, tabs, Close,
 responsive geometry and input cleanup.
+
+On touch devices, shop windows fill the safe area below the Roblox controls.
+Premium Shop keeps Cash, Codes, Boosts, XP and Donate in one tab row.
+Player Stats puts Close beside its tabs and keeps the scroll area below that row.
 
 A verified Robux purchase action reads Buy for followed by Roblox's native
 Robux text glyph (utf8.char(0xE002)), a space and the confirmed price. Reuse
@@ -61,31 +90,86 @@ Unverified, unavailable, owned, maximum-level and Processing... states retain
 their existing captions and checkout guards. This is a caption and visibility
 change, with no new renderer, icon asset, checkout, polling or layout worker.
 
-## Settings tabs and display preferences, 10 November 2026
+## Settings tabs and display preferences, updated 1 December 2026
 
-Settings uses three native shared tabs: Settings, Icons and Language. Keep
-their canonical icons and the current-language flag on the same row as Close,
-without a duplicate Settings title. Measure captions independently of their
+Settings uses four shared tabs named Settings, UI, Language and Statistics.
+Keep the canonical Settings and apps artwork, the current-language flag and
+the shared Close control without a duplicate Settings title. On narrow screens,
+wrap the four tabs into two rows. Statistics opens a scrollable read-only list
+with Time played first and values aligned on the right. Measure captions independently of their
 current fitted bounds so repeated tab changes keep stable widths. Keep
 Language as the first row in Language, followed by Distance unit and Weight
-units. The remaining preferences stay in Settings. F1 opens the same window
+units. UI contains Icon button size, Buff display, XP display and Sneak range.
+Graphics, Music and the Speed FOV camera effect stay in Settings. F1 opens
+the same window
 without consuming typing, Roblox menus, hidden-HUD or placement input.
 
-Icons exposes Hide then Show for the shared action-tile allowlist, including
-Sprint and Sneak. Default Emote, Trail and Discover to hidden on mobile and
-visible on desktop. Persist independent device preferences, project changes
-immediately and restore confirmed values on a failed request. Numbered hotbar
+Inventory, Pets, Discover, Sneak, Sprint, Turbo Boost 4000, Ride pet, Send home,
+Drop egg and Drop item use their action availability to determine visibility.
+The equipped Turbo Boost is visible while ready and while recharging. These
+shortcuts ignore saved Hide choices on desktop and mobile. Numbered hotbar
 slots and their navigation controls have no hide setting. Community, Drop
-fake egg, Music and Stop treadmill also have no hide setting, and older
-hidden preferences cannot suppress those actions. Reuse actual input
-mode for responsive layout, independently of sizing and visibility choices.
+fake egg, Music and Stop treadmill also have no hide setting. Reuse actual
+input mode for responsive layout, independently of sizing choices.
 
-Distance unit defaults to Km and also offers Studs and Miles. Format public
-speed displays consistently in the toolbar, stats, tooltips and local records,
-using Studs/s, km/h or MPH as appropriate. Jump height, jump bonuses and total
-distance use the selected distance unit with sufficient precision. Unit
-selection changes presentation only. Keep movement and stored values intact.
+Distance unit offers Studs, Metres and Feet, with Metres as the default.
+Navigation markers and travel statistics use whole studs, metres or feet.
+Height and jump values retain their decimal precision. Speed uses Studs/s,
+km/h or MPH consistently in the toolbar, stats, tooltips and local records.
+Unit selection changes presentation only. Keep movement and stored values intact.
 See SETTINGS.md for the official conversion source and receipts.
+
+## Full-screen tint when windows hide the HUD, 5 December 2026
+
+ActionDock owns one full-viewport tint and input backdrop. Explicit modals
+and windows that qualify for mobile HUD suppression use that layer. Keep
+window controls inside their existing safe areas. The backdrop sits behind
+the covering window so its controls and any higher tutorial cues stay
+reachable. Use the window's existing close actions and preserve its
+outside-click policy. Closing the last covering window restores the HUD.
+
+## Players roster, updated 3 December 2026
+
+The Players roster uses the top-right safe area. It starts expanded on desktop.
+On touch devices it starts fully hidden. Settings > UI > Players Table shows it on
+touch, and tapping its header hides it again. On desktop, the header collapses
+to a down chevron and the chevron expands it. Desktop and touch save distinct
+choices. Tab hides the entire roster, including the desktop chevron and any open
+profile. Press Tab again to restore the previous view during the same session.
+The expanded heading has a stat picker. It defaults to Cash per hour and
+also offers Most Cash, Most Pets by distinct species, Time in Game, Level,
+Running, Swimming, and Strength. The selected stat is saved across sessions
+and shared between desktop and touch. The four progression stats show levels
+and use XP to break ties.
+The roster shows current-server players in descending order of the selected
+stat. Tab passes through while a text field has focus or the roster HUD is unavailable.
+Hiding the HUD hides the roster and closes the profile. Restoring the HUD
+reapplies the roster choice. Roblox's built-in player list stays disabled
+during the session.
+
+Click a player row to open their Player Profile. The wide layout keeps the
+roster alongside the profile. Phone and narrow layouts switch to the profile
+until it closes. The profile shows the roster's default hourly Cash rate,
+plus discoveries, Home likes and the current garden list. The Levels card shows
+the selected player's Character Level and their Running, Swimming, Strength and
+Stealth levels. The values update in place while the profile is open. Pet details
+expand to show DNA and weight. Keep the Cash coin, amount and `/h` together
+with no added spacing.
+
+Click or tap a Roblox headshot to open the Avatar Inspect Menu. The profile
+groups Find Garden, Track Player or Add Friend, and Block / Unblock together
+below the header. The group wraps on narrow screens.
+The Active companion card shows the player's current follower and its active
+buff, including quality scaling. The card disappears when the follower stops.
+
+Find Garden points to the selected player's plot and keeps the current Tab UI
+open. Click or tap the garden label to dismiss it. The marker stays visible
+after closing the roster and clears when its owner leaves the server.
+
+Add Friend uses Roblox's confirmation prompt. Track Player appears for a
+confirmed Roblox friend and uses an arrow and blue outline. Stop Tracking
+clears the guide from the tray or the profile. The tracked player's departure
+clears it automatically.
 
 ## Compact mobile HUD and ordered size choices, 9 November 2026
 
@@ -97,21 +181,31 @@ Touch side tiles use 44 pixels for Auto/Small, 36 for Tiny, 52 for Normal and
 60 for Large. Artwork fits proportionally. Tiny is an explicit compact choice.
 Size selection does not change the actual input mode or desktop meter design.
 
-Landscape touch trays and their 44-pixel Previous/Next controls stay between
-the native joystick and jump button. Portrait uses two rows above those native
-controls. Read their current bounds and relayout when the controls move, resize
-or become visible. Keep every action reachable through native swipe and paging.
-Touch buff icons fit the tray corridor and end four pixels above its top.
+In landscape, center the action tray at the bottom edge between Move and Jump.
+Wrap extra actions upward with the same gap between rows and between buttons.
+Read the current control bounds when they move, resize or change visibility.
+The invisible dynamic thumbstick capture area does not set the tray height.
+Active buffs sit near the bottom between Move and Jump. On unusually narrow
+views, move the buff row above the hotbar if its controls cannot fit.
+Pinning an icon's detail card keeps the same placement and text layout as
+the initial preview.
+On landscape phones, align the tutorial card to the top right within the
+safe area. On larger screens, center it near the top. When a lesson points
+to a HUD control, move the card clear so the control remains reachable.
 The mobile Home pointer sits inside the side trays rather than overlapping them.
 
-Mobile stamina and normal breath panels are at most 320 pixels wide and 40
-pixels high. A breath warning can add an 18-pixel hint. Retain breath priority,
-stamina reveal rules, urgency colour and existing desktop layouts: standard
-stamina is 460x78 and breath is 600x76. Mobile announcements stack below the
-visible meter. Reuse the actual view constructors and existing icons.
+Bottom hotbar captions on desktop and touch use the shared button font and
+shrink to fit the caption area instead of adding an ellipsis. Their normal
+text size is the maximum. Keep the tile and its icon, badge and hit area fixed.
 
-Evidence: output/mobile-compact-hud-20261109, including native clearance and
-ordered Settings fixtures, plus labelled Edit composites in screenshot/needs-review.
+Mobile stamina and breath panels are at most 320 pixels wide. Stamina is
+28 pixels high. Normal breath is 40 pixels high and a warning can add an
+18-pixel hint. Standard desktop stamina is 460x28 and breath is 600x76.
+Retain breath priority, stamina reveal rules and urgency colour. Mobile
+announcements stack below a visible top-centred meter.
+
+Evidence: local project record, including native clearance and
+ordered Settings fixtures, plus labelled Edit composites in local project record.
 Gameplay, real touch input and production persistence acceptance remain pending.
 
 ## Mobile tray overflow and stable Cash captions, 9 November 2026
@@ -120,13 +214,12 @@ Gameplay, real touch input and production persistence acceptance remain pending.
 viewer. Do not tint or desaturate other players' lawns to make the own lawn
 greener. The separate owner and visitor house marker designs are retained.
 
-Overflowing bottom rows retain native swipe scrolling and show Previous and
-Next controls with 44-pixel minimum width. Reuse the canonical chevrons,
-Theme row surface and ButtonStates feedback. Disable the unavailable endpoint
-without moving its button. Keep the current scroll position through relayout,
-clamped to the valid canvas. Fitting rows and desktop retain their full width.
-HUD/camera hiding, placement and covering-window suppression include the pagers.
-Do not shrink or distort illustrated tiles to expose additional actions.
+On 7 December 2026, the mobile gameplay action row gained More and Less.
+More opens extra rows above the first row at the same tile size. Less
+collapses them from the same position. An active training Stop remains in
+the first row. While editing Inventory, keep the existing horizontal pager.
+Fitting rows and desktop retain their full width. HUD hiding, placement and
+covering-window suppression include the overflow control and pagers.
 
 CashButtonCaption uses explicit source-size text widths measured with the
 button font role. Fit that stable width uniformly into the available button
@@ -139,8 +232,8 @@ both ends, covering-window and HUD suppression, and desktop restoration. The
 96-pixel Cash caption previously oscillated between scales about 0.487 and
 0.562. After repair, 70 samples at each of 96, 140 and 220 pixels remain steady.
 Home direction is hidden inside Home and follows its existing offscreen/HUD
-rules outside. Evidence: output/mobile-tray-navigation-20261109 and labelled
-Studio Edit stress captures in screenshot/needs-review/studio/2026-11-09/mobile-tray-navigation.
+rules outside. Evidence: local project record and labelled
+Studio Edit stress captures in local project record.
 Camera restoration and fixture cleanup pass. Actual iPhone input and gameplay
 remain pending in TME-306. Plan 0d40d5579899482fadc63e719ed63de1 installed the
 three UI sources with exact readback. No Play, place save or publication.
@@ -149,9 +242,10 @@ three UI sources with exact readback. No Play, place save or publication.
 
 On touch devices with at least 280 pixels of usable TopbarSafeInsets width,
 place the existing time, Cash, skills and Settings pill on Roblox's top row.
-Use the actual safe ScreenGui size and reserve staff launcher space. The
-passive developer version label remains behind higher-priority UI on mobile.
-Narrow portrait regions retain the below-bar fallback. Do not position a bar
+Use the actual safe ScreenGui size. Staff access does not change the HUD row's
+width or placement. The passive developer version label remains behind
+higher-priority UI on mobile.
+Use the below-bar fallback when the toolbar cannot fit beside Roblox controls. Do not position a bar
 over Roblox controls or scale artwork out of proportion.
 
 The current CurrencyHUD renderer, fonts, artwork and skill controls are reused.
@@ -159,18 +253,126 @@ Five actual placement cases and 88 existing toolbar checks pass. Two inspected
 Studio Edit constructor fixtures place 524-pixel and 420-pixel pills inside a
 604-pixel simulated native safe rectangle. Both camera restorations and fixture
 cleanup passed. These fixtures do not establish actual phone/CoreGui acceptance.
-Evidence: output/log-repairs-20261109/mobile-native.json and
-screenshot/needs-review/mobile-topbar-20261109. Installed plan:
+Evidence: local project record and
+local project record. Installed plan:
 ae6512d063734732a535d609a006d8bb. Gameplay, saving and publication remain pending.
 
-## Injured-player toolbar border, 8 November 2026
+## More and first-egg shortcuts, 5 December 2026
+
+On desktop, the primary left rail shows Inventory, Garden, then Discover.
+On mobile, More sits directly under Discover on the left. More opens
+inward and starts with Inventory, Garden, and Relocate when available. It uses
+extra columns where landscape width allows and scrolls when height runs out.
+Opening Inventory keeps the side controls visible and draws the Inventory
+window above them.
+Open More for Food, Friends, Shop, Emotes, Tech Tree, Tutorials and Trail. Admin and
+Dev appear after the other shortcuts for accounts with their respective roles,
+including in touch landscape. Selecting a shortcut closes More. Existing
+shortcut keys remain valid. These shortcuts stay available during the
+first-egg guide. On mobile, guidance for an action in More says to choose More
+first and highlights that button. It then highlights the action itself.
+
+DEV Play checks verified both
+staff shortcuts on desktop and in simulated phone portrait and landscape.
+Mobile Discover Play checks
+verified a fully visible shortcut and a successful tap in both orientations.
+First-egg HUD checks
+verified the primary shortcuts in all five guide stages and opened More during Find.
+
+## Mobile top HUD, 7 December 2026
+
+Mobile gameplay supports landscape only. Capture and review phone UI in landscape. StarterGui uses Roblox's LandscapeSensor. Either
+side of the phone can be at the bottom. The game opens directly with no
+orientation popup. The desired setting is in
+the scene patch.
+
+Fit the clock, Cash, Level, Health, Running and the contextual
+skill in one row to the right of Roblox's native controls. Use a 44-pixel row
+on phones and a 55-pixel row on tablets. If the native
+topbar has too little usable space, put the same single row just below it.
+Keep Settings under More on mobile.
+The side rails clear the displayed toolbar and Roblox owns the touch controls.
+
+Keep the top status row visible when the Birth Certificate is open. The
+certificate stays in front wherever the two overlap.
+
+More keeps its actions in its own menu on touch screens. Selecting an action
+closes More and opens the chosen panel.
+
+Scale gameplay HUD controls by 1.25 on landscape touch viewports with at least
+760 by 520 usable pixels. Standard dock and hotbar tiles grow from 56 to 70
+pixels and Large tiles from 64 to 80. The More grid, status row, buff icons
+and contextual placement and drop controls use the tablet sizing.
+
+Put Sneak first and Sprint second in a vertical group on the right across
+input modes. Align the top of the group with Discover where the viewport allows
+and keep the group above the native touch controls and bottom row. Keep the
+existing movement input bindings and visibility rules.
+
+## Narrow desktop top HUD, 9 December 2026
+
+On narrow, near-square keyboard and mouse viewports, fit the status row in
+the right side of Roblox's native topbar when its safe area can hold the row.
+Keep Level, Health, both skills and Settings in that row. Use the existing
+desktop placement on wider viewports and when the safe area is too small.
+
+## Historical unified top HUD, 5 December 2026
+
+Use one rounded toolbar for the clock, Cash, overall Level and XP, Health,
+Hunger, Running, a contextual skill and Settings. Give Level, Health, Hunger,
+Running and the contextual skill equal widths on a single row. Use a
+34-pixel desktop row with close spacing between text and meter tracks.
+Centre the visible skill artwork between the top of its row and the progress
+track. In a narrow cell with a stacked caption, centre the artwork in the
+space above the caption. Keep 44-pixel rows for touch. Level opens Player
+Stats or the available Character Level action and shows progress toward
+the next level on its own blue track. Use the standard eight-pixel control
+radius for the Level, skill, Cash and Settings button highlights. Leave one
+pixel above and below the Level and skill highlights inside their hit areas. Only the
+ready **LEVEL UP** state uses the shared primary button gradient on its
+translucent blue surface. Health shows the
+current whole points. Hunger shows a percentage and a segmented track with even
+gaps and a distinct lavender extension above 100%. Vertically centre the single
+labels and controls. Align the centres of all meter tracks within their rows.
+
+Use Strength in the contextual slot on land, Swimming while the Humanoid is
+swimming, and Sneak during active sneaking on land. Swimming takes priority in
+water. All four skills remain available in Player Stats.
+
+Leave three pixels between the clock or Cash icon and its value. Centre
+vertical dividers in the gaps they separate. In touch landscape, anchor the bar
+at the top right in the unoccupied native topbar area when it can fit. Use the
+right side below the native row on narrower screens. Let overlapping side
+shortcuts start below the bar. Use the full displayed toolbar height for
+layout clearance.
+Keep the first-egg tutorial, darkness warning and active stamina or breath
+meters clear of the toolbar. This replaces the detached Health and Hunger row.
+Desktop and simulated phone Play checks.
+Skill artwork alignment checks.
+Skill divider Play checks.
+Health and Hunger divider Play checks.
+Level and skill highlight margins in DEV Play.
+
+While fullness is 50% or less, the entire Hunger panel pulses softly in yellow.
+At 20% or less the glow turns red. Keep the Hungry label on a transparent
+background so the glow spans the label, segmented track and percentage.
+Use a steady glow with reduced motion. Eating above 50% clears the glow.
+The whole Health panel uses the same pulse at 50% of maximum health or less,
+turns red at 25% or less, and clears above 50%. Both bars can glow independently.
+Health Play checks and
+Hunger Play checks cover desktop and portrait.
+An active player hears a local grumble when fullness crosses below 50 percent.
+Continued depletion stays quiet. A fresh crossing can play again after 30 seconds.
+See the grumble cue.
+
+## Historical injured-player toolbar border, 8 November 2026
 
 9 November earnings display: floating animal earnings use CurrencyFormat.FullAmount
 after the existing whole-unit rounding. Examples are +999, +1,000 and
 +1,234,567. This is presentation only; earning rates, timing and saved balances
 are unchanged. The existing popup pool and reward typography are retained.
 Plan 5489032267554782ae43f96a045a8d72 and
-output/audio-and-income-20261109/verification.json retain installed evidence.
+local project record retain installed evidence.
 
 9 November correction: ordinary game scripts cannot connect the restricted
 CoreGuiChangedSignal. PlayerHealthBorder now uses supported protected toggles
@@ -198,7 +400,7 @@ Plan 2d2d8e6e48664eb9b58b0c533304d9a8 installed the module and client integratio
 with exact Edit readback. Thirty health/CoreGui/lifecycle checks and the 88-check
 toolbar suite pass, with zero compile/lint/analysis diagnostics. Native geometry
 checks cover desktop, portrait phone, short landscape, injured and full HP.
-Capture evidence and source hashes are in output/player-health-border-20261108.
+Capture evidence and source hashes are in local project record.
 These are isolated Studio Edit fixtures; gameplay and actual CoreGui transitions
 remain untested. No place save or publication was performed.
 
@@ -209,7 +411,7 @@ transparency (80 percent opacity), following Daniel's request for a slightly
 stronger background after the 30 percent version. Set ImageTransparency on the
 existing QualityPanel artwork only. Preserve text, icons, stat surfaces, buttons
 and layout opacity. Native Edit desktop and phone fixtures are retained under
-output/callout-background-opacity-20261108/native-20percent. These fixtures do
+local project record. These fixtures do
 not establish live Billboard appearance or input acceptance.
 
 ## Egg callout visibility and guardian clearance, 9 November 2026
@@ -238,13 +440,15 @@ guardian in a controlled 100-call sample. This is not a mobile frame-time
 claim. The actual card and a static SurfaceGui copy were absent from the
 captured viewport pixels despite valid native layout properties. Those captures
 do not establish visual acceptance. Keep the real gameplay appearance check in
-TME-214. Evidence: output/egg-callout-visibility-20261109. Both Edit fixture
+TME-214. Evidence: local project record. Both Edit fixture
 cleanup and camera/selection restoration passed. No place save or publication.
 
 Earlier fixed-height and camera-relative receipts remain historical evidence,
-including output/guardian-egg-watch-20261108/native-callout.json.
+including local project record.
 
 ## UI ownership of E, 5 November 2026
+
+Use at most one blue primary action per visible UI. Assign E to that action through the existing foremost window or world callout input owner. Style other actions as secondary. Update the blue style and E binding together when eligibility changes. A screen without an eligible primary action can leave E unassigned.
 
 A visible foremost window with a primary E action owns the key. Register through
 WindowControls.ownPrimary, check isForemost in the existing handler, and call
@@ -268,10 +472,47 @@ text-fitting caps and prompt availability. Egg callout order is unchanged.
 
 The following pet callout keeps the name and quality above two action rows.
 Send home (H) and Mount (M) share the first row when mounting is available.
-Praise (R) spans the second row and becomes Feed while holding suitable food.
+Praise (R) spans the second row.
 The top and bottom clearance matches the sides of the callout body. Native
 nine-slice sizing preserves the existing bevel and tail. The shared keycap
 artwork follows the current input mode.
+
+Owned garden and follower callouts share the same creature tile. A hatchling
+shows a small dummy to the left of its name. An adult shows its name alone.
+The quality badge shows the quality. The full-width Hunger row reuses the
+DNA meter surface and clipped fill style, with Hunger at the left and the
+percentage two-thirds across. Align the visible left and right edges of the
+Cash and DNA pair, Hunger and Feed.
+
+Fill the Cash row from left to right using the pet's share of its normal adult
+earnings. Use the existing coin and Cash artwork. Keep the hourly amount
+readable across the whole row while the fill changes.
+
+Feed or Grow Up stays the blue primary action whenever the care row is shown.
+Only an enabled primary action owns E. Ready produce collection uses the black
+secondary style while care is shown. A pet card without a care row can give the
+primary style and E to another available action. Other callout buttons use the
+black secondary style. The food picker uses E or
+controller X for Feed & Grow once the required selection is complete. The diet
+emblem stays over the separate food-help target. Pet action icons and keycaps
+share a 30-pixel height, with an 18-pixel keyboard glyph.
+At zero hunger the sleeping animal shows its food symbol above its head.
+
+The close X and a second click or tap on the same animal dismiss its
+callout. Center the glyph at the height of the quality badge and align the
+target with the right edge of the action rows. Keep the 44-pixel target inside the
+top-right bevel and leave less space above the header. Clicking or tapping the animal
+again reopens it. Show a white outline
+for Standard and the quality colour for higher tiers while the callout is open.
+
+Active creature buffs sit above the action buttons on garden and following pet
+callouts. Each buff spans the full action row. The Pet Payday row shows the
+coin icon and the quality-scaled effect on one line. Use
+the callout's passive quality artwork, with a left icon, name, effect and
+remaining time for timed buffs. Center the countdown vertically and align it
+with the Hunger percentage at two-thirds of the row width. Praised uses the
+Standard artwork with a rose tint across all pet qualities. In the garden
+callout, the gap below Praised matches its gap to the Cash and DNA row above it.
 
 ## Trail tile readability, 5 November 2026
 
@@ -287,6 +528,10 @@ copy uses BuilderSans Medium, and special celebration headlines alone use
 Luckiest Guy. Font family is determined by the role, not by text size or a
 screen-specific preference. Existing size, fitting, spacing and artwork rules
 still apply. Earlier evidence and screenshots retain their historical fonts.
+
+The shared theme also retains the authored fonts for NPC speech measurement,
+Amber & Brass lettering, the public gym sign, arcade captions and fixed-width
+record scores. The arcade captions use the shared Arcade font role.
 
 ## Compact passive quality chip, 5 November 2026
 
@@ -348,8 +593,8 @@ Do not introduce another flight renderer, frame loop or purchase notice.
 
 ## Stackable Shop actions and pending quantities, 4 November 2026
 
-Use the existing blue primary buttons for the single-item action on the left
-and Buy 10 for on the right. Both use ButtonCashPrefix / ButtonCashAmount with
+The single-item purchase on the left is the blue E action. Bulk and alternate
+checkout actions use secondary styling. Prices use ButtonCashPrefix / ButtonCashAmount with
 the canonical coin and full grouped total. A one-owned item has no bulk action.
 Retain the existing three quantity buttons for traps. Reuse InventoryGrid's
 passive Cash row for grocery tile prices, including cards without a stat row.
@@ -370,6 +615,7 @@ Back shares Cancel logic and cannot cancel an already submitted merge.
 
 ## Inventory equipment primary, 4 November 2026
 
+Clicking or tapping an equipment tile selects it and shows its details.
 When an equippable inventory item is selected, the footer's primary blue action
 is Equip or Unequip according to its current projected equipment state. Keep
 Discard secondary and preserve its confirmation. Native Tool ownership remains
@@ -378,15 +624,37 @@ does not disturb a different held item. Turbo Boost keeps its existing wearable
 service. Eggs and instant hatch credits retain their own actions. Equipment
 intent feedback uses the existing ordered queue and rollback path.
 
+4 December 2026: food details keep Equip or Unequip first, followed by a
+secondary Eat button, or Drink for drinks. Using it equips the selected
+serving if needed and closes Inventory when the normal consumption starts.
+Drop and Discard retain their own buttons and behavior.
+
+5 December 2026: while Inventory has focus, the arrow keys select items in the
+filtered grid and scroll as needed. Moving onto an egg leaves its hotbar slot
+alone until the player activates Select. E runs the available primary action.
+F uses Drop on the selected item and retains its one-unit and eligibility
+rules. Search keeps its native text input. Studio Play verified navigation,
+equip and unequip, selected-stack drops, training, Search focus and the held
+drop after closing Inventory. DEV Play evidence.
+
 ## Discover labels and Inventory header, 4 November 2026
 
 The player-facing Collection navigation label is Discover. Its counted tab
 uses X / Y discovered. Internal keys and discovery history remain unchanged.
-Inventory puts its capacity title, existing tabs and Close on one row. Keep
-all five tabs visible on desktop. On narrow screens use native horizontal
-scrolling inside the same row, retaining readable captions and touch targets.
+Inventory puts its capacity title and Close on one row. Desktop also shows
+the eight category tabs there, with horizontal overflow and controller focus
+reveal. On compact touch screens, the Filter picker beside Search shows the
+current category. It opens the same eight categories in a vertical list with
+44-pixel rows. The list scrolls on short screens. Seeds includes plant
+starts, Food includes edible ingredients, and Flowers contains picked
+flowers. Items continues to show the general inventory.
 Search and content begin below that row. Capacity warnings keep a separate
 short notice only when required.
+
+Phone Inventory uses up to three columns for bag items. Narrower phones use
+two when a third would make the tiles too small. Egg quality and weight have
+separate slots in the compact tiles. Garden cards reserve space for Hatch
+and Hurry hatching.
 
 ## Trail badge alignment, benefit fills and dual checkout, 4 November 2026
 
@@ -405,7 +673,7 @@ outline inside a horizontal native clip, below its readable icon and caption.
 The asset alpha matches the neutral badge, without an inset or stretched corner.
 Captions read "10% run speed" with the actual tier and no plus sign. No frame
 worker or recurring animation is needed. The shared fill asset and approved
-renderer provenance are in assets/ui/trail-benefit-fill-v1/manifest.json.
+renderer provenance are in local project record.
 
 The Trails footer is 60 pixels high with no detail text above its buttons. Reuse
 the selected tile's texture and colours. Cash checkout is on the left with the
@@ -416,7 +684,7 @@ outline and native centred list layout, scaling the whole inline group to fit.
 Its icon must be marked ButtonDecoration so it does not disable word-button
 styling. Preserve the normal footer for other shop categories.
 
-Evidence: output/trail-shop-refinement-20261104. Desktop, portrait and landscape
+Evidence: local project record. Desktop, portrait and landscape
 native geometry passed, and actual tile/footer images were inspected. Real
 input, payment and rejoin acceptance remain separate; no Play, save or publication.
 
@@ -506,7 +774,7 @@ Select triggers and styled text inputs suppress Roblox's large automatic
 selection outline. Mouse opening keeps the current focus. Controller opening
 and deliberate keyboard navigation still use the dropdown's in-row focus.
 
-Use ProjectUI.Dropdown and [DROPDOWNS.md](DROPDOWNS.md) for all select fields and
+Use ProjectUI.Dropdown and DROPDOWNS.md for all select fields and
 their options. Dropdown entries are flat listbox rows, not raised action-button
 artwork. The closed field shows its current value and chevron. The selected
 option has both a checkmark and blue surface. Focus is independent of selection.
@@ -531,8 +799,8 @@ covers purchasable inventory definitions, hats, flowers, training equipment and
 traps. Keep confirmation timing, pending feedback, target, path and native
 tweens unchanged. Artwork changes never authorize a usable predicted grant.
 
-Evidence: output/shared-dropdown-20261104, output/trail-tiles-20261104 and
-output/lake-drop-icons-20261104. Shared dropdown checks pass 22 assertions;
+Evidence: local project record, local project record and
+local project record. Shared dropdown checks pass 22 assertions;
 Shop client 122 plus 20 artwork cases; inventory grid 99 including six trail
 information cases. Settings and Developer consumer flows retain their tests.
 Native Edit screenshots were inspected; gameplay, saving and publication were
@@ -548,8 +816,8 @@ the new atlas. Earlier atlas and icon originals remain retained.
 
 Drop Egg uses the new illustrated ImageGen egg and downward arrow, registered
 under the existing MaterialCatalog standalone drop_egg name. Keep the original
-and 128-pixel runtime PNG in assets/ui/action-icons-v2. Prompts, hashes, upload
-receipts and light/dark/HUD review are in output/lake-drop-icons-20261104.
+and 128-pixel runtime PNG in local project record. Prompts, hashes, upload
+receipts and light/dark/HUD review are in local project record.
 
 ## Button and egg callout font limits, 4 November 2026
 
@@ -589,7 +857,7 @@ states. Camera/selection restoration and fixture cleanup pass. The Billboard
 screenshots were blank, so these are property checks, not visual acceptance.
 Earlier SurfaceGui visual evidence remains useful only for that container;
 live Billboard acceptance is pending. Current evidence:
-output/egg-callout-runtime-mismatch-20261104/installed-native/verification.json.
+local project record.
 See the [historical Roblox acknowledgement](https://devforum.roblox.com/t/uitextsizeconstraint-doesnt-work-in-billboardguis-with-textscaled/1195511)
 and [current size-constraint documentation](https://create.roblox.com/docs/ui/size-modifiers).
 The local reproduction, rather than the old thread alone, establishes this
@@ -598,7 +866,7 @@ project's failure. No gameplay, save or publication was performed by Codex.
 5 November 2026 follow-up: exact published V2030 contains these native text-frame
 limits, verified by offline source equality for the three renderers, Theme and
 GameLanguage. This confirms release contents, with live appearance still pending.
-See output/published-fixes-20261105/verification.json.
+See local project record.
 
 The preceding revision, with a 24-pixel name cap, was installed in Edit with
 exact source readback. The 120 actual
@@ -606,7 +874,7 @@ callout factory assertions and 24 existing state checks pass. Five native
 SurfaceGui Edit states/layouts cover unknown/hour, known/minute, ready, pounds
 and a narrow ready card; text fitting and role caps pass there, with camera/selection restoration
 and fixture removal verified. Evidence:
-output/callout-font-margin-20261104/garden-eggs/verification.json.
+local project record.
 Live gameplay remains pending. No gameplay, place saving or publication was
 performed, and no review catalogue was changed.
 
@@ -615,7 +883,7 @@ readback under plan fbf392ad7d894a0e9bfc286a3e9d69f4. The 120 factory and 24 sta
 checks pass again. A prepared native preview was inspected before installation;
 six installed garden SurfaceGui views and one wild SurfaceGui view pass fitting
 and cleanup. Labraduck Egg renders at 36 pixels in that preview; Crocodoodle
-Doo Egg fits at 30 pixels on the narrow SurfaceGui card. Evidence: output/egg-name-focus-20261104/verification.json.
+Doo Egg fits at 30 pixels on the narrow SurfaceGui card. Evidence: local project record.
 The earlier receipt remains historical evidence for the 24-pixel revision.
 
 ## Search clear and screen lifecycle, 4 November 2026
@@ -653,12 +921,17 @@ Primary button styles and Standard quality treatment.
 
 The runtime adapter is src/garden_creature_tile.luau. Renderer provenance,
 exact hashes, inspected native desktop/phone/short views and pending live checks
-are retained in output/garden-creature-hover/verification.json. This change
+are retained in local project record. This change
 reuses existing art and does not introduce a competing renderer or icon set.
 
-## Retired biome symbols, 4 November 2026
+## Collection biome symbols
 
-Use only the 14 ImageGen biome symbols in assets/ui/collection-header-icons-v2.
+The canonical ImageGen atlas in local project record contains
+14 route biomes and the Meteor event. Meteor uses cell 14, at offset (256, 384),
+with the same 128-pixel crop as the route biomes. Collection headers, creature
+details and rare-egg announcements use the shared atlas.
+
+### Retired biome symbols, 4 November 2026
 The earlier procedural Reef, Deep Ocean and other biome symbols, their atlas,
 comparison sheet and icon-gallery thumbnail/download copies were removed at
 Daniel's request. The old generator is removed and the upload helper now only
@@ -667,10 +940,10 @@ v1 manifest. Keep the new originals and runtime PNGs unchanged.
 
 The Collection already used the new atlas. Two retained world encyclopedia
 images still used the old one; these now use the new atlas with their existing
-128-pixel crops. The icon gallery now contains only the 14 current biome symbols,
+128-pixel crops. At the time, the icon gallery contained the 14 route biome symbols,
 without a previous-biome category. Retired upload identity and file hashes remain
-in assets/ui/retired-biome-icons.json as small provenance records, not artwork.
-See output/retire-biome-icons-20261104 for removal and verification evidence.
+in local project record as small provenance records, not artwork.
+See local project record for removal and verification evidence.
 No place save or publication was performed.
 
 ## Praise keyboard shortcut, 4 November 2026
@@ -686,7 +959,7 @@ No gameplay, place save or publication was performed.
 
 ## Illustrated creature face icons, 4 November 2026
 
-Use [CREATURE_ICON_RULES.md](CREATURE_ICON_RULES.md) for new or replacement
+Use CREATURE_ICON_RULES.md for new or replacement
 creature face icons. Match the original Alpanda, Bunblebee and Cockapoodle
 illustrations: floating front-facing head only, rounded forms, clean shading,
 soft dark outlines, glossy expressive eyes and genuine transparent alpha.
@@ -727,8 +1000,8 @@ a more frontal camera at (0, -6, 2), looking at (0, 0, 0.55). It has 96 actual
 rendered angles in 3.75-degree steps. At 25 fps, each rotation takes 3.84 seconds,
 half the earlier angular speed. The crown composites after the window and its
 base overlaps the upper rim by three preview pixels. Stars retain their earlier
-twinkle speed. Review GIF: output/round-crown-preview-v3-front-96. Source frames
-and editable scene: assets/ui/house-crown-model-v3-front-96. Installed with the proportional house callout update.
+twinkle speed. Review GIF: local project record. Source frames
+and editable scene: local project record. Installed with the proportional house callout update.
 
 ## Reduced button and egg/pet callout typography, 4 November 2026
 
@@ -749,8 +1022,15 @@ Plan e6b87107d89f4c04887dcab2a58a50c0 installed the five scoped sources with exa
 readback and zero diagnostics. Native shared-button verification passed 155
 checks, and desktop/narrow egg and pet fixtures passed 15 text-fit checks.
 Actual captures were inspected; cameras and temporary fixtures were restored.
-Evidence: output/callout-buttons-reduced-20261104 and
-output/callout-fonts-reduced-20261104. No gameplay, save or publication.
+Evidence: local project record and
+local project record. No gameplay, save or publication.
+
+## Shared button caption outline, 3 December 2026
+
+Shared word-button captions use the lighter blue-grey text outline from
+`Theme.ButtonCaption.strokeColor` (`#57688B`) at the existing opacity.
+`ButtonStates` applies it to Primary, Secondary and Warning actions, including
+matching captions that contain an inline Cash icon.
 
 ## Round crown animation preview, 4 November 2026
 
@@ -759,8 +1039,8 @@ ImageGen turntable sheets changed gem sides between frames. The new candidate
 uses one hollow annular six-point crown and a parented front ruby, rendered at
 48 yaw angles in 7.5-degree steps. Its GIF preview includes separately twinkling
 ImageGen stars and the existing glow. It is a preview candidate, not installed.
-Model and exact frames: assets/ui/house-crown-model-v1. Review GIF and gem-position
-checks: output/round-crown-preview-v1. The general ImageGen icon and renderer-reuse
+Model and exact frames: local project record. Review GIF and gem-position
+checks: local project record. The general ImageGen icon and renderer-reuse
 rules remain unchanged outside this explicitly approved crown source.
 
 ## 2D house crown turn, 4 November 2026
@@ -770,8 +1050,8 @@ with 256 by 160 cells. Native ImageRectOffset advances at eight frames per secon
 through HomeGarden's existing 10 Hz sweep, only within 180 studs of the camera
 and while the label is enabled. No new frame connection or 3D geometry is added.
 The glow remains a separate static layer. Source artwork, frame preparation,
-alpha verification and upload receipts live under assets/ui/house-crown-spin-v1
-and assets/ui/house-crown-glow-v1. The current placement retains the 10-pixel down
+alpha verification and upload receipts live under local project record
+and local project record. The current placement retains the 10-pixel down
 and 2-pixel right adjustment.
 
 ## Crown illumination and placement, 4 November 2026
@@ -792,7 +1072,7 @@ and Cash icons as separate layers. Show total owned hatched pets, including
 storage, and compact live hourly income labelled / hour. The ImageGen crown
 with exactly two flanking stars is a separate canonical overlay above the frame.
 Keep image proportions with Fit.
-Artwork and provenance: assets/ui/house-callout-v5-hourly. The source renderer
+Artwork and provenance: local project record. The source renderer
 path and SHA-256 are retained in its provenance manifest.
 
 ## All new icon artwork uses ImageGen, 4 November 2026
@@ -815,7 +1095,7 @@ Replacement ImageGen artwork is pending. Boost should be a white running
 figure with fire streaming behind it. Preserve the canonical drop_egg and
 sprint_boost keys, tray geometry, captions, hotkeys and input behaviour when
 replacing the assets. The Turbo Boost backpack remains a separate item icon.
-Retain v1 files and output/action-icons-20261104 as historical evidence only.
+Retain v1 files and local project record as historical evidence only.
 
 ## Birth certificate window shadows, 4 November 2026
 
@@ -859,12 +1139,13 @@ diagnostics. Existing suites passed 31 focus, 47 prompt-stack and 513 hover
 checks. An isolated native Edit fixture checked eight pet/small-egg/giant-egg,
 hover, movement, removal and death cases, with exactly zero or one card visible
 as expected. The selected card's native appearance was inspected; fixture and
-camera cleanup passed. Evidence: output/single-callout-20261104. No gameplay,
+camera cleanup passed. Evidence: local project record. No gameplay,
 place save, publication or saved-data changes occurred.
 
 ## Embedded nearest-creature review controls, 4 November 2026
 
-The Developer tools Creature issues section uses its existing 44-pixel
+Historical layout for the Creature issues section, removed on 5 December 2026.
+The section used the existing 44-pixel
 accordion header, extreme-right chevron and shared command-search behavior.
 Its command starts at 124 pixels high: 12-pixel side padding, a wrapped
 48-pixel target/helper row, an 8-pixel gap and a 44-pixel selection action.
@@ -893,14 +1174,9 @@ name or Unknown egg, weight in the selected units and a Secondary Pick up action
 with its live E keycap. There is no incubation bar or separate ready status.
 The custom pickup fill uses the native ProximityPrompt.HoldDuration directly.
 
-5 November 2026: the held pickup fill starts dark blue, passes smoothly through
-lighter blue at halfway and reaches light green at 100 percent. Reuse
-Theme.PromptHold and the shared ButtonStates.bindPromptHold component, including
-its existing raised-button gradient recipe with neutral shading. Native tweens
-own both colour halves and fill width. A native TakeEgg completion displays full
-green until custody hides the card. Cancellation, restart, unavailable prompts
-and teardown cancel both channels and restore the dark-blue starting colour.
-This cosmetic progress never grants an egg or sends progress messages.
+The pickup button has a solid blue face. A single darker blue overlay sweeps
+from left to right for the native hold duration. Releasing early clears it.
+Completing a TakeEgg hold keeps it full until the card closes.
 
 The server sets and replicates the native hold duration from the egg's quality:
 
@@ -929,7 +1205,7 @@ fill and underwater lifecycle suites, and 47 prompt-stack assertions. Native
 Edit prompts match all five durations and react to a server quality change.
 Guarded plan 6eab6bdd9a514b59b71ee660de5f04bf installed the service and shared fill
 with exact source readback and zero diagnostics. Evidence:
-output/native-pickup-timing-20261104. Physical input, gameplay, saving and
+local project record. Physical input, gameplay, saving and
 publication were not performed.
 
 Underwater wild eggs use this held pickup, superseding their earlier instant
@@ -951,13 +1227,22 @@ Plans f38d165897494840860d96d2fb3d0a99 and
 Source diagnostics, 62 pickup/reconciliation checks, 45 prompt-stack checks,
 shared hold-fill checks and the local underwater lifecycle fixture passed.
 Native Edit examples cover desktop, narrow layout and pounds. See
-output/wild-egg-callout. No gameplay, manual save or publication was performed.
+local project record. No gameplay, manual save or publication was performed.
 
 ## Component names, tray tiles and current egg cards, 4 November 2026
 
 Use tray tile for a square illustrated shortcut in the side or bottom tray.
 Use hotbar slot for the numbered inventory version. They retain small plain-text
 shortcut hints, their square icon artwork and the existing hover/selected states.
+Use the shared `Theme.createTileCaption` control for the label below the artwork on
+every tray tile and hotbar slot. Leave 1 screen pixel between the bottom of
+the caption area and the tile edge at every tile size. Centre the artwork
+above the text. For illustrated navigation icons using `MaterialCatalog.artworkBottom`,
+leave five pixels at the base tile size between the visible lower edge and
+the caption's text line. This matches the space provided by the transparent
+padding in the Discover, Inventory and Trail artwork. Record the normalized
+bottom edge of pixels with alpha of at least 16 out of 255 against the uploaded
+image ID. Icons without a recorded edge align using the image frame.
 Do not apply action-button keycaps, raised word-button skins or action-caption
 rules to tray tiles. Regular action buttons retain the shared keycap styling.
 This explicit distinction supersedes earlier broad hotkey-label styling.
@@ -1004,7 +1289,7 @@ installed Theme and GardenHatchTimer with exact source readback and zero
 diagnostics. Native Edit checks verified unknown/hour, known/minute and ready
 states plus a 316-pixel narrow card, including text fit, progress clipping,
 background proportions, balanced margins and cleanup. See
-output/garden-egg-callout-roomy-final and assets/ui/egg-callout-v2-roomy.
+local project record and local project record.
 No Play, place save or publication.
 
 ## Larger callout text and automatic button fitting, 3 November 2026
@@ -1026,8 +1311,14 @@ shared native button fitting. Native Edit verification passed eight creature
 layouts, three egg states and 155 shared button checks, including a long label
 inside a 120 by 40 hotkey button. Currency checks passed 35 cases. Camera
 restoration and temporary fixture removal passed. Evidence is in
-output/garden-callout-large-text, output/garden-egg-callout-large-text and
-output/callout-shared-buttons-auto-fit. No Play, save or publication.
+local project record, local project record and
+local project record. No Play, save or publication.
+
+## Garden dock button, 6 December 2026
+
+The G dock button is labelled **Garden** and opens the Garden tab. Its icon
+places the canonical white paw over grass. Other paw icons keep their own
+artwork. Garden icon and source.
 
 ## Canonical Pets paw icon, 3 November 2026
 
@@ -1039,12 +1330,12 @@ Pets navigation and other Pets controls reuse one canonical image. Collection
 retains its separate current icon and all action/hotkey bindings are unchanged.
 The user explicitly requested this replacement; earlier creature navigation art
 remains preserved. Full-resolution pets-original.png, 128-pixel pets-icon.png,
-preparation and upload receipts are in assets/ui/pets-paw-v1.
+preparation and upload receipts are in local project record.
 
 Plan c170a5e591e9416885c4f4eb4b8d03ec installed only MaterialCatalog with exact
 readback and zero diagnostics. Native Edit previews verified all twelve image
 instances loaded at 32, 40 and 56 pixels on dark, light, blue and purple surfaces.
-Camera restoration and fixture removal passed. See output/pets-paw-20261103.
+Camera restoration and fixture removal passed. See local project record.
 No gameplay, manual place save or publication was performed.
 
 ## Two visible pet rows, 3 November 2026
@@ -1061,7 +1352,7 @@ Garden, Stored, Collection and open creature information at four viewport sizes.
 Garden and Stored desktop/portrait views and short landscape Garden were
 visually inspected. The Collection capture was blank and is not visual evidence;
 its native bounds passed. Existing tab-memory checks passed. Evidence:
-output/pet-window-size-20261104/completion.json. Live gameplay and publication
+local project record. Live gameplay and publication
 remain separate.
 
 Garden and Stored InventoryGrid opts into FitRows=2. Tiles retain their column
@@ -1084,7 +1375,7 @@ passed, plus nine two-row/third-row/minimum-height threshold checks. Native Edit
 previews use the actual production layout, footer and grid. Each verified no
 scroll for two full rows, scrolling after one item begins row three, and footer
 bounds and label fit. Camera restoration and fixture removal passed. Evidence:
-output/pet-two-rows-20261103/native.json. These are static layout checks, not live
+local project record. These are static layout checks, not live
 input or mobile device performance tests. No Play, save or publication.
 
 ## Garden egg callout, 3 November 2026
@@ -1109,7 +1400,7 @@ streamed/replaced prompt identities and hover state.
 
 Installed plans 29a18279b63b4e8e8dcee138981f74cd and
 60332a2085124cc988361b83df570195. Native Edit evidence is in
-output/garden-egg-callout-installed. No gameplay, purchase, save or publication
+local project record. No gameplay, purchase, save or publication
 was performed during verification.
 
 ## Approved callout installed, 3 November 2026
@@ -1237,22 +1528,30 @@ golden Highlight, occluded by the world and cleared on suppression or teardown.
 
 ## Item icon flight and garden status, 3 November 2026
 
-Confirmed shop purchases copy the clicked tile's actual image center and size.
+Confirmed shop purchases start from the clicked tile's actual image center and
+size or from the equipment display for a direct supermarket purchase.
 Use the shared ItemPurchaseFeedback renderer: a 0.2-second pop to 2x size, a
-one-second quadratic curved flight to the Inventory dock icon, then one second
-shrinking to 10% and fading to transparent. The existing passive purchase text
+one-second quadratic curved flight to the confirmed hotbar slot when visible
+or to the Inventory dock icon for Bag items, then one second shrinking to 10%
+and fading to transparent. This includes the treadmill. When a full-screen
+shop hides the HUD, the artwork falls below the screen. The passive purchase text
 remains readable for four seconds. World pickups reuse the same flight from the
 prop's screen position without a purchase message or purchase-register cue.
 Keep at most four effects and cancel owned tweens and connections on teardown.
 Use native TweenService and a NumberValue for curve progress, without a permanent
 frame callback. Feedback never grants usable items or blocks browsing.
 
+Confirmed rewards fly to the visible hotbar slot or Inventory button. If a
+window such as the Birth Certificate hides both targets, the reward grows as
+it falls from its preview and disappears off the bottom of the screen.
+
 The shared illustrated Cash symbol is Theme.Images.Cash, asset 111691981847477.
-Use it for Cash icon roles in the toolbar, gain popups, boosts, income stats and
-Garden buff. Normal inline currency amounts retain the CurrencyFormat dollar
-prefix. The full-resolution original and 128-pixel runtime PNG are retained in
-assets/ui/garden-status-v1. Never duplicate a dollar prefix beside a Cash coin
-that already carries the symbol. Center icons with their row's text vertically.
+Use it beside player-facing Cash values, including inline amounts. Format the
+number without a dollar prefix and center the coin vertically on the same line.
+Use exact amounts for prices that require them and compact labels such as
+`108K/h` for the Grow Up income preview. Place its plus sign, coin and amount
+inline with zero layout padding. The full-resolution original and
+128-pixel runtime PNG are retained in local project record.
 The supplied garden banners use separate blue owner and grey visitor artwork
 with live text, not text baked into their images.
 
@@ -1272,7 +1571,7 @@ creature image because the card sits above the actual creature. Keep the biome
 landscape and Theme.qualityOverlay shading across the compact stats/action
 card, with no portrait or reserved image space. Show the creature name, grouped
 Cash per hour and DNA Score. Prefix the name with
-Fine, Superior, Epic or Legendary; omit Standard and legacy Normal. Reserve a
+Fine, Superior, Epic or Flawless; omit Standard and legacy Normal. Reserve a
 full two-line name area rather than compressing long names into one line.
 
 The hover title uses native TextScaled and a UITextSizeConstraint from 14 to
@@ -1316,6 +1615,9 @@ settings queue. Preserve newer selections if an earlier request fails.
 
 ## Boom Box playback action, 3 November 2026
 
+The 6 December cassette controls
+supersede the footer described here.
+
 Reuse the existing primary left footer action. Off state reads Shuffle play;
 active playback reads Turn music off. The idle status above search reads click
 on a song to play. Use the current song title and artist while playing, with
@@ -1326,16 +1628,20 @@ through the existing queue and respects newer choices during reconciliation.
 ## House placement rotation controls, 3 November 2026
 
 While placing or moving a house item, Q rotates left and E rotates right in
-15-degree steps. Two word buttons, Rotate left (Q) and Rotate right (E), sit
-together immediately above Cancel. Use the shared HousePlacement controller
+15-degree steps. One **Rotate** control sits above Cancel. Its left and right
+halves rotate in the corresponding directions, including when the player
+selects a keycap. Use Q and E inside the keycaps for keyboard and mouse,
+and arrows inside the keycaps for touch and controller. Use the shared
+HousePlacement controller
 for keyboard and button activation. The placement owner releases these controls
 when placement ends. Trap-only placement retains its existing Cancel control.
 
 Reuse ActionDock, Theme.Buttons.Secondary, Theme.Fonts.button, control text size
-14 and the shared raised button state treatment. Each button is 48 pixels high,
-with eight pixels of horizontal text padding. The row is at most 408 pixels
+14 and the shared raised button state treatment. Rotate matches Cancel in width.
+Each button is 48 pixels high at the base HUD scale,
+with eight pixels of horizontal text padding. The normal row is at most 408 pixels
 wide, retaining 12-pixel outer margins on narrow screens. Use an eight-pixel gap
-between the buttons and above Cancel. Keep whole-pixel edges, wrapped localized
+above Cancel. Keep whole-pixel edges, wrapped localized
 labels, borderless surfaces and the existing device-safe bounds. Existing menu
 and hidden-HUD suppression still applies. Do not capture deliberate text entry.
 
@@ -1367,13 +1673,18 @@ the HUD. The card remains passive, uses the established theme and native
 entrance/fade tweens, and is suppressed while the HUD is hidden. Other admin
 notices retain their existing routing. There is no new per-frame UI loop.
 
+As of 2 December 2026, these messages and filtered messages from the Admin
+Abuse Announcement control stay visible for 60 seconds, including the final
+0.3-second fade. The shared card expands for longer text on narrow screens.
+Other admin notices and the ordinary egg popup retain their existing timing.
+
 ## Collection reward tile, 3 November 2026
 
 8 November 2026: each biome reward has a centered gold Reward heading using
 Theme.Fonts.heading, a black contextual stroke and one slight native text
-UIShadow. The item name and count retain the existing footer. Hovering grows
-the artwork to 130% over one second and reveals gold radial light beams behind
-it. Leaving returns it over one second and immediately stops the looping choir.
+UIShadow. The item name and count retain the existing footer. Hovering enlarges
+the artwork over one second and reveals gold radial light beams behind
+it. Leaving returns it over one second and fades out the looping choir over 0.1 seconds.
 Window close, tab changes, scrolling, focus loss and teardown clear the effect.
 The native rays and tweens are passive and do not create a render loop. The
 headline is a section label, distinct from the earned reward role in the reveal.
@@ -1385,9 +1696,34 @@ white theme text. Match NameSurface's BackgroundTransparency 0.1 and dark fill,
 including the same subtle success tint when complete or already claimed. The
 biome landscape remains visible through the footer; the former opaque-black
 reward footer is superseded by Daniel's clarification.
-Compact progress reads 3/4 discovered. Keep the image and caption lower within
-their allotted area. Reserve additional footer space only when Claim or
-Claiming is visible. Preserve the blue primary action, 44-pixel touch target,
+
+### Discover reward image placement
+
+The Sunnyside Backyard **Letter Box** is the visual standard for every Discover
+reward image, including previews and future rewards.
+
+- Match the tile dimensions to the neighbouring creature tiles. Use proportional
+  `Fit` and keep the artwork large enough to fill most of the available width or
+  height. Use the visible edges of the item when positioning a transparent PNG.
+- Center the item horizontally. At rest, align its top painted edge with the
+  vertical middle of the gold **Reward** heading. Draw the heading in front so
+  its letters remain legible over the image.
+- Keep the whole item inside the tile at rest and on hover. Leave the item name
+  and any status line clear, with at least two pixels between the artwork and
+  the Claim or Claiming button. Reposition the image first. Reduce it slightly
+  and proportionally only when needed to fit.
+
+Check the placement at desktop and phone sizes. The Letter Box reference uses
+105% hover and keeps the same tile and button sizes in both states.
+Desktop at rest,
+desktop on hover,
+phone landscape.
+
+Draw the icon over the dark footer backing and clip the hover effect at the
+tile edges. Incomplete rewards and previews show the
+discovery count below the item name. Claim or Claiming replaces that count.
+A confirmed reward shows Claimed.
+Preserve the blue primary action, 44-pixel touch target,
 confirmed completion/ownership rules, last-entry placement and scroll position.
 Use the existing state/size events rather than polling or a new render loop.
 
@@ -1406,6 +1742,11 @@ Keep the headline between the ribbon stars and use one native UIShadow in Text
 mode for its soft black drop shadow. Blur and offset scale with the headline's
 bounds. No duplicate glyph labels, custom image blur or new update loop is used.
 
+30 November 2026: a soft gold radial `UIGradient` sits behind the Turbo Boost
+4000 model after server confirmation. The passive glow sits above the ribbon art
+and below the reward preview and labels. It hides while the claim is pending,
+when the preview has no artwork and when the reveal closes.
+
 Daniel's supplied red/white reward artwork is an explicit celebration treatment,
 with localized runtime text and a native spinning jetpack ViewportFrame layered
 over it. Retain the artwork's aspect ratio and the established blue primary
@@ -1413,13 +1754,18 @@ Lets go! action below it. Only the viewport owns drag input. Reuse PreviewSpin
 for horizontal inertia; the close control releases native first-person cursor
 lock. Share ordinary window exclusivity and mobile HUD restoration.
 
-Claim clicks show the pending model immediately. Confetti and the confirmation
+Claim clicks show the pending reward preview immediately. Confetti and the confirmation
 sound require a new confirmed grant; replays, failed claims, restoration and
 late replies to a closed screen stay silent. The 32 red/white native tween
 pieces render behind the model, with 16 on Low graphics. Keep the spin update
 connected only while visible and clean up all pointer/tween/model state on close.
 Compact layouts omit the optional biome subtitle so the item name remains
 readable within the lower ribbon. No polling or gameplay physics is introduced.
+
+1 December 2026: use this same screen for every claimable Discover reward. Use
+the matching reward card image when a spinning preview model is unavailable.
+The Jungle Portal opens directly in the confirmed state after closing the birth
+certificate and any placement choice for the hatch that unlocks it.
 
 ## New-egg Home banner, 2 November 2026
 
@@ -1471,7 +1817,7 @@ pages share the layout while hiding personal discovery and Back as before.
 The restored native Edit example at 1280 by 760 reduced the Labraduck article
 from 932 to 464 pixels, fitting its 728-pixel viewport. Portrait and short
 layouts retain scrolling. Current evidence and screenshots are under
-output/collection-compact-information. Text changes, including translation,
+local project record. Text changes, including translation,
 remeasure their captions/cards through native events; add no polling loop.
 Source installation and Edit verification do not establish live input testing,
 saving or publication.
@@ -1568,8 +1914,10 @@ shows one card directly above that icon. Clicking or tapping pins it open;
 clicking the same icon again closes it. Unpinned cards close after leaving the
 icon/card, with a short gap-crossing allowance. A pinned card stays fixed when
 another icon is hovered. Position details before making them visible.
-Neither mode uses an enclosing window, title bar, close button or outside-click
-backdrop. HUD descriptions use readable 14-pixel Theme.Fonts.body summaries. Buff titles
+Pinned Icons cards have a close icon inside the upper-right corner. They
+reserve room for the title and countdown, with a 44-pixel hit area. Cards
+shown on hover or focus and cards in Expanded mode have no close control.
+HUD descriptions use readable 14-pixel Theme.Fonts.body summaries. Buff titles
 retain their existing 18-pixel heading style. Timed cards show only the clock,
 without the word remaining, at the top right. Creature information retains its
 full descriptions and original 14-pixel body text.
@@ -1592,7 +1940,7 @@ In Icons mode, also retain a separate soft aura in that buff's own card colour.
 Use the shared white radial texture in Theme.BuffIconAura and the card's
 BuffAuraColor attribute; keep the dark drop shadow as a separate layer.
 The texture reuses the Gaussian shadow pass from the callout-card-gen underlay
-renderer. See assets/ui/buff-icon-shadow-v1/manifest.json for provenance.
+renderer. See local project record for provenance.
 
 Historical standalone HUD layout: the accompanying-pet HUD used the compact styled PetBuffView.Card with the buff
 name, shadowed emblem and visible wrapped description. It sits at the bottom
@@ -1612,14 +1960,13 @@ settles. Use the existing timer billboard, a 44-pixel dark row card, the shared
 normal HUD/menu suppression. Do not add a modal surface, focus, polling loop,
 routine banner or success narration. Only that pending egg is unavailable;
 restore a remaining ready egg on failure. See HATCHING.md and
-output/hatch-choice-busy/report.md for checks and limitations.
+local project record for checks and limitations.
 
 ## Native menu cursor release, 1 November 2026
 
 Main menus must remain usable after zooming into first person. WindowControls
 sets Modal=true on existing Close buttons in its registered windows, including
-buttons named immediately after parenting. The dock tray's Close button also
-sets Modal=true. Roblox then owns mouse release while the button is effectively
+buttons named immediately after parenting. Roblox then owns mouse release while the button is effectively
 visible and resumes its normal behavior when the menu is hidden or removed.
 Keep this on the existing menu controls. Do not add a fullscreen input shield,
 force zoom out, or fight the native camera with a per-frame mouse override.
@@ -1627,7 +1974,7 @@ Ordinary action buttons and passive status-banner close controls remain unchange
 Roblox intentionally permits right-mouse camera look while that button is held.
 
 Native properties, window lifecycle and exact source installation are verified
-under output/menu-cursor-release. Actual first-person input and published-game
+under local project record. Actual first-person input and published-game
 acceptance remain untested. See CAMERA.md for the native reference and limits.
 
 ## Quiet low-stamina feedback, 1 November 2026
@@ -1645,7 +1992,7 @@ and does not itself trigger a rejection notice.
 This is Daniel's explicit local-feedback exception for low-stamina rejection.
 Trap stamina failures use this cue instead of the bottom error banner. Other
 important errors retain their existing banner handling. See SKILL_PROGRESSION.md
-and output/stamina-blocked-feedback for implementation and verification limits.
+and local project record for implementation and verification limits.
 
 ## Jetpack and following-pet actions, 1 November 2026
 
@@ -1697,7 +2044,7 @@ background. Unequipped uses the existing dark row surface. Keep the independent
 selection highlight and illustrated artwork treatment. Clicking toggles desired
 equip state immediately through the existing optimistic queue, with rollback on
 rejection. Other creature tiles and cards retain their existing appearance.
-See FISHING.md and output/turbo-inventory for implementation and Edit previews.
+See FISHING.md and local project record for implementation and Edit previews.
 
 ## Immediate transactions, 1 November 2026
 
@@ -1721,6 +2068,13 @@ immediately on local contact. Confirmation corrects the amount without another
 sound/popup. A rejection restores the local coin and cancels the projected
 effect. These source-handled credits do not repeat the delayed wallet-tray cue.
 
+## Compact Discover article on phones, 4 December 2026
+
+On phones, Discover uses a shorter, aspect-preserving habitat image and places
+income per hour, height and weight in one row under the creature name. In short
+landscape the artwork sits to the left of a wider article. The full article
+still scrolls. This phone layout is scoped to the Discover tab.
+
 ## Collection detail layout, 1 November 2026
 
 Trap inventory addition, 1 November 2026: Inventory tabs are All, Eggs, Items,
@@ -1731,7 +2085,7 @@ stroke. InventoryGrid allocates the passive label only for QuantityText. The
 hotbar keeps one pooled label per slot, anchored at right minus six pixels and
 y60, above its caption at y62. Trap quantity replaces the old caption suffix
 and stays visible for x1. Empty slots hide it. Other quantities retain their
-existing presentation. See FISHING.md and output/trap-inventory.
+existing presentation. See FISHING.md and local project record.
 
 The public creature encyclopedia reuses this component on its native world
 SurfaceGuis, including its gallery, article, statistics, conservation sections
@@ -1781,7 +2135,7 @@ Inventory icon exception, 31 October 2026: use the generated illustrated blue
 satchel and egg (image 72254850490766) through its existing createIcon callback.
 The fishing rod uses illustrated image 107944957789764 in both item cards and
 its Tool. Masters and runtime derivatives are in
-assets/ui/items/inventory-fishing-v1. Preserve the existing navigation geometry,
+local project record. Preserve the existing navigation geometry,
 Fit proportions and transparent artwork. Other Material registrations remain.
 
 Remove transient screen status bars and their reserved space. Routine loading,
@@ -1804,11 +2158,11 @@ disabled Processing... buttons. Restore their caption and interactivity on
 completion or failure. Leave independent local actions and cancellation usable.
 States.processing provides the shared temporary word-button state. This rule
 supersedes earlier instructions to show errors or ordinary results in local
-status labels. Evidence: output/quiet-screens and output/shop-quiet-status.
+status labels. Evidence: local project record and local project record.
 
 ## Control layout specification, 30 October 2026
 
-Swimming input addition, 1 November 2026: native ContextActionService supplies
+Historical swimming input, 1 November 2026: native ContextActionService supplied
 two circular touch actions with up/down arrow glyphs, using its built-in control
 style rather than the game's word-button treatment. Targets are 56 by 56 pixels
 with fourteen pixels between them. Intended positions are above and left of the
@@ -1817,19 +2171,29 @@ screens. They appear only while swimming and hide for typing, menu or
 camera input ownership and Hide HUD. This retains the native gameplay-control
 exception; actual phone and short landscape placement remains pending live
 inspection. Keyboard Space rises, C/Ctrl dives; land shortcuts are unchanged.
-See research/swimming-controls-2026-11-01.md and output/swim-input.
+See research/swimming-controls-2026-11-01.md and local project record.
+
+Desktop swimming controls, 30 November 2026: while the Humanoid is swimming,
+the bottom action bar shows Swim up (Space) and Swim down (C) with illustrated
+blue arrow-and-wave icons and shortcut labels. Hold either tile with the left mouse button
+to move vertically. Release anywhere to stop that tile's input. While swimming,
+the dock hides the C hint on Emote and the Space hint on Turbo. From 6 December
+2026, touch movement, jumping and swimming use the default Roblox controls.
+The desktop icon
+originals, prompts, 256-pixel derivatives and Roblox asset IDs are retained in
+local project record.
 
 31 October 2026, Daniel's illustrated away-reward exception: match his supplied
 navy reward-screen reference. Bake the paw texture, gold frame, money glow,
-sparkles and blank bright-blue button face into one text-free underlay per
-layout, with landscape and portrait assets. Keep the selected Cash artwork,
+sparkles and blank bright-blue button face into one text-free landscape
+underlay. Keep the selected Cash artwork,
 all wording and the actual Continue hit area separate. Its larger caption is
-28 pixels on desktop, 24 on portrait and 20 in compact landscape. Exclude this
+28 pixels on desktop and 20 in compact landscape. Exclude this
 already illustrated face from the generic raised-face painter while retaining
 ButtonStates input/focus feedback. Keep the subtitle four pixels below the
 rendered title and wrap it inside the yellow accents on smaller screens.
 This is specific to OfflineIncomePopup and does not change shared theme tokens,
-button roles or other screens. See assets/ui/away-reward-underlays-v1.
+button roles or other screens. See local project record.
 
 31 October 2026, latest button clarification: only word-only action buttons
 receive the reusable raised surface. Use exactly Theme.Buttons.Primary (blue),
@@ -1863,18 +2227,18 @@ its single flat dark backing and existing rounded outer ends. Its transparent
 Cash and XP click targets must not receive separate raised faces, bevel
 gradients or replacement captions from shared word-button styling. Preserve
 the original labels, icons, dividers, progress bars, responsive geometry and
-hover/focus feedback. See output/flat-top-toolbar for native Edit verification.
+hover/focus feedback. See local project record for native Edit verification.
 
 Reusable quality decoration uses Theme.qualityOverlay at 30% opacity, behind
-content. Fine, Superior, Epic and Legendary have static green, blue, purple
-and gold texture assets under assets/ui/quality-overlays-v1. Standard has no
+content. Fine, Superior, Epic and Flawless have static green, blue, purple
+and gold texture assets under local project record. Standard has no
 overlay. These are quality materials, not new button colours. Initialize the
 overlay before foreground labels and reuse it when selection changes. The Pets
 selected-creature summary is the first consumer. Garden and Stored tile
 footers explicitly use 70% opacity, as requested on 31 October 2026.
 
 Current image production contract, 11 November 2026: use
-[ARTWORK_RESIZE_RULES.md](ARTWORK_RESIZE_RULES.md) for role-specific longest-edge
+ARTWORK_RESIZE_RULES.md for role-specific longest-edge
 caps, aspect-preserving derivatives, original retention and audit coverage.
 Run tools/audit_ingame_artwork.py before proposing bulk artwork replacement.
 Atlas coordinates, nine-slice geometry and actual display quality need their
@@ -1890,8 +2254,8 @@ reduction or a separate compression pass. Roblox transcodes uploads, so smaller
 disk files alone are not a graphics-memory improvement. Prefer a modest detail reserve over the largest intended display
 size. Never resize sprite atlases without migrating their pixel coordinates.
 Runtime derivatives, original upload bindings and current replacements are
-recorded in assets/ui/runtime-optimized-v1 and assets/ui/runtime-optimized-v2;
-high-resolution art is retained. See output/runtime-images-20261102 for the
+recorded in local project record and local project record;
+high-resolution art is retained. See local project record for the
 current per-image size decisions, comparison pages and installation evidence.
 
 Daniel requires explicit control specifications so new and modified interfaces
@@ -1944,7 +2308,7 @@ interactive target. Avoid typed V, slash, arrow or Unicode substitutes.
 | --- | --- | --- | --- |
 | Window | Fit inside available viewport with at least 8 pixels on each side; normal content inset 16 | Theme.Fonts.title 20; content may scroll; footer remains outside scrolling body | Opaque panel #121419, radius 12, separate 1-pixel window outline |
 | Window header | Reserve 56 pixels normally; close control has its own 44-pixel slot | Title left-aligned and vertically centered; leave 12 pixels before close slot | Drag area stops before close/actions; dragging never swallows action clicks |
-| Close icon button | 44 by 44 hit area, aligned to header's right edge | Material close 24 by 24, centered, no visible caption | Borderless row surface; accessible Close label; no title overlap |
+| Close icon button | Center the ImageGen `window_close` glyph in its native hit area | Use a transparent face at rest and shared background feedback on hover and focus | Keep the accessible Close label and existing hit area. The Egg Compass retains its gold face |
 | Section/card | Full content width; 16-pixel gap from unrelated section | 12-pixel internal padding and 8-pixel gaps between related rows | Opaque row #1B1E25, radius 8; decoration remains passive |
 | Primary action | 40-pixel desktop height; 44 for touch; 32 only in explicitly compact layouts | Theme.Fonts.button; shared raised word-caption cap 20, existing compact captions 14; centered, 12 horizontal padding; allow wrapping if required | Accent #335FFF; borderless; stable shared fill feedback |
 | Secondary word action | Same dimensions and baseline as primary peers | Same caption role; word-only content | Theme.Buttons.Secondary raised charcoal face; borderless; icon controls retain their previous design |
@@ -1959,13 +2323,20 @@ interactive target. Avoid typed V, slash, arrow or Unicode substitutes.
 | On/off control | 44-pixel row; keep label and switch in separate slots | Theme.Fonts.caption 14 descriptive label at left; state action uses Theme.Fonts.button at right | Both states distinct; same bounds when toggled; authoritative pending state where needed |
 | Slider | At least 44-pixel interactive row; separate title/value and track rows | Label Theme.Fonts.caption 14, value Theme.Fonts.stat 14; endpoint fields use Theme.Fonts.input; thumb at least 24, track 4 | Value changes never move neighbouring controls; touch/controller input retains cleanup |
 | Numeric stepper | 44-pixel row with equal minus/plus slots and 8-pixel gaps | Centered passive numeric value Theme.Fonts.stat 14; editable value uses Theme.Fonts.input; Material add/remove icons | Stable target sizes; bounded values; disable impossible steps |
-| Tabs | Equal widths within the same tab row; 8-pixel peer gap | Theme.Fonts.tab 18, or 16 in the existing narrow layout; centered; do not squeeze text | Lighter tab surfaces in both states; selected blue underline 2; underline stays separate |
-| Scroll region | Uses remaining body height; 5-pixel scrollbar and 10-pixel right gutter where used by Developer tools | Layout gaps determine row spacing; include 8 bottom padding | Clip contents; canvas follows content; do not move the footer into the canvas |
+| Tabs | Two pixels between tabs in the same row; a continuous one-pixel line runs along the bottom | Theme.Fonts.tab 18, or 16 in the existing narrow layout; centered; do not squeeze text | Cash, Codes, Boosts, XP and Donate are the visual reference. The blue selection underline sits above the shared line. |
+| Scroll region | Uses remaining body height; 8-pixel visible scrollbar and 10-pixel right gutter where used by Developer tools | Layout gaps determine row spacing; include 8 bottom padding | Clip contents; canvas follows content; do not move the footer into the canvas |
 | Inventory tile | Use shared InventoryGrid sizing and responsive column rules | Artwork fills tile; names/values stay in their assigned footer/overlay slots | Preserve artwork proportions, selection, discovered state and loading placeholders |
 | Progress/stat bar | Track fills its assigned column; caption/value have reserved rows | Current stat vocabulary, Theme.Fonts.caption labels and Theme.Fonts.stat 14 values; never put text under a neighbour | Passive unless an existing stat action owns the whole card; no layout changes on updates |
 | Tooltip | 8-pixel inset around wrapped body text; bound to viewport | Theme.Fonts.body 14, full readable caption; no image distortion | Passive, opaque dark surface; never steal movement/focus |
 | Status/error text | Caption 12 below its owning control with 8-pixel gap | Theme.Fonts.caption, muted for ordinary state; meaningful errors use established semantic colour | Feedback belongs locally unless UI_NOTIFICATIONS.md explicitly allows the global banner |
 | Resize handle | Invisible 32 by 32 bottom-right hit region, inset 4 from window edges | Empty visible text; accessible resize label only | No resize icon, diagonal marks, dot pattern, grip lines, box or decorative hover fill; retain mouse/touch/controller resizing |
+
+Visible scrollbars use a shared width of 8 pixels. Fitted screen menus
+account for UIScale and round down to stay within that width. Use a lighter hover colour
+and allow a mouse drag to begin two pixels beyond either side of the visible
+bar where there is room. Give adjacent buttons and text fields priority.
+Preserve intentionally hidden bars and native touch scrolling.
+The encyclopedia uses an 8-pixel width in its SurfaceGui canvas.
 
 A control's disabled state must agree with Active, Interactable and Selectable.
 Loading must not look like a confirmed zero or success. Inputs keep their own
@@ -1974,8 +2345,9 @@ square. Mouse, controller and touch operate the same logical control.
 
 ### Developer tools exact layout
 
-The normal preferred window is 420 by 660, minimum 300 by 280, clamped to the
-current safe bounds. The title/drag region is 44 high and reserves the close
+The normal preferred window is 420 by 820, minimum 300 by 280, clamped to the
+current safe bounds. Reserve space for the visible bottom hotbar and actions.
+The title/drag region is 44 high and reserves the close
 slot; the title is offset (16,6), size 20 with Theme.Fonts.title. The obsolete scope caption was
 removed at Daniel's request on 31 October 2026. Search is at (12,52), width
 window-24 and height 44. Its result caption starts at (16,100), is 18 high and
@@ -2047,7 +2419,7 @@ automatic turn. Keep camera distance stable during rotation.
 PreviewSpin controller and input contract. Preview holds, taps and drags never
 acknowledge the certificate; OK and taps elsewhere retain dismissal. Reuse the
 existing preview update, preserve the creature's front-facing offset, and
-release all input connections on close. Evidence: output/certificate-drag-spin.
+release all input connections on close. Evidence: local project record.
 
 Settle the local avatar's body joints before fitting its accessories and
 framing it. Freeze copied parts before solving their rest positions so moving
@@ -2162,7 +2534,7 @@ Collection creature tiles have rounded top corners and square bottom corners,
 including their name strips and landscape masks. This applies only to Collection.
 Garden and Stored tiles retain all four rounded corners. The Collection-only
 change is installed under plan e20aa9122caf4cd18ca03de3a8ec9410; desktop and phone
-Edit views and source verification are under output/collection-square-bottoms.
+Edit views and source verification are under local project record.
 Garden and Stored use four rounded corners. Their bottom label strip layers
 the biome artwork, then the existing quality texture at 70 percent opacity
 (ImageTransparency 0.3), then names, rates, quality or hatch timers. Its Frame
@@ -2207,7 +2579,7 @@ rounded lower corners and existing quality textures for higher tiers. Cached
 tiles reset the footer transparency when quality changes. Shared InventoryGrid
 source was installed under plan b09ccf2fd91b4d04bf2f613383eeb8b8 with exact
 readback. The 81 offline grid checks and 517 native Edit tile checks passed;
-desktop and phone previews are under output/inventory-tile-finish. Fixtures
+desktop and phone previews are under local project record. Fixtures
 were removed and the camera restored. No gameplay, save or publication.
 
 Cash shop packs may use taller illustrated offer cards. Keep the Cash amount,
@@ -2251,7 +2623,7 @@ a different font for an individual screen.
 | `heading` | BuilderSans ExtraBold | Passive section/card/biome headings and prominent routine world labels |
 | `number` | BuilderSans ExtraBold | Prominent routine wallet balances, large counters and summary numerators |
 | `creatureName` | Fredoka One | Creature display-name labels in tiles, details, callouts and announcements |
-| `quality` | Fredoka One | Creature/egg quality captions: Standard, Fine, Superior, Epic and Legendary |
+| `quality` | Fredoka One | Creature and egg quality captions for Standard, Fine, Superior, Epic and Flawless |
 | `reward` | Fredoka One | Large amounts or item-name labels presenting an earned/granted reward |
 | `button` | BuilderSans Bold | Action captions, dropdown options, checkbox action labels and keycap captions |
 | `tab` | BuilderSans Bold | Navigation tab captions, including their inline counts |
@@ -2262,10 +2634,7 @@ a different font for an individual screen.
 | `input` | BuilderSans Medium | Search, text and numeric field contents, including placeholders |
 | `celebration` | Luckiest Guy | Explicit special celebration headlines, such as New Egg, new discovery or victory |
 
-See the current native Edit examples at [desktop width](#component-typography-desktop)
-and [phone width](#component-typography-phone). These use actual shared fonts
-and button components with sample text; they demonstrate appearance and fit,
-not live gameplay or device performance.
+See the [typography guide](typography.html#typography-font-roles) for font roles and examples.
 
 Use `label.FontFace = Theme.Fonts.<role>` for native text. When an existing
 API needs an Enum.Font, use the same role from `Theme.FontEnums.<role>`.
@@ -2286,7 +2655,7 @@ Resolve mixed content by its actual label role, in this order:
 
 1. An action caption, tab caption or editable field uses its control role,
    even if its words mention a creature, quality, price or reward. Buy
-   Legendary Egg is a button caption, so it uses `button`.
+   Flawless Egg is a button caption, so it uses `button`.
 2. Passive content within a clickable tile keeps its own role. Its creature
    name uses `creatureName`, quality uses `quality`, stack uses `count` and
    price uses `stat`. The tile's clickable root does not turn these labels
@@ -2331,7 +2700,7 @@ buyButton.FontFace = Theme.Fonts.button
 ```
 
 Use the existing shared component rather than copying its renderer. See
-[UI_TILES.md](UI_TILES.md) for selection, input, pending state and window rules.
+[UI_TILES.md](#tile-reference) for selection, input, pending state and window rules.
 
 The normal sizes are 20 for window titles, 18 for section headings, 14 for body
 and controls, and 12 for captions. Narrow windows may use a 16-pixel title.
@@ -2347,7 +2716,7 @@ U+2014 in authored text, comments, headings or generated artifacts.
 
 ## Components
 
-Pets, Collection and Inventory are stacked on the right edge in that order.
+Pets, Collection, Inventory and Trail are stacked on the right edge in that order.
 Shop remains on the left edge. The Collection action uses the blue selected fill
 while the Collection tab is open; Pets uses it for either Garden or Stored.
 Tab switches refresh these fills immediately, and closing the window clears them. Collection uses V and opens Pets on
@@ -2361,10 +2730,10 @@ icons for Collection (Bunblebee, Froggle and Puglet), Shop (storefront), Pets
 egg) and Emote (waving hand). This replaces the Material Shop request following
 Daniel's illustrated-style selection on 30 October.
 The 31 October creature replacements and upload receipts are retained under
-assets/ui/creature-navigation-v2. Keep native icon fitting and existing controls.
+local project record. Keep native icon fitting and existing controls.
 The physical Home shop marker and proximity-triggered browsing are retired.
 Never rebuild ShopPlaceholder. Preserve all shop transactions and other tabs.
-Desktop, portrait-phone and landscape native views are under output/side-navigation.
+Desktop, portrait-phone and landscape native views are under local project record.
 
 
 The egg hotbar's reserved first slot shows a carried wild egg with the same
@@ -2374,7 +2743,7 @@ temporarily streamed egg model. Show that egg's species artwork and description,
 not an older stored egg. Clear the carry display on drop, loss, death or teardown
 and resume the existing inventory slot. A detached client display descriptor
 never becomes an owned inventory Tool or changes carry/equip rules. Evidence:
-output/carried-egg-selection, including offline paging/lifecycle checks and
+local project record, including offline paging/lifecycle checks and
 native Edit views. Actual gameplay acceptance and publication remain separate.
 
 The clock, wallet and four skill controls share a screen-centred top toolbar.
@@ -2384,7 +2753,7 @@ Centre it on the full screen, accounting for the native topbar safe area's
 asymmetric horizontal origin. When the centred row cannot clear native and
 staff controls, keep it centred in the existing row below the topbar. Mobile
 retains its full-width row with equal four-pixel side margins. Evidence:
-output/centred-top-toolbar (31 October 2026).
+local project record (31 October 2026).
 Each pill is
 44 pixels high to match Theme.Topbar.buttonSize, with fully rounded capsule
 ends. Use at least four pixels of outer margin, six pixels of internal clock/Cash
@@ -2430,7 +2799,7 @@ existing mobile column allocation and 44-pixel touch height.
 
 The single-row revision is installed in Edit under plans
 31c5e0ca78454c8bbc4960d21fae8931 and eb0a12bc32444e4281afa71c654968ed.
-Evidence is under output/mobile-top-toolbar: ten native layouts covered
+Evidence is under local project record: ten native layouts covered
 280-pixel phones through tablets and PC, with full text fit, equal skill columns,
 44-pixel touch targets, retained Stats and hidden-HUD behavior, camera restoration
 and temporary-fixture cleanup. Offline toolbar, Cash, stamina and breath checks
@@ -2461,15 +2830,18 @@ Tabs use rounded top corners and square bottom corners, a subtle vertical depth
 gradient and a small top highlight, matching Daniel's 29 October reference.
 Apply gradients to a separate surface, keeping the caption bright and readable.
 These bevel cues are fill treatments, not decorative button outlines.
-Use `Tabs.select`; colour alone must not be
-the only selection cue. Tabs fit the available width and remain in stable order.
+Use the shared `Tabs.row` for every tab row, whether its buttons have icons or
+text only. It owns the two-pixel gap and continuous line. Use `Tabs.scroller`
+for overflow, with the native horizontal scrollbar below the line and focused
+tabs revealed. Use `Tabs.select` for the shared tab face and selection
+underline. Tabs retain their stable order.
 Garden, Stored and Collection captions are bold, 18 pixels on desktop and
 16 pixels on narrow layouts (window width below 560 pixels). Use
 `Theme.Fonts.tab` for both the button and its visible TabCaption. The desktop
-size matches the current Garden Eggs reference. Preserve the existing tab
-boxes, heights, spacing, top corners, divider and selected blue underline.
+size matches the current Garden Eggs reference. Keep the existing header
+heights and use the shared tab row spacing, corners, divider and underline.
 Player Stats uses the same bold captions and 18/16-pixel desktop/narrow
-sizes for Stats, Multipliers and Equipment, with eight pixels between tabs.
+sizes for Stats, Multipliers and Equipment, with the standard two-pixel gap.
 Keep its existing outer inset, 40-pixel tab height, divider and underline.
 On phones, give tabs their own row when the title and controls need the space.
 Each window keeps its last selected tab when closed and reopened during the
@@ -2540,7 +2912,7 @@ tint. Check the actual icon on dark and selected blue surfaces at its display
 size, including phone layouts, before accepting it. Retain original generated
 files, prompts, hashes and upload receipts in the project.
 
-Emote choices use assets/ui/emotes/illustrated-v1 with the existing 32 by 32
+Emote choices use local project record with the existing 32 by 32
 image boxes and separate 14-pixel captions at desktop scale. All eighteen
 choices retain MenuImage, passive artwork/captions and disabled-state dimming.
 Come here shows all four fingers beckoning together, with the thumb separate;
@@ -2588,13 +2960,30 @@ Respect device-safe insets. Main windows remain within the usable viewport.
 Preserve the existing shared mobile covering-window and exclusive-window rules.
 Opening one main menu closes the previous one. Closing a screen releases
 focused fields and screen-owned input, connections and temporary views.
+With a controller, shared windows start native selection in the foremost
+visible window. D-pad navigation stays inside that window. Closing it restores
+the previous selection when that control is still available. Mouse and touch
+keep their normal focus behaviour. B on Xbox or Circle on PlayStation backs out
+of the active text field, dropdown, or confirmation before closing its window.
+Each press dismisses at most one layer. A on Xbox or Cross on PlayStation
+activates the selected control. An X or Square prompt identifies a window
+shortcut with an explicit binding. The top HUD links its Cash, skill and
+Settings controls in order. From the XP bar, D-pad Up reaches the Settings gear.
+
+Shared button and toolbar hints follow the player's current input. Gamepad
+uses the native glyph for the assigned action or the normal select button
+on focusable controls. Keyboard restores the original shortcut. Touch hides
+keycaps. Keep any screen-specific controller bindings tied to their own
+actions and use the shared hints when displaying them.
+The equipment hotbar hides per-slot keyboard hints in controller mode and
+shows the two bumper glyphs for cycling among equipment.
 
 Player Stats opens from the Running, Swimming or Strength HUD buttons. Each
 opens the Stats tab; there is no separate Stats action in the bottom dock.
 Keep the shared exclusive-window registration, close/back controls and hidden
 HUD guards when changing this entry point.
 Running, Swimming and Strength use the generated transparent artwork in
-`assets/ui/skills-v1`: a green running shoe, blue swimmer and purple dumbbell.
+`local project record`: a green running shoe, blue swimmer and purple dumbbell.
 Use the same images in the HUD and Stats cards, preserving their colours,
 aspect ratio and existing responsive icon boxes.
 The Multipliers tab uses illustrated comparison cards with large multiplier
@@ -2663,9 +3052,11 @@ Red error, amber warning and blue announcement fills retain white readable text 
 
 Daniel requested confetti whenever anything is upgraded and lacks it. Successful house, Garden and treadmill upgrades, pet-quality merges, newly activated server treadmill boost tiers and newly bought trails that increase the equipped speed multiplier use the existing silent confetti burst. PlayerProfiles emits the session-only UpgradeCelebrationSequence after the authoritative success. Failed, stale, unaffordable, maximum-level, replayed or uncertain operations never emit it. Loading, rejoining, resetting, equipping an existing trail, ordinary purchases, boost-stock grants and continuous running/swimming progress never count as a new upgrade.
 
-EggDeliveryCelebration listens to that sequence alongside the atomic EggDeliveryNotice and reuses one bounded pool. Keep the established ordinary 1.3-second burst, with 36 passive pieces on High graphics and 18 for upgrades on Low. No upgrade sound, banner, modal, focus change, movement binding or control animation is added. First-species delivery has the separate banner treatment documented above. Hidden HUD/camera UI suppresses effects; repeated events reuse the pool and teardown disconnects all listeners. Existing hatch and away-reward confetti retain their own triggers without duplicate upgrade effects. Celebration sequences are not saved in player profiles.
+EggDeliveryCelebration listens to that sequence alongside the atomic EggDeliveryNotice and reuses one bounded pool. Keep the established ordinary 1.3-second burst, with 36 passive pieces on High graphics and 18 for upgrades on Low. First-species delivery has the separate banner treatment documented above. Hidden HUD/camera UI suppresses the visual burst. Repeated events reuse the pool and teardown disconnects all listeners. Existing hatch and away-reward confetti retain their own triggers without duplicate upgrade effects. Celebration sequences are session-only.
 
-Compile, Selene and analysis passed for the two changed sources with zero diagnostics. Offline checks passed 63 client effect assertions and 283 actual profile-adapter lifecycle assertions. These cover all six upgrade families, real upgrade/merge commits, failure/replay suppression, restoration, Low graphics, passive input, pool reuse and cleanup. Both sources were installed and verified by exact Edit readback in place 106981925573714 under plan 77ac55a8985c46e4a1ea4de4e12c9fe3, with no scene patches. Actual gameplay appearance and device/input acceptance remain untested; no gameplay, manual saving or publication was performed.
+On 27 November 2026, Daniel approved individual sound cues for confirmed house upgrades, garden expansions and the first pond purchase. GameplayEventAudio owns those owner-local cues independently of confetti. Each cue requires its approved Roblox asset ID.
+
+Compile, Selene and analysis passed for the two changed sources with zero diagnostics. Offline checks passed 63 client effect assertions and 283 actual profile-adapter lifecycle assertions. These cover all six upgrade families, real upgrade/merge commits, failure/replay suppression, restoration, Low graphics, passive input, pool reuse and cleanup. Both sources were installed and verified by exact Edit readback, with no scene patches. Actual gameplay appearance and device/input acceptance remain untested; no gameplay, manual saving or publication was performed.
 
 ## Contextual hints
 
@@ -2689,7 +3080,7 @@ Plan 2280adf19b0f48e5a493434a4210bb84 installed explicit default styles in both
 egg builders. The two exact-source custom renderer scripts and their deployment
 mappings were removed. All 84 installed TakeEgg prompts use the default style;
 ten pickup properties per prompt were preserved. Source checks and existing egg
-population/biome checks passed. Evidence is under output/native-egg-prompts.
+population/biome checks passed. Evidence is under local project record.
 No gameplay, manual save or publication was performed.
 
 Keep tooltips to one short action or useful explanation, preferably below 60
@@ -2749,6 +3140,18 @@ that status in the accessible label. Biome name and x / y discovered count share
 one header row. Garden and Stored inventory tiles retain four rounded corners,
 including artwork, label strips and interaction layers. Collection alone uses
 rounded top corners and square bottom corners, as requested on 30 October.
+
+The Discover card shows the existing diet icon at the bottom right of the
+creature artwork, including on undiscovered silhouettes. Keep the species name
+and full-colour artwork behind discovery. Show a diet icon when the catalogue
+assigns an illustrated diet.
+
+On cards with a first hatch gift, the gift image sits left of the creature name
+and spans the name and gift text. Keep the gift name and First hatch on one
+line with a small gap. Reduce the text size first when space is tight, then
+use Hatch if the full caption still cannot fit. Show a second gift below the
+first with its own image and name.
+
 Collection-specific images are named <creature>-CollectionArt.png beside the
 creature's other images, with <creature>-CollectionArt-silhouette.png derived from
 the exact final alpha. Preprocess these exports to 256 by 256 pixels with clear
@@ -2824,31 +3227,51 @@ The following source assessment established the current reusable patterns:
 The separate blue-outline Pets assignment notice, top emote toast and top
 announcement panel were inconsistent and have been replaced by the shared
 notification route for important notices. Shop receipts now stay in the shop,
-and successful upgrades use silent confetti instead of a status banner.
+and successful upgrades use confetti. Confirmed house, garden and pond purchases also have individually selected sound cues.
 Existing form status labels are contextual UI, not independent
 toast implementations. This assessment does not claim every legacy screen has
 been visually certified on every device. Source checks, native Edit views and
 remaining live input/gameplay acceptance are recorded separately under
-`output/ui-notifications`.
+`local project record`.
 
 ## Running stamina meter, 30 October 2026
 
-Keep the passive top-centre STAMINA panel, running artwork, right-aligned whole
+4 December placement: Stamina and breath share a slot centred beneath the
+Health and Hunger row on desktop and in both touch orientations. Allow at least
+six pixels after the vitals row at rest. Top announcements reserve space for
+the active meter. Breath takes priority underwater and during recovery and
+reserves clearance below the tutorial when it is visible.
+Studio Play evidence.
+
+3 December layout: Stamina is a single 28-pixel pill. Read Stamina on the left,
+the segmented track in the middle, and the percentage on the right.
+Studio Play evidence for the 3 December layout.
+
+Put the first-egg tutorial card below the visible stamina meter. Keep lesson
+and incubation choices inside the card, below the instructions. Show Skip
+inside the card when both are visible. Use the standard HUD gap after the
+meter and let the card move back up below the vitals when stamina hides.
+Draw visible tutorial cards and guide cues above the gameplay HUD and
+windows. Leave room for the side controls on tall touch viewports, including for lessons
+that complete through gameplay and show Skip as their only button.
+When a tutorial asks the player to choose a visible, usable control, mark
+that control with the tutorial outline and pointing hand. Guide the player
+towards the world target while they are out of range of its action.
+Use the top-right layout on touch landscape viewports with less than 450
+pixels of usable height. Keep the card clear of nearby side controls.
+Use 32-pixel choice buttons, a four-pixel gap between them and tighter card
+padding. Place choices beside the instructions where they fit. Health,
+Hunger and Stamina stay visible below the card, including when the
+instructions need extra lines.
+
+Keep the passive Stamina panel, right-aligned whole
 percentage, twenty segments and taller 50-percent restart marker. Reveal it
 strictly below 90 percent and retain it until fully recovered. Hide it while
 swimming, dead or using the existing hidden-HUD/camera modes.
 
-The complete panel, including text, icon, track and fill, now breathes from its
-fixed centre on a 1.2-second cycle. At 30 percent stamina its peak enlargement
-is five percent; amplitude grows linearly to twenty-five percent enlargement
-at 10 percent. Keep the full pulse at 10 percent and below, including empty.
-Return to normal size each cycle, never below it. Scale the whole CanvasGroup
-uniformly, with a centred AnchorPoint and one UIScale. Reserve the 1.25 peak
-footprint when laying out the panel, keeping its centre and nearby controls
-fixed. Base size is at most 460 by 70 pixels, shrinking to fit small viewports.
-The full panel retains 80 percent opacity. Reset effects when hidden or removed.
-This supersedes the earlier track-only two/three-percent pulse and exhaustion
-contraction.
+The panel remains fixed in size. A border pulse around the track runs on a
+1.2-second cycle at 30 percent stamina or less. The full panel retains
+80 percent opacity. Reset effects when hidden or removed.
 
 Keep the existing white-to-orange fill from 30 to 15 percent, soft red at
 15 percent and below, gentle fill-opacity pulse, critical glow and brief empty
@@ -2895,7 +3318,7 @@ drop shadow. Fit oversized reward text within phone screens. Prefer the Stats
 bar when that panel is open, otherwise its toolbar bar. Reuse at most one popup
 per skill; repeated awards replace the previous transient label rather than
 stacking text. Popups are passive and never resize controls, capture input or
-change awarded/saved XP. See output/skill-feedback-ui for native views and
+change awarded/saved XP. See local project record for native views and
 source/offline evidence. Live gameplay and audible acceptance remain separate.
 
 ### Illustrated XP fill, 1 November 2026
@@ -2922,7 +3345,7 @@ above and below. Move its Y offset from 35 to 31 pixels on the wide layout and
 from 36 to 32 on the narrow layout. Preserve icon, label and control positions.
 The Stats track retains its eight-pixel height and existing position.
 Keep originals, prompts, runtime PNGs and upload receipts under
-assets/ui/xp-bars-v1. Native Edit layout evidence is under output/xp-art-bars;
+local project record. Native Edit layout evidence is under local project record;
 it does not establish gameplay tween or reward acceptance.
 
 ## Immediate XP icon cue and reward audio, updated 2 November 2026
@@ -2956,7 +3379,7 @@ approved SkillXPAudio tiers: 101 gives 0.8 pitch and 0.25 volume, rising to a
 capped 1.5 pitch and 0.55 volume at 10,000 XP. See SKILL_PROGRESSION.md for the
 full scale. Pitch uses native Sound.PlaybackSpeed and also changes clip duration.
 Keep active reward clips uninterrupted and use full-clip playback. Never queue unloaded or hidden
-reward audio. See output/xp-popup-polish-20261102 for scoped native and offline
+reward audio. See local project record for scoped native and offline
 checks. No extra update connection, particle, blur, asset or sound instance is
 introduced. This is not measured gameplay performance or audible acceptance.
 
@@ -3023,8 +3446,8 @@ when assignment becomes available again.
 
 ## Labelled action buttons, 30 October 2026
 
-Action tiles retain the existing theme and selected blue fill. Use a raised
-56-pixel icon, lowered by four pixels, and a centred uppercase caption in the same 13-pixel font size
+Action tiles retain the existing theme and selected blue fill. Use a
+56-pixel icon above a centred uppercase caption in the same 13-pixel font size
 as its hotkey, on the shared 80-pixel tile. Captions include SHOP, COLLECTION
 and EMOTE. Keep minimal balanced visible padding above artwork and below text.
 Touch tiles remain at least 80 pixels for readable captions, with existing safe
@@ -3038,13 +3461,13 @@ Shop, Pets and the bottom actions visible. Use existing window visibility
 events to restore the dock after closing a covering window.
 
 The treadmill purchase icon and Bubble, Honey, Spring, Banana and Water trap
-icons use the matching set under assets/ui/items/illustrated-v1. Reuse each
+icons use the matching set under local project record. Reuse each
 trap image consistently in Shop, its tool texture and hotbar. Render only one
 trap artwork layer per hotbar slot. Preserve prices, effects, shop/hotbar layout
 and the distinct treadmill Stop control.
 
 All sixteen trail Shop choices use matching illustrated ribbon icons from
-assets/ui/trails/illustrated-v1, retaining their established palette and theme.
+local project record, retaining their established palette and theme.
 Rainbow has six joined colour bands with red at the upper edge. Keep Stars,
 Aurora, Comet, Galaxy, Plasma, Solar, Void, Smoke, Fire and Lightning visually
 distinct. Display through TrailShopArt.Draw with Fit and white image tint.
@@ -3072,18 +3495,68 @@ HUD hiding, death, respawn and cleanup preserve the priority. This changes
 presentation only, not stamina, oxygen or their server calculations.
 Source compilation/lint/analysis passed, with 65 stamina visibility checks and
 30 breath runtime checks. Live HUD acceptance remains pending.
+## Birth Certificate layout, 4 December 2026
+
+Keep the rotating creature over the habitat. Use a local dark fade behind the
+two-line artwork caption and keep the artwork's bottom corners square. Use a
+wide certificate on desktop, the landscape phone card, and the
+side-by-side artwork and details on short landscape screens.
+Keep the window centered and fixed in place.
+
+Use a rounded summary strip for Quality, Income per hour and Birth weight.
+Show the canonical Cash coin beside the hourly amount. Put Endangerment
+status and DNA Score directly beneath the summary, then the following effect
+when applicable. Use one native, zero-offset UIShadow for the quality glow.
+Fine has a subtle glow and Standard has the neutral frame.
+
+Use larger responsive type for the summary, details, rewards and OK while
+keeping long values fitted to their cells. Body text has a thin outline and a
+faint one-pixel downward shadow. Set the artwork title and creature name in
+white with a stronger outline and a two-pixel downward shadow.
+
+Use consistent gaps from the following effect to the recovery heading, from
+the recovery tiles to the hatch bonus heading, and from the rewards to OK in
+stacked layouts. Centre the recovery and hatch bonus headings above their
+matte tiles. The first-hatch heading has no stars. Show up to three rewards in one row
+where they fit and keep the stamps in two equal slots. Stamp tiles show the
+icon and name. Hover, focus or tap to read the existing explanation. Reward
+tiles use the canonical icons and native text, with a muted state after
+collection. Single-item tiles use the full text area for the item name and
+omit the quantity. Show delivery statuses, Cash amounts and XP amounts.
+On short landscape screens the stamps sit below the artwork.
+
+Keep the blue OK action and its shared E shortcut. When a portrait is
+available, put the camera action at the top left of the artwork using the
+outlined camera asset.
+Keep at least 44 pixels for interactive targets and scroll when needed. This supersedes
+the older certificate-only artwork, layout and star treatments below.
+
 ## Birth certificate reward buttons, 14 November 2026
+
+See current reward claims
+for when the XP and gift buttons, dismissal and skipped certificates grant rewards.
 
 Reward tiles use the existing artwork as native image buttons. Keep the Cash
 tile to the left of any skill tile and keep the established tile sizes and
-spacing. Stealth uses the existing HUD icon on a rounded card. A used tile
-displays the greyscale version of its artwork in the same bounds. Cash and
+spacing. Stealth uses the HUD ninja icon on a silver-blue reward plate. A used tile
+displays the greyscale version of its artwork in the same bounds. The hatch
+client preloads the collected XP artwork when it starts. Cash and
 skill amounts use the existing reward typography and fitting constraints.
+The title drags a single window containing the habitat art, certificate content,
+ribbon and shadows.
 
 Each activation pops a passive icon and amount above its tile, then lifts and
 fades them. Play the matching Cash or skill cue at the start. OK and the other
 acknowledgement routes use the same effect for any reward still available.
 The overlay releases itself after the last tween.
+
+Earned Clean Getaway and Stealth Capture stamps use coral and midnight-blue
+artwork from `local project record`. Overlay the Home or
+Sneak icon on the left and the native reward-font name in the same text region
+as the XP and Cash cards. Stamp and reward artwork share the same 3:1 size and
+eight-pixel gap at every viewport. Stamp hit targets stay at least 44 pixels
+tall. The stamp row sits above the hatch bonus on desktop and portrait, or below
+the creature name on short landscape screens. Hover, focus or tap for details.
 
 ## Birth certificate reward presentation, 31 October 2026
 
@@ -3093,7 +3566,7 @@ native black text layers with faint rounded stroke falloff at 2, 4 and 7 pixels.
 There is no spatially offset duplicate word. Match the text's font, alignment,
 wrapping, native sizing constraints and current opacity. Reuse layers on resize.
 
-Use the four transparent, text-free reward cards under assets/ui/hatch-rewards-v1.
+Use the four transparent, text-free reward cards under local project record.
 Display the existing purple Strength, green Running, blue Swimming and gold Cash
 artwork with Fit scaling. Amounts and skill names are native localizable labels,
 never part of a generated image. The supplied amount remains authoritative;
@@ -3129,27 +3602,17 @@ with a 2.5 percent safety margin. Do not change the pet's birth height, stored
 scale, game model or rotation speed. This removes the old sphere framing's
 unnecessary space without per-frame camera zoom or mesh inspection.
 
-## Rare egg notice control, 31 October 2026
+## Rare egg toast, 3 December 2026
 
-Use a passive top-centre Theme panel, radius 12 and horizontal padding 12.
-Quality and creature labels use Theme.Fonts.quality and Theme.Fonts.creatureName
-at 20; the spawn/biome clause uses Theme.Fonts.caption at 16. Egg icons remain
-36 square and biome icons 28 square. Use a shared 6-pixel
-spacing unit. The egg has a 2-pixel optical inset on each side to absorb its
-transparent artwork padding, giving 4 pixels at both adjacent element edges.
-The biome icon keeps a 6-pixel leading gap. Inline groups share the same
-6-pixel unit and a 60-pixel card height. Narrow
-layouts use two rows in an 88-pixel card. Text may shrink to 12 when necessary.
-Reuse inventory egg artwork and the Collection biome atlas with Fit scaling.
+Use one dismissible top-centre Theme panel with a fixed-size fade. Show the
+egg name and 24-pixel egg image on the first row, and the spawn location and
+20-pixel biome icon on the second. Use the creature-name and caption font
+roles at 16 and 14 respectively. Fit the existing artwork proportionally.
+Keep the toast below the toolbar and its active HUD rows.
 
-Reserve the 120-percent overshoot inside safe viewport bounds, below the toolbar
-and active boost cards. Enter at 60 percent, reach 120 percent in 0.2 seconds,
-then settle to 100 percent in 0.1 seconds. Each egg announcement lasts eight
-seconds and fades and shrinks to 60 percent in the final 0.3 seconds. Start
-the next queued card beneath it after six seconds, then move the remaining
-card to the top as the older card expires.
-The card has no input, close button, focus or Modal behavior.
-Popup, chat and sound share one queue. See WILD_EGG_ANNOUNCEMENTS.md.
+The tutorial owns its position. Briefly defer the toast when its normal
+position overlaps the tutorial, then place it below the hint if space allows.
+Keep chat and sound on the same display step. Rare egg announcement timing
 
 
 
@@ -3157,7 +3620,7 @@ Popup, chat and sound share one queue. See WILD_EGG_ANNOUNCEMENTS.md.
 
 Inventory replaces the standalone Eggs window, including its dock entry. Use
 T and I. Pets stay separate; H stops following. All, Eggs and Items show the
-250-slot bag. Garden shows garden eggs and retains on-card Hatch/Hurry hatching
+250-slot bag. Garden Eggs sits immediately after Eggs and retains on-card Hatch/Hurry hatching
 through the existing purchase and hatch services. Garden eggs are not bag slots.
 Select does not hatch an egg. Keep native world hatch and developer test prompts.
 
@@ -3172,13 +3635,16 @@ Normal details are 132 high with 44-high actions; short landscape uses a compact
 44-high action footer and hides duplicate details. All counts are occupied
 slots, with stack quantity shown on the tile. Warn at ten free slots or fewer.
 
-Click a bag tile to select and equip it; there is no separate Select button.
+Click a non-egg bag tile to select it. Equip and Unequip are explicit footer actions.
+Equip keeps an item's shortcut if it is already on the current page. Otherwise,
+it uses the first free numbered slot on that page, or replaces the last
+unreserved shortcut if the page is full. Unequip keeps the shortcut assigned.
 2 November 2026: egg cards are click-only, with no native drag detector.
-Clicking an owned bag egg immediately projects that egg into slot 1 using the
+Clicking an owned bag egg immediately projects that egg into the dedicated egg tile using the
 existing ordered shortcut-assignment queue, then reconciles server confirmation.
 Rejecting an older click must preserve a newer selection. A held wild egg blocks
 this assignment immediately. Garden eggs remain placed, with their own actions.
-Use a primary Drop action and an ordinary secondary Discard action. During
+Owned eggs offer Select and eligible items offer an ordinary secondary Discard action. During
 confirmation, show Cancel and turn only the final Discard red. Creature and
 egg tiles remain artwork controls. Discard requires a second deliberate click
 and an unchanged stack quantity. Keep confirmed data through refresh failure.
@@ -3186,12 +3652,26 @@ The whole general-item stack is discarded; dropping a held stack releases one
 item instead. A display-grouped egg card discards one saved egg and uses the
 existing one-item confirmation.
 
-The numbered dock has ten stable controls: 1 to 9, then 0. Slot 1 is egg-only
-and is hidden when empty, including while Inventory is open. It appears for a
-selected owned egg or carried wild egg. This 1 November update supersedes the
-earlier always-visible slot and empty silhouette designs.
-Show only the selected egg there. Other items, including the stick, use 2 to 9
-and 0. Reject eggs in equipment slots and equipment in slot 1 on the server.
+The dock has ten equipment slots per page. Y controls the fixed egg slot, which shows the
+selected owned egg or carried wild egg. Hide the egg tile when the bag contains
+no eggs and the player isn't carrying a wild egg. The Food tile inside More
+automatically shows the artwork for the food selected by Z. It shows a muted
+food symbol and is disabled when no food is available. Select Food or press Z
+to equip the displayed food or put it away if already held. A carried wild egg
+blocks the food action. Clicking an equipment tile or pressing its hotkey
+equips the item or puts it away if already held.
+Left-clicking in the world while it is held starts eating.
+Equipment uses 1 through 9 and 0. While the player owns a Club, it automatically
+occupies 1 on the first page. Click the tile or press 1 to equip or stow it.
+The Club cannot be dragged away or replaced by another shortcut. Giving up
+the Club makes that slot available again. Page Up and Page Down
+cycle through four pages, including empty ones, while Inventory is open or closed.
+Inventory keeps the selected hotbar page and its visible tools when it opens or
+closes. The Garden page selects automatically on entry to your garden. Saved
+shortcuts on that page take priority, with automatic supplies filling empty slots.
+Minus and equals also change pages. Show the current page briefly above the
+hotbar and keep the tray free of page buttons. Reject eggs in equipment
+slots and equipment in the egg slot on the server.
 Preserve
 its existing icon tile appearance, native horizontal scrolling and overflow
 paging. Show empty equipment drop targets while Inventory is open. Hide other
@@ -3207,7 +3687,7 @@ shortcut without deleting anything. Garden eggs are not shortcut candidates.
 Closing, requests and destruction cancel the ghost. No drag polling loop runs.
 
 All confirmed carried inventory types must stack where interchangeable.
-Non-egg items support dragging to their permitted hotbar slot, including
+Other non-egg items support dragging to their permitted hotbar slot, including
 wearable equipment. Eggs use the click-only assignment described above.
 Keep different egg traits, birth data, garden placement and incubation timers
 separate. Visual egg grouping retains individual authoritative IDs. Quantities
@@ -3223,7 +3703,9 @@ to four at once and clean them up on completion and teardown. No frame loop or
 routine success banner is needed. Emit once after authoritative confirmation,
 never for a prediction, rejection, unknown outcome or equipment-only toggle.
 
-Inventory egg Drop reuses the existing action, including the public-drop confirmation and own-garden placement. Bind the selected egg ID so a stale UI action cannot drop a different held egg.
+Drop egg is for wild custody only. In the owner's garden, an equipped saved
+egg instead enables Place egg. Carry the same held egg identity through
+placement prediction and server validation. The bag cannot start a public drop.
 
 ## Fixed boost and stamina controls, 31 October 2026
 
@@ -3253,7 +3735,7 @@ contains the outer warning outline and its stroke at peak pulse.
 Installed plan fc07439e616b402c8279110441b17e2d. Native Edit measurements at
 peak pulse leave six pixels below the outer stroke on desktop and eight on
 mobile. Both captures were inspected; 65 existing visibility checks and source
-diagnostics passed. Evidence: output/stamina-bottom-spacing. Gameplay was not
+diagnostics passed. Evidence: local project record. Gameplay was not
 started, and no place save or publication occurred.
 
 Shop search retains its title row and existing search/clear behavior. Use the
@@ -3292,6 +3774,9 @@ inline rows, or change card, hotbar, emote and reward illustration layouts.
 
 ## Biome recommendation subtitles, 1 November 2026
 
+Historical floor treatment. The first biome arrival toast
+replaced the visible ground text on 6 December 2026.
+
 Each official biome except Sunnyside Backyard has a smaller centered recommendation
 below its ground title. Backyard keeps only its name. Reuse its existing SurfaceGui,
 Theme.Fonts.heading for the main title, Theme.Fonts.caption for the recommendation, pale green text and
@@ -3316,7 +3801,7 @@ tests/jungle_split.luau stops at its old fixed Jungle Z0 expectation, and
 tests/game_text.luau stops at its compound Land/Water/Sky translation assertion.
 Those failures precede the new recommendation checks; this task did not alter
 biome bounds or the translation engine. No gameplay, save or publication.
-See output/biome-recommendations/native.json and its three screenshots.
+See local project record and its three screenshots.
 
 
 1 November correction: the first biome has no recommendation subtitle or extended
@@ -3356,7 +3841,16 @@ must update the local preview without a server request and persist with the
 confirmed placement. Validate the rotated footprint on both client and server.
 Use a complete native Model and PivotTo for its nested geometry. Preserve
 existing green/red feedback, palette and layout. Evidence:
-output/boombox-placement-rotation/report.md.
+local project record.
+
+Home Relocate adds a native floor or tabletop footprint using the same green
+and red roles. Show the specific blocking reason in the placement caption and
+disable Place while the footprint is blocked. Reuse the shared secondary
+button style for Snap and Fine adjust. Fine adjust exposes quarter-stud
+direction buttons in the rotation row. Short landscape layouts put Snap and
+Fine adjust beside that row. During Relocate item selection, the curved Undo
+arrow appears on the secondary button beside Cancel after a confirmed move.
+Leaving Relocate or opening a new placement preview hides it.
 
 ## Pot placement preview, 1 November 2026
 
@@ -3462,7 +3956,7 @@ top toolbar 73 and Settings UI 28. Their fixtures were updated for the shared
 opener and current image-progress, theme and cleanup dependencies. Native Edit
 views at desktop, 390-pixel phone and 320-pixel phone widths were inspected,
 with the gear inside the pill and no overlap. Camera state was restored and
-all preview fixtures removed. Evidence: output/settings-toolbar. Live input
+all preview fixtures removed. Evidence: local project record. Live input
 and gameplay remain untested. No place save or publication occurred.
 
 ## Extreme narrow HUD bounds, 2 November 2026
@@ -3527,16 +4021,20 @@ Raised word buttons accept a Hotkey string attribute or an existing final
 shortcut suffix such as Select [E] or Cancel (X). ButtonStates extracts the
 caption for presentation, reserves the cap width plus spacing before text fit,
 and leaves the original Text available for translation and accessibility.
-Keys are hidden for touch input. Existing garden action keycaps remain intact.
-Birth-certificate OK explicitly declares E. Toolbar, hotbar number and emote
-hints use Hotkeys.bindLabel; multiple hints such as ! / P draw separate caps.
-Shift and Space use a wider cap. Icons, creature tiles, tabs and stat trays
-retain their existing visual roles and do not become raised word buttons.
+Use the same renderer for garden animal, egg and paired prompt keycaps. Center
+lettering optically in the flat face between the thin highlight at the top and
+the darker bevel at the bottom. Square lettering scales with the cap height.
+Named keys such as Shift and Space use the original wide artwork.
+
+Birth-certificate OK declares E. The toolbar and emote corner hints use the
+shared plain hint style. Keep numbered hotbar slots, icons, creature tiles, tabs
+and stat trays in their authored visual roles. On touch, show the documented
+tap hint or hide the keyboard shortcut according to the control.
 
 Native Edit previews checked ordinary shortcuts, explicit-key OK, Shift, Space,
 number keys, paired keys, dynamic removal/restoration and a 120 by 40 compact
 button. The existing 155 shared button-state checks passed. Camera restoration
-and fixture removal passed. See output/shared-hotkeys-20261104. Guarded plan
+and fixture removal passed. See local project record. Guarded plan
 d0da8dfa086d4aa891d398cca996a661 installed the eight combined keycap and guardian
 presentation sources with exact readback and zero diagnostics. No gameplay,
 place save or publication was performed.
@@ -3551,7 +4049,7 @@ normal artwork remains near one third down the safe screen. Confetti originates
 behind the new egg centre. Rotation, drag/inertia, entrance and fading are kept.
 Guarded plan 23fc42de05b448a1b124ad63eeaea396 installed NewEggBanner with exact
 readback and zero diagnostics. Existing banner checks passed 134 assertions.
-Evidence is retained in output/new-egg-banner-double-20261104. No gameplay,
+Evidence is retained in local project record. No gameplay,
 place save or publication was performed.
 Native Edit previews for desktop, portrait phone and short landscape also passed
 layout, text fit, actual egg rotation, drag/inertia and source-template checks.
@@ -3577,7 +4075,7 @@ retain their current sizes. Guarded plan a7c8645b733e4f80934cdee0b5f9ae03
 installed the single source with exact readback and zero diagnostics. A native
 Edit preview verified the actual 20-pixel summary with longer wrapped text;
 camera restoration and fixture removal passed. Evidence is under
-output/developer-summary-text-20261104. No gameplay, save or publication.
+local project record. No gameplay, save or publication.
 ## Pet summary DNA and merge visibility, 4 November 2026
 
 Garden, Stored and Merge now reuse PetCollectionDetail itself for the selected
@@ -3592,7 +4090,7 @@ Search and Sort stay together above the left-hand grid, allowing the details
 to start at the same tools-row height below the tabs. Descriptions are hidden
 for Garden, Stored and Merge individuals, while Collection retains its
 description. This later refinement supersedes the initial shared-description
-version below. Current native views are under output/pet-full-height-detail-20261104.
+version below. Current native views are under local project record.
 Phone layouts stack the same scrollable component above actions. Short windows
 retain native scrolling. Repeated refreshes preserve detail scroll position;
 selecting another individual returns to its header. All stat icons reuse the
@@ -3611,14 +4109,14 @@ Plan bc808286eedf4e85835574bcb946714c installed four sources with exact readback
 and zero diagnostics. Collection information passed 157 checks; Merge menu 40,
 Collection projection 243 and preload handling 5. Nine isolated native Edit
 states checked desktop, phone, short, large, Collection and DNA scrolling.
-Evidence: output/pet-shared-detail-20261104/native.json and native-extras.json.
+Evidence: local project record and native-extras.json.
 Camera state was restored and fixtures removed. Live gameplay, saving and
 publication were not run. The previous bottom summary and its historical
-evidence under output/pet-summary-dna-20261104 are superseded.
+evidence under local project record are superseded.
 
 ## Own-home visibility, 9 November 2026
 
-Use Theme.Images.GardenOwner from assets/ui/house-callout-v6-owner-blue for the
+Use Theme.Images.GardenOwner from local project record for the
 strong saturated owner-blue frame. The maintained
 tools/generate_house_callout_skill.py adapter reuses the Callout Card Gen
 renderer; the renderer and adapter hashes are retained in provenance.json.
@@ -3635,5 +4133,9 @@ own marker, and follows HUD/camera hiding. The existing heartbeat owns updates.
 
 Native constructor snapshots and exact installed source checks passed. The
 sample widths are 760, 360 and 600 pixels; these are not live device tests.
-See HOME.md and output/home-navigation-20261109/native.json for the six native
+See HOME.md and local project record for the six native
 grass slots, restoration checks and separate gameplay acceptance limits.
+
+## Confirmed skill gains, 8 December 2026
+
+Show the earned number beside the skill icon for Running, Strength, Stealth and Swimming on the HUD and Stats panel. The small cue is 50 percent larger than its previous size, subject to safe viewport bounds. Gains received while it is visible share one running sum. Profile loads and resets stay silent.
